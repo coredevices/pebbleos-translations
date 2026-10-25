@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-14 03:07+0000\nLast-Translator: Allen Sun <josesun@gmail.com>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-14 05:26+0000\nLast-Translator: Andy Pan <andy0130tw@yahoo.com.tw>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/include/pebble/services/vibes/vibes.def:4
 #: pebble/src/services/vibes/vibes.def:4
@@ -606,8 +606,9 @@ msgid "Enable voice in the settings page of the Pebble app."
 msgstr "於 Pebble 應用程式的設定頁面啟用語音"
 
 #: pebble/src/applib/voice/voice_window.c:387
+#, fuzzy
 msgid "Missed that. Try again."
-msgstr ""
+msgstr "無法辨識，請再試一次。"
 
 #: pebble/src/applib/voice/voice_window.c:681
 msgid "Retrying"
