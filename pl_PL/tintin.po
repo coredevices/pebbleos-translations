@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: 38.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
-"PO-Revision-Date: 2026-10-29 10:26+0000\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
 "Last-Translator: Cezar Pokorski <cezar@pokor.ski>\n"
 "Language-Team: Polish <https://translate.repebble.com/projects/pebbleos/"
 "watch/pl/>\n"
@@ -810,7 +810,7 @@ msgstr "%l%p"
 
 #: pebble/apps/system/health/hr_chart.c:113
 msgid "%l"
-msgstr ""
+msgstr "%l"
 
 #. / Range of heart rate readings, e.g. "52–104 BPM"
 #: pebble/apps/system/health/hr_detail_card.c:45
@@ -1441,10 +1441,8 @@ msgstr "Pomiar tętna"
 
 #: pebble/apps/system/settings/health.c:150
 #: pebble/apps/system/settings/health.c:215
-#, fuzzy
-#| msgid "HR Monitoring"
 msgid "SpO2 Monitoring"
-msgstr "Pomiar tętna"
+msgstr "Pomiar natlenienia"
 
 #: pebble/apps/system/settings/health.c:176
 msgid "Health Tracking"
