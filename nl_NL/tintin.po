@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: 9.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
-"PO-Revision-Date: 2026-09-29 16:46+0000\n"
-"Last-Translator: Joshua Jun <jp@repebble.com>\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"Last-Translator: jelle <jelle@live.be>\n"
 "Language-Team: Dutch <https://translate.repebble.com/projects/pebbleos/watch/"
 "nl/>\n"
 "Language: nl_NL\n"
@@ -972,7 +972,7 @@ msgstr "Notificatiegeschiedenis wissen"
 #. / Quick Launch action that makes the button do nothing at all.
 #: pebble/apps/system/quick_launch_nothing.c:24
 msgid "Nothing"
-msgstr ""
+msgstr "Niets"
 
 #: pebble/apps/system/reminders/reminder.c:61
 msgid "Completed"
@@ -1464,10 +1464,8 @@ msgstr "HR Monitoring"
 
 #: pebble/apps/system/settings/health.c:150
 #: pebble/apps/system/settings/health.c:215
-#, fuzzy
-#| msgid "HR Monitoring"
 msgid "SpO2 Monitoring"
-msgstr "HR Monitoring"
+msgstr "SpO2 Meting"
 
 #: pebble/apps/system/settings/health.c:176
 msgid "Health Tracking"
@@ -1505,10 +1503,8 @@ msgstr "Filter"
 
 #. / Notification text size option that follows the system Text Size setting
 #: pebble/apps/system/settings/notifications.c:112
-#, fuzzy
-#| msgid "System"
 msgid "Same as System"
-msgstr "System"
+msgstr "Systeem volgen"
 
 #. / 15 Second Notification Window Timeout
 #: pebble/apps/system/settings/notifications.c:151
@@ -1590,14 +1586,12 @@ msgstr "Klokstijl"
 #. / Disable notification grouping
 #: pebble/apps/system/settings/notifications.c:304
 msgid "Never"
-msgstr ""
+msgstr "Nooit"
 
 #. / Group notifications received within one day
 #: pebble/apps/system/settings/notifications.c:306
-#, fuzzy
-#| msgid "All Day"
 msgid "1 Day"
-msgstr "All Day"
+msgstr "1 Dag"
 
 #. / Group notifications received within one week
 #: pebble/apps/system/settings/notifications.c:308
@@ -1606,17 +1600,15 @@ msgstr ""
 
 #. / Group all notifications
 #: pebble/apps/system/settings/notifications.c:310
-#, fuzzy
-#| msgid "All day"
 msgid "All"
-msgstr "All day"
+msgstr "Alles"
 
 #. / Title for the notification sender grouping settings screen
 #. / Notification settings item for grouping notifications by sender
 #: pebble/apps/system/settings/notifications.c:328
 #: pebble/apps/system/settings/notifications.c:387
 msgid "Group by Sender"
-msgstr ""
+msgstr "Groeperen op Afzender"
 
 #. / String within Settings->Notifications that selects the notification status bar style
 #: pebble/apps/system/settings/notifications.c:394
@@ -1657,10 +1649,8 @@ msgstr "Hold Back"
 #. / Title of the Quick Launch menu listing the available actions.
 #: pebble/apps/system/settings/quick_launch.c:73
 #: pebble/apps/system/settings/quick_launch_app_menu.c:37
-#, fuzzy
-#| msgid "Options"
 msgid "Actions"
-msgstr "Opties"
+msgstr "Acties"
 
 #. / Shown in Quick Launch Settings as the title of the list of apps.
 #. / Title of the Quick Launch menu listing the installed apps.
@@ -1675,7 +1665,7 @@ msgstr "Alleen apps"
 #: pebble/apps/system/settings/quick_launch.c:82
 #: pebble/apps/system/settings/quick_launch_app_menu.c:111
 msgid "Unassigned"
-msgstr ""
+msgstr "Niet-toegewezen"
 
 #. / Title of the Quick Launch Settings submenu in Settings
 #. / Title for the Quick Launch first use dialog.
@@ -2159,10 +2149,8 @@ msgstr ""
 
 #. / The Quick Launch action that toggles Airplane Mode.
 #: pebble/apps/system/toggle/airplane_mode.c:54
-#, fuzzy
-#| msgid "Airplane Mode"
 msgid "Toggle Airplane Mode"
-msgstr "Vliegtuigmodus"
+msgstr "Vliegtuigstand aan/uit"
 
 #: pebble/apps/system/toggle/backlight_state.c:27
 msgid "Turn On Backlight?"
@@ -2182,10 +2170,8 @@ msgstr "Backlight Off"
 
 #. / The Quick Launch action that toggles the backlight.
 #: pebble/apps/system/toggle/backlight_state.c:54
-#, fuzzy
-#| msgid "Backlight"
 msgid "Toggle Backlight"
-msgstr "Licht"
+msgstr "Licht aan/uit"
 
 #: pebble/apps/system/toggle/motion_backlight.c:24
 msgid "Turn On Motion Backlight?"
@@ -2213,17 +2199,13 @@ msgstr ""
 
 #. / The Quick Launch action that toggles the motion backlight.
 #: pebble/apps/system/toggle/motion_backlight.c:51
-#, fuzzy
-#| msgid "Motion Backlight"
 msgid "Toggle Motion Backlight"
-msgstr "Motion Backlight"
+msgstr "Bewegingsverlichting aan/uit"
 
 #. / The Quick Launch action that toggles Quiet Time.
 #: pebble/apps/system/toggle/quiet_time.c:26
-#, fuzzy
-#| msgid "Quiet Time"
 msgid "Toggle Quiet Time"
-msgstr "Quiet Time"
+msgstr "Stille tijd aan/uit"
 
 #: pebble/apps/system/toggle/touch.c:24
 #, fuzzy
@@ -3142,7 +3124,7 @@ msgstr "Gentle"
 #: pebble/include/pebble/services/vibes/vibes.def:16
 #: pebble/services/vibes/vibes.def:16
 msgid "Double Pulse Medium"
-msgstr ""
+msgstr "Dubbele Puls Middel"
 
 #: pebble/include/pebble/services/vibes/vibes.def:17
 #: pebble/services/vibes/vibes.def:17
@@ -3152,12 +3134,12 @@ msgstr ""
 #: pebble/include/pebble/services/vibes/vibes.def:18
 #: pebble/services/vibes/vibes.def:18
 msgid "Heartbeat"
-msgstr ""
+msgstr "Hartslag"
 
 #: pebble/include/pebble/services/vibes/vibes.def:20
 #: pebble/services/vibes/vibes.def:20
 msgid "Wave"
-msgstr ""
+msgstr "Golf"
 
 #: pebble/popups/alarm_popup.c:60
 #, c-format
@@ -4331,10 +4313,8 @@ msgid "Call Back"
 msgstr "Call Back"
 
 #: pebble/services/notifications/ancs/ancs_notifications.c:440
-#, fuzzy
-#| msgid "Notifications On"
 msgid "iPhone Notifications Blocked"
-msgstr "Notificaties aan"
+msgstr "iPhone-meldingen geblokkeerd"
 
 #: pebble/services/notifications/ancs/ancs_notifications.c:443
 msgid ""
@@ -4490,13 +4470,11 @@ msgstr "Last updated"
 
 #: pebble/services/timeline/weather_layout.c:51
 msgid "Sunrise"
-msgstr ""
+msgstr "Zonsopkomst"
 
 #: pebble/services/timeline/weather_layout.c:53
-#, fuzzy
-#| msgid "Sunset %s"
 msgid "Sunset"
-msgstr "Zonsondergang %s"
+msgstr "Zonsondergang"
 
 #. / Standard vibration pattern option that has a medium intensity
 #: pebble/services/vibes/vibe_intensity.c:43
