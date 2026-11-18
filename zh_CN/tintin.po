@@ -5,7 +5,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
 "PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: Howard Kuang <kuangxilai@gmail.com>\n"
+"Last-Translator: 2317944753 <2317944753@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "translate.repebble.com/projects/pebbleos/watch/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -1820,16 +1820,16 @@ msgstr "动作灵敏度"
 
 #: pebble/apps/system/settings/system.c:497
 msgid "Kraepelin"
-msgstr ""
+msgstr "克雷佩林"
 
 #: pebble/apps/system/settings/system.c:498
 msgid "van Hees"
-msgstr ""
+msgstr "范·希斯"
 
 #: pebble/apps/system/settings/system.c:513
 #: pebble/apps/system/settings/system.c:549
 msgid "Sleep Algorithm"
-msgstr ""
+msgstr "睡眠算法"
 
 #: pebble/apps/system/settings/system.c:535
 msgid "CoreDump now"
@@ -1941,10 +1941,8 @@ msgid "Accent Color"
 msgstr "主题色"
 
 #: pebble/apps/system/settings/themes.c:161
-#, fuzzy
-#| msgid "Schedule"
 msgid "Schedule Time"
-msgstr "定时"
+msgstr "日程·时间"
 
 #. / Title of the Themes Settings submenu in Settings
 #: pebble/apps/system/settings/themes.c:209
@@ -2864,8 +2862,9 @@ msgstr "配速 (公里)"
 #: pebble/apps/system/workout/active.c:1209
 #: pebble/apps/system/workout/active.c:1234
 #: pebble/apps/system/workout/active.c:1471
+#, fuzzy
 msgid "KCAL"
-msgstr "KCAL"
+msgstr "千卡"
 
 #: pebble/apps/system/workout/active.c:1207
 #: pebble/apps/system/workout/active.c:1232
@@ -2891,8 +2890,9 @@ msgid "AVG BPM"
 msgstr "平均心率"
 
 #: pebble/apps/system/workout/active.c:1251
+#, fuzzy
 msgid "TIME IN ZONE"
-msgstr "各区间时间"
+msgstr "时区时间"
 
 #: pebble/apps/system/workout/active.c:1399
 msgid "LAST MINUTE"
