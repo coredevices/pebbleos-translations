@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: Joshua Jun <jp@repebble.com>\n"
+"PO-Revision-Date: 2026-12-09 01:32+0000\n"
+"Last-Translator: Jan Lamos <lamos.j@gmail.com>\n"
 "Language-Team: Slovak <https://translate.repebble.com/projects/pebbleos/"
 "watch/sk/>\n"
 "Language: sk_SK\n"
@@ -235,7 +235,7 @@ msgstr ":"
 #: pebble/applib/template_string.c:223 pebble/applib/template_string.c:225
 msgctxt "TmplStringSep"
 msgid " "
-msgstr ""
+msgstr " : "
 
 #: pebble/applib/template_string.c:229
 msgctxt "TmplStringSep"
@@ -2157,12 +2157,16 @@ msgid ""
 "Motion\n"
 "Backlight On"
 msgstr ""
+"Pohyb\n"
+"Podsvietenie zapnuté"
 
 #: pebble/apps/system/toggle/motion_backlight.c:27
 msgid ""
 "Motion\n"
 "Backlight Off"
 msgstr ""
+"Pohyb\n"
+"Podsvietenie vypnuté"
 
 #. / The Quick Launch action that toggles the motion backlight.
 #: pebble/apps/system/toggle/motion_backlight.c:51
@@ -3311,7 +3315,7 @@ msgstr "Výborný spánok! Skvelé dobehnutie zmeškaného, udrž si túto rutin
 
 #: pebble/services/activity/activity_insights.c:925
 msgid "A long night! Great for catching up; a steady routine helps most."
-msgstr ""
+msgstr "Už len kúsok! Dnešná noc s trochou spánku navyše by pomohla."
 
 #: pebble/services/activity/activity_insights.c:958
 msgid "Nap Time"
@@ -3558,6 +3562,8 @@ msgid ""
 "You slept for %dH %dM, more than most adults need. Catching up now and then "
 "is fine; try to keep a steady routine."
 msgstr ""
+"Spali ste %dH%dM. To bola dlhá noc! Je to skvelé na regeneráciu, no "
+"pravidelný čas zaspávania a vstávania vám pomôže cítiť sa čo najlepšie."
 
 #. / Playful sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1521
@@ -3697,6 +3703,8 @@ msgid ""
 "Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
 "you're doing 😃."
 msgstr ""
+"Dobré ráno. Spali ste %dH %dM. Každý dobrý deň začína poriadnym "
+"spánkom...trochu ako tento 😉 Len tak ďalej!"
 
 #: pebble/services/activity/activity_insights.c:1592
 #, c-format
