@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-17 05:26+0000\n"
+"PO-Revision-Date: 2026-11-27 16:24+0000\n"
 "Last-Translator: Rhialto <rhialto@gmail.com>\n"
 "Language-Team: French (Canada) <https://translate.repebble.com/projects/"
 "pebbleos/watch/fr_CA/>\n"
@@ -1804,7 +1804,7 @@ msgstr ""
 #: pebble/apps/system/settings/system.c:500
 #: pebble/apps/system/settings/system.c:530
 msgid "Sleep Algorithm"
-msgstr ""
+msgstr "Algorithme du sommeil"
 
 #: pebble/apps/system/settings/system.c:522
 msgid "CoreDump now"
@@ -2084,18 +2084,14 @@ msgid "Turn Off Airplane Mode?"
 msgstr "Désactiver mode avion?"
 
 #: pebble/apps/system/toggle/airplane_mode.c:29
-#, fuzzy
-#| msgid "Airplane Mode"
 msgid ""
 "Airplane Mode\n"
 "On"
-msgstr "Mode avion"
+msgstr ""
+"Mode avion\n"
+"Activé"
 
 #: pebble/apps/system/toggle/airplane_mode.c:30
-#, fuzzy
-#| msgid ""
-#| "Airplane\n"
-#| "Mode Off"
 msgid ""
 "Airplane Mode\n"
 "Off"
@@ -2193,38 +2189,35 @@ msgid "Watchfaces"
 msgstr "Cadrans"
 
 #: pebble/apps/system/weather/expanded_view.c:153
-#, fuzzy
-#| msgid "Sunset --:--"
 msgid "Sunset at --:--"
-msgstr "Coucher --:--"
+msgstr "Coucher à --:--"
 
 #: pebble/apps/system/weather/expanded_view.c:156
-#, fuzzy, c-format
-#| msgid "Sunset %s"
+#, c-format
 msgid "Sunset at %s"
-msgstr "Coucher %s"
+msgstr "Coucher à %s"
 
 #. / When the evening golden hour starts, unknown
 #: pebble/apps/system/weather/expanded_view.c:164
 msgid "Golden hour: --:--"
-msgstr ""
+msgstr "Heure dorée: --:--"
 
 #. / When the evening golden hour starts ("Golden hour: 5:41 PM")
 #: pebble/apps/system/weather/expanded_view.c:168
 #, c-format
 msgid "Golden hour: %s"
-msgstr ""
+msgstr "Heure dorée: %s"
 
 #. / The feels-like temperature when it is unknown
 #: pebble/apps/system/weather/expanded_view.c:185
 msgid "Feels like --"
-msgstr ""
+msgstr "Température ressentie --"
 
 #. / The feels-like temperature, a label of its own: no full stop
 #: pebble/apps/system/weather/expanded_view.c:190
 #, c-format
 msgid "Feels like %d°"
-msgstr ""
+msgstr "Température ressentie %d°"
 
 #: pebble/apps/system/weather/expanded_view.c:218
 msgid "Last updated --:--"
@@ -2237,24 +2230,19 @@ msgstr "Mis à jour %s"
 
 #. / Label of the sunset's time, in a narrow row with the time: keep it short
 #: pebble/apps/system/weather/expanded_view.c:232
-#, fuzzy
-#| msgid "Sunset"
 msgctxt "SunsetCard"
 msgid "Sunset"
-msgstr "Coucher du soleil"
+msgstr "Coucher"
 
 #. / Label of the time the evening golden hour starts
 #: pebble/apps/system/weather/expanded_view.c:236
-#, fuzzy
-#| msgctxt "TmplStringSing"
-#| msgid " hour"
 msgid "Golden hour"
-msgstr " heure"
+msgstr "L'heure dorée"
 
 #. / "Golden hour" abbreviated, for where the full label does not fit
 #: pebble/apps/system/weather/expanded_view.c:238
 msgid "Golden hr"
-msgstr ""
+msgstr "Heure dorée"
 
 #: pebble/apps/system/weather/expanded_view.c:872
 #: pebble/apps/system/weather/globe_view.c:3730
@@ -2370,178 +2358,120 @@ msgid "Weather"
 msgstr "Météo"
 
 #: pebble/apps/system/weather/weather_app_layout.c:432
-#, fuzzy
-#| msgid "Snow likely"
 msgid "Snow likely."
-msgstr "Probabilité de neige"
+msgstr "Probabilité de neige."
 
 #: pebble/apps/system/weather/weather_app_layout.c:434
-#, fuzzy
-#| msgid "Sleet likely"
 msgid "Sleet likely."
-msgstr "Probabilité de neige fondue"
+msgstr "Probabilité de neige fondue."
 
 #: pebble/apps/system/weather/weather_app_layout.c:436
-#, fuzzy
-#| msgid "Rain likely"
 msgid "Rain likely."
-msgstr "Probabilité de pluie"
+msgstr "Probabilité de pluie."
 
 #: pebble/apps/system/weather/weather_app_layout.c:444
-#, fuzzy
-#| msgid "Chance of snow"
 msgid "Chance of snow."
-msgstr "Risque de neige"
+msgstr "Risque de neige."
 
 #: pebble/apps/system/weather/weather_app_layout.c:446
-#, fuzzy
-#| msgid "Chance of sleet"
 msgid "Chance of sleet."
-msgstr "Risque de neige fondue"
+msgstr "Risque de neige fondue."
 
 #: pebble/apps/system/weather/weather_app_layout.c:448
-#, fuzzy
-#| msgid "Chance of rain"
 msgid "Chance of rain."
-msgstr "Risque de pluie"
+msgstr "Risque de pluie."
 
 #: pebble/apps/system/weather/weather_app_layout.c:491
-#, fuzzy
-#| msgid "Hail"
 msgid "Hail."
-msgstr "Grêle"
+msgstr "Grêle."
 
 #: pebble/apps/system/weather/weather_app_layout.c:493
-#, fuzzy
-#| msgid "Chance of storms"
 msgid "Chance of storms."
-msgstr "Risque d'orages"
+msgstr "Risque d'orages."
 
 #: pebble/apps/system/weather/weather_app_layout.c:495
-#, fuzzy
-#| msgid "Heavy snow"
 msgid "Heavy snow."
-msgstr "Neige abondante"
+msgstr "Neige abondante."
 
 #: pebble/apps/system/weather/weather_app_layout.c:497
-#, fuzzy
-#| msgid "Heavy rain"
 msgid "Heavy rain."
-msgstr "Fortes pluies"
+msgstr "Fortes pluies."
 
 #: pebble/apps/system/weather/weather_app_layout.c:499
-#, fuzzy
-#| msgid "Wintry mix"
 msgid "Wintry mix."
-msgstr "Mélange pluie-neige"
+msgstr "Mélange pluie-neige."
 
 #: pebble/apps/system/weather/weather_app_layout.c:501
-#, fuzzy
-#| msgid "Flood risk"
 msgid "Flood risk."
-msgstr "Risque d'inondation"
+msgstr "Risque d'inondation."
 
 #: pebble/apps/system/weather/weather_app_layout.c:503
-#, fuzzy
-#| msgid "Strong winds"
 msgid "Strong winds."
-msgstr "Vents forts"
+msgstr "Vents forts."
 
 #: pebble/apps/system/weather/weather_app_layout.c:506
-#, fuzzy
-#| msgid "Below freezing"
 msgid "Below freezing."
-msgstr "Sous zéro"
+msgstr "Sous zéro."
 
 #: pebble/apps/system/weather/weather_app_layout.c:508
-#, fuzzy
-#| msgid "Hard frost"
 msgid "Hard frost."
-msgstr "Gel intense"
+msgstr "Gel intense."
 
 #: pebble/apps/system/weather/weather_app_layout.c:511
-#, fuzzy
-#| msgid "Feels below freezing"
 msgid "Feels freezing."
-msgstr "Ressenti sous zéro"
+msgstr "Ressenti glacial."
 
 #: pebble/apps/system/weather/weather_app_layout.c:511
-#, fuzzy
-#| msgid "Feels below freezing"
 msgid "Feels below freezing."
-msgstr "Ressenti sous zéro"
+msgstr "Ressenti sous zéro."
 
 #: pebble/apps/system/weather/weather_app_layout.c:513
-#, fuzzy
-#| msgid "Heatwave"
 msgid "Heatwave."
-msgstr "Canicule"
+msgstr "Canicule."
 
 #: pebble/apps/system/weather/weather_app_layout.c:515
-#, fuzzy
-#| msgid "Very high UV"
 msgid "Very high UV."
-msgstr "UV très élevé"
+msgstr "UV très élevé."
 
 #: pebble/apps/system/weather/weather_app_layout.c:517
-#, fuzzy
-#| msgid "High UV"
 msgid "High UV."
-msgstr "UV élevé"
+msgstr "UV élevé."
 
 #: pebble/apps/system/weather/weather_app_layout.c:520
-#, fuzzy
-#| msgid "Poor visibility"
 msgid "Poor visibility."
-msgstr "Faible visibilité"
+msgstr "Faible visibilité."
 
 #: pebble/apps/system/weather/weather_app_layout.c:522
-#, fuzzy
-#| msgid "High humidity"
 msgid "High humidity."
-msgstr "Forte humidité"
+msgstr "Forte humidité."
 
 #: pebble/apps/system/weather/weather_app_layout.c:528
-#, fuzzy
-#| msgid "Windy"
 msgid "Windy."
-msgstr "Venteux"
+msgstr "Venteux."
 
 #: pebble/apps/system/weather/weather_app_layout.c:537
-#, fuzzy
-#| msgid "Clear skies"
 msgid "Clear skies."
-msgstr "Ciel dégagé"
+msgstr "Ciel dégagé."
 
 #: pebble/apps/system/weather/weather_app_layout.c:539
-#, fuzzy
-#| msgid "Light winds"
 msgid "Light winds."
-msgstr "Vent léger"
+msgstr "Vent léger."
 
 #: pebble/apps/system/weather/weather_app_layout.c:542
-#, fuzzy
-#| msgid "Calm breeze"
 msgid "Calm breeze."
-msgstr "Brise légère"
+msgstr "Brise légère."
 
 #: pebble/apps/system/weather/weather_app_layout.c:545
-#, fuzzy
-#| msgid "Fair conditions"
 msgid "Fair conditions."
-msgstr "Beau temps"
+msgstr "Beau temps."
 
 #: pebble/apps/system/weather/weather_app_layout.c:547
-#, fuzzy
-#| msgid "Mild conditions"
 msgid "Mild conditions."
-msgstr "Temps doux"
+msgstr "Temps doux."
 
 #: pebble/apps/system/weather/weather_app_layout.c:549
-#, fuzzy
-#| msgid "All clear"
 msgid "All clear."
-msgstr "Ciel dégagé"
+msgstr "Temps clair."
 
 #: pebble/apps/system/weather/weather_app_layout.c:559
 msgid "N"
@@ -2593,45 +2523,39 @@ msgstr "km/h"
 
 #. / Wind after a warning about wind: direction, speed, unit ("Light winds. SW 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:605
-#, fuzzy, c-format
-#| msgid "%s at %d%s."
+#, c-format
 msgid "%s %d%s."
-msgstr "%s à %d%s."
+msgstr "%s du %d%s."
 
 #. / Wind: direction, speed, unit ("Winds SW 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:608
-#, fuzzy, c-format
-#| msgid "Winds %s at %d%s."
+#, c-format
 msgid "Winds %s %d%s."
-msgstr "Vent %s à %d%s."
+msgstr "Vent %s %d%s."
 
 #. / Wind after a warning about wind, no direction: speed, unit ("Light winds. 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:615
-#, fuzzy, c-format
-#| msgid "At %d%s."
+#, c-format
 msgid "%d%s."
-msgstr "À %d%s."
+msgstr "%d%s."
 
 #. / Wind, no direction: speed, unit ("Winds 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:618
-#, fuzzy, c-format
-#| msgid "Winds at %d%s."
+#, c-format
 msgid "Winds %d%s."
-msgstr "Vent à %d%s."
+msgstr "Vent %d%s."
 
 #. / Chance of precipitation, abbreviated. It ends the description, so no full stop.
 #: pebble/apps/system/weather/weather_app_layout.c:644
-#, fuzzy, c-format
-#| msgid "Precipitation %d%%."
+#, c-format
 msgid "Precip. %d%%"
-msgstr "Précipitation %d%%."
+msgstr "Précip. %d%%"
 
 #. / Chance of precipitation. It ends the description, so no full stop.
 #: pebble/apps/system/weather/weather_app_layout.c:647
-#, fuzzy, c-format
-#| msgid "Precipitation %d%%."
+#, c-format
 msgid "Precipitation %d%%"
-msgstr "Précipitation %d%%."
+msgstr "Précipitation %d%%"
 
 #: pebble/apps/system/weather/weather_app_layout.c:706
 #, c-format
@@ -3127,7 +3051,7 @@ msgstr "Micrologiciel Pebble plus récent requis pour cette application."
 
 #: pebble/process_management/process_manager.c:336
 msgid "This app needs hardware this watch does not have."
-msgstr ""
+msgstr "Cette application requiert des composants absents de cette montre."
 
 #: pebble/process_management/process_manager.c:382
 msgid "This app uses RockyJS which is no longer supported."
@@ -3287,6 +3211,7 @@ msgstr "Sommeil de %uH %uM"
 #: pebble/services/activity/activity_insights.c:911
 msgid "New day, new you! An early night gets you back on track 💪"
 msgstr ""
+"Nouveau jour, nouveau départ! Une nuit complète pour repartir du bon pied 💪"
 
 #: pebble/services/activity/activity_insights.c:912
 msgid "Short night! Try going to bed a little earlier tonight."
@@ -3295,18 +3220,17 @@ msgstr "Nuit courte! Essayez de vous coucher un peu plus tôt ce soir."
 #: pebble/services/activity/activity_insights.c:916
 msgid "So close! A few more zzz's tonight and you're golden 😃"
 msgstr ""
+"Presque! Encore quelques heures de sommeil ce soir et vous serez au top 😃"
 
 #: pebble/services/activity/activity_insights.c:917
 msgid "Almost there! A little more sleep tonight would help."
 msgstr "Presque! Un peu plus de sommeil ce soir vous aiderait."
 
 #: pebble/services/activity/activity_insights.c:923
-#, fuzzy
-#| msgid "A long night! Great for catching up; a steady routine helps most."
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
 msgstr ""
-"Une longue nuit! C'est excellent pour rattraper votre retard, une routine "
-"stable est généralement ce qui aide le plus."
+"Une longue nuit! C'est excellent pour rattraper votre retard, conserver "
+"cette routine."
 
 #: pebble/services/activity/activity_insights.c:925
 msgid "A long night! Great for catching up; a steady routine helps most."
@@ -3577,17 +3501,16 @@ msgid ""
 "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
 "go get 'em 💪"
 msgstr ""
+"Nouveau jour, nouveau départ! Vous avez dormi %dh %dm. Ce soir une nouvelle "
+"chance d'atteindre les 7h+, on ne lâche pas 💪"
 
 #: pebble/services/activity/activity_insights.c:1523
-#, fuzzy, c-format
-#| msgid ""
-#| "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
-#| "try heading to bed earlier tonight."
+#, c-format
 msgid ""
 "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
 "early night tonight and you'll be unstoppable 👊"
 msgstr ""
-"Nuit courte? Vous avez dormi pendant %dH %dM. La plupart des adultes ont "
+"Bon matin! Vous avez dormi pendant %dh %dm. La plupart des adultes ont "
 "besoin d'au moins 7 heures de sommeil, essayez de vous coucher plus tôt ce "
 "soir."
 
@@ -3598,6 +3521,8 @@ msgid ""
 "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
 "tonight 😴"
 msgstr ""
+"Plein d'énergie presque atteint! Vous avez dormi %dh %dh. Essayez de dormir "
+"un peu plus ce soir 😴"
 
 #: pebble/services/activity/activity_insights.c:1533
 #, c-format
@@ -3605,59 +3530,49 @@ msgid ""
 "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
 "you'll be golden 😃"
 msgstr ""
+"On y est presque! Sommeil: %dh %dm. Un peu plus de sommeil et tout sera "
+"parfait 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
-#, fuzzy, c-format
-#| msgid ""
-#| "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above "
-#| "your typical. Keep it up."
+#, c-format
 msgid ""
 "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
 "keep that routine steady."
 msgstr ""
-"Vous avez eu un sommeil d'enfer! Vous avez dormi %d h %d min, soit %d%% de "
-"plus que votre moyenne. Continuez comme ça."
+"Vous avez eu un sommeil d'enfer! Vous avez dormi %dh %dmin. Beau rattrapage. "
+"Continuez comme ça."
 
 #: pebble/services/activity/activity_insights.c:1543
-#, fuzzy, c-format
-#| msgid ""
-#| "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but "
-#| "most adults do best with 7 to 9 hours."
+#, c-format
 msgid ""
 "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, "
 "but most adults do best with 7 to 9 hours."
 msgstr ""
-"Bien reposé? Vous avez dormi pendant %dH %dM. Un sommeil prolongé aide à la "
+"Quelle nuit! Vous avez dormi pendant %dh %dm. Un sommeil prolongé aide à la "
 "récupération, mais la plupart des adultes se portent mieux avec 7 à 9 heures "
 "de sommeil."
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
 #: pebble/services/activity/activity_insights.c:1551
-#, fuzzy, c-format
-#| msgid ""
-#| "You slept for %dH %dM. That's a long night! Great for recovering, but a "
-#| "regular bedtime and wake time will help you feel your best."
+#, c-format
 msgid ""
 "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
 "bedtime and wake time keep you at your best."
 msgstr ""
-"Vous avez dormi pendant %dH %dM. C'est une longue nuit! C'est excellent pour "
-"la récupération, mais une heure de coucher et de lever régulière vous aidera "
-"à vous sentir au sommet de votre forme."
+"Vous avez dormi pendant %dh %dm. Belle récupération, mais une heure de "
+"coucher et de lever régulière vous aidera à vous sentir au sommet de votre "
+"forme."
 
 #: pebble/services/activity/activity_insights.c:1553
-#, fuzzy, c-format
-#| msgid ""
-#| "You slept for %dH %dM, more than most adults need. Catching up now and "
-#| "then is fine; try to keep a steady routine."
+#, c-format
 msgid ""
 "That's a lot of sheep you just counted! You slept for %dH %dM, more than "
 "most adults need. Catching up is fine; try to keep a steady routine."
 msgstr ""
-"Vous avez dormi pendant %dH %dM, ce qui est plus que ce dont la plupart des "
-"adultes ont besoin. Rattraper son sommeil de temps en temps ne pose pas de "
-"problème, mais essayez de maintenir une routine régulière."
+"Vous avez dormi pendant %dh %dm, ce qui est plus que ce dont la plupart des "
+"adultes ont besoin. Rattraper son sommeil est bien, mais essayez de "
+"maintenir une routine régulière."
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1564
