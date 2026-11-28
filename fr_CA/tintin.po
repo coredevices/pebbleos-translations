@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-27 16:24+0000\n"
+"PO-Revision-Date: 2026-11-28 18:26+0000\n"
 "Last-Translator: Rhialto <rhialto@gmail.com>\n"
 "Language-Team: French (Canada) <https://translate.repebble.com/projects/"
 "pebbleos/watch/fr_CA/>\n"
@@ -1795,11 +1795,11 @@ msgstr "Sensibilité mouvement"
 
 #: pebble/apps/system/settings/system.c:484
 msgid "Kraepelin"
-msgstr ""
+msgstr "Kraepelin"
 
 #: pebble/apps/system/settings/system.c:485
 msgid "van Hees"
-msgstr ""
+msgstr "van Hees"
 
 #: pebble/apps/system/settings/system.c:500
 #: pebble/apps/system/settings/system.c:530
@@ -3267,7 +3267,7 @@ msgstr "J'en veux plus"
 #: pebble/services/activity/activity_insights.c:1032
 #, c-format
 msgid "Aren't naps great? You knocked out for %dH %dM!"
-msgstr "Rien ne vaut une bonne sieste! Vous avez dormi %dH %dM!"
+msgstr "Rien ne vaut une bonne sieste! Vous avez dormi %dh %dm!"
 
 #: pebble/services/activity/activity_insights.c:1048
 msgid "I didn't nap!?"
@@ -3352,7 +3352,7 @@ msgid ""
 "it rolling, hot stuff."
 msgstr ""
 "Vous continuez de bouger, je continue de compter! Vous avez accumulé %d pas "
-"aujourd'hui. Ne lâchez pas!"
+"aujourd'hui. Ne lâchez pas."
 
 #: pebble/services/activity/activity_insights.c:1410
 #, c-format
@@ -3423,7 +3423,7 @@ msgid ""
 "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
 "try heading to bed earlier tonight."
 msgstr ""
-"Nuit courte? Vous avez dormi pendant %dH %dM. La plupart des adultes ont "
+"Nuit courte? Vous avez dormi pendant %dh %dm. La plupart des adultes ont "
 "besoin d'au moins 7 heures de sommeil, essayez de vous coucher plus tôt ce "
 "soir."
 
@@ -3433,7 +3433,7 @@ msgid ""
 "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more "
 "tonight 😉"
 msgstr ""
-"Vous avez dormi pendant %dH %dM. Le sommeil est le moteur de toutes vos "
+"Vous avez dormi pendant %dh %dm. Le sommeil est le moteur de toutes vos "
 "activités, visez un peu plus ce soir. 😉"
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
@@ -3442,7 +3442,7 @@ msgstr ""
 msgid ""
 "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr ""
-"Vous avez dormi pendant %dH %dM. Vous y êtes presque! Quelques minutes de "
+"Vous avez dormi pendant %dh %dm. Vous y êtes presque! Quelques minutes de "
 "plus ce soir feront toute la différence."
 
 #: pebble/services/activity/activity_insights.c:1490
@@ -3451,7 +3451,7 @@ msgid ""
 "Good morning! You slept for %dH %dM. Just a bit more sleep would help you "
 "feel your best."
 msgstr ""
-"Bon matin! Vous avez dormi %dH %dM. Un peu plus de sommeil vous aiderait à "
+"Bon matin! Vous avez dormi %dh %dm. Un peu plus de sommeil vous aiderait à "
 "vous sentir au sommet de votre forme."
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
@@ -3461,7 +3461,7 @@ msgid ""
 "You slept for %dH %dM. A long night can help you catch up after short ones; "
 "a steady routine is what counts."
 msgstr ""
-"Vous avez dormi pendant %dH %dM. Une longue nuit peut vous aider à rattraper "
+"Vous avez dormi pendant %dh %dm. Une longue nuit peut vous aider à rattraper "
 "les nuits trop courtes, c'est la régularité de la routine qui compte."
 
 #: pebble/services/activity/activity_insights.c:1500
@@ -3470,7 +3470,7 @@ msgid ""
 "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most "
 "adults do best with 7 to 9 hours."
 msgstr ""
-"Bien reposé? Vous avez dormi pendant %dH %dM. Un sommeil prolongé aide à la "
+"Bien reposé? Vous avez dormi pendant %dh %dm. Un sommeil prolongé aide à la "
 "récupération, mais la plupart des adultes se portent mieux avec 7 à 9 heures "
 "de sommeil."
 
@@ -3480,7 +3480,7 @@ msgid ""
 "You slept for %dH %dM. That's a long night! Great for recovering, but a "
 "regular bedtime and wake time will help you feel your best."
 msgstr ""
-"Vous avez dormi pendant %dH %dM. C'est une longue nuit! C'est excellent pour "
+"Vous avez dormi pendant %dh %dm. C'est une longue nuit! C'est excellent pour "
 "la récupération, mais une heure de coucher et de lever régulière vous aidera "
 "à vous sentir au sommet de votre forme."
 
@@ -3490,7 +3490,7 @@ msgid ""
 "You slept for %dH %dM, more than most adults need. Catching up now and then "
 "is fine; try to keep a steady routine."
 msgstr ""
-"Vous avez dormi pendant %dH %dM, ce qui est plus que ce dont la plupart des "
+"Vous avez dormi pendant %dh %dm, ce qui est plus que ce dont la plupart des "
 "adultes ont besoin. Rattraper son sommeil de temps en temps ne pose pas de "
 "problème, mais essayez de maintenir une routine régulière."
 
@@ -3540,7 +3540,7 @@ msgid ""
 "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
 "keep that routine steady."
 msgstr ""
-"Vous avez eu un sommeil d'enfer! Vous avez dormi %dh %dmin. Beau rattrapage. "
+"Vous avez eu un sommeil d'enfer! Vous avez dormi %dh %dm. Beau rattrapage. "
 "Continuez comme ça."
 
 #: pebble/services/activity/activity_insights.c:1543
@@ -3581,7 +3581,7 @@ msgid ""
 "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle "
 "your day 😃."
 msgstr ""
-"Ressourcé? Vous avez dormi %dH %dM, ce qui est %d%% au-dessus de votre "
+"Ressourcé? Vous avez dormi %dh %dm, ce qui est %d%% au-dessus de votre "
 "moyenne. Allez attaquer votre journée. 😃"
 
 #: pebble/services/activity/activity_insights.c:1567
@@ -3590,8 +3590,8 @@ msgid ""
 "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your "
 "typical. Keep it up."
 msgstr ""
-"Vous avez eu un sommeil d'enfer! Vous avez dormi %d h %d min, soit %d%% de "
-"plus que votre moyenne. Continuez comme ça."
+"Vous avez eu un sommeil d'enfer! Vous avez dormi %dh %dm, soit %d%% de plus "
+"que votre moyenne. Continuez comme ça."
 
 #: pebble/services/activity/activity_insights.c:1570
 #, c-format
@@ -3599,8 +3599,8 @@ msgid ""
 "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do "
 "it again tonight, sleep master."
 msgstr ""
-"Debout là! Vous avez dormi %d h %d min, soit %d%% de plus que votre moyenne. "
-"À refaire la nuit prochaine!"
+"Debout là! Vous avez dormi %dh %dm, soit %d%% de plus que votre moyenne. À "
+"refaire la nuit prochaine."
 
 #: pebble/services/activity/activity_insights.c:1573
 #, c-format
@@ -3608,7 +3608,7 @@ msgid ""
 "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. "
 "That's gotta feel good!"
 msgstr ""
-"Mmmm... quelle nuit! Vous avez dormi %dH %dM, ce qui est %d%% de plus que "
+"Mmmm... quelle nuit! Vous avez dormi %dh %dm, ce qui est %d%% de plus que "
 "d'habitude. Ça doit faire du bien!"
 
 #: pebble/services/activity/activity_insights.c:1576
@@ -3617,8 +3617,8 @@ msgid ""
 "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% "
 "above your typical. Boom shakalaka."
 msgstr ""
-"Ça fait beaucoup de moutons comptés! Vous avez dormi %d h %d min, soit %d%% "
-"de plus que votre moyenne."
+"Ça fait beaucoup de moutons comptés! Vous avez dormi %dh %dm, soit %d%% de "
+"plus que votre moyenne."
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1586
@@ -3627,7 +3627,7 @@ msgid ""
 "Good mornin’. You slept for %dH %dM. Every good day begins with a solid "
 "night’s sleep...kinda like that one 😉 Keep it up!"
 msgstr ""
-"Bon matin! Vous avez dormi %dH %dM. Toutes les bonnes journées commencent "
+"Bon matin! Vous avez dormi %dh %dm. Toutes les bonnes journées commencent "
 "par une bonne nuit de sommeil... un peu comme celle-ci 😉 Continuez comme ça!"
 
 #: pebble/services/activity/activity_insights.c:1589
@@ -3636,8 +3636,8 @@ msgid ""
 "Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
 "you're doing 😃."
 msgstr ""
-"Bon matin! Vous avez dormi %d h %d min. La constance est la clé, continuez "
-"comme ça. 😃"
+"Bon matin! Vous avez dormi %dh %dm. La constance est la clé, continuez comme "
+"ça. 😃"
 
 #: pebble/services/activity/activity_insights.c:1592
 #, c-format
@@ -3645,14 +3645,14 @@ msgid ""
 "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly "
 "ritual. You deserve it."
 msgstr ""
-"Vous avez dormi comme un ours! Vous avez dormi %d h %d min. Faites-en un "
-"rituel quotidien, vous le méritez."
+"Vous avez dormi comme un ours! Vous avez dormi %dh %dm. Faites-en un rituel "
+"quotidien, vous le méritez."
 
 #: pebble/services/activity/activity_insights.c:1594
 #, c-format
 msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
 msgstr ""
-"Vous vous sentez bien? Vous avez dormi %dH %dM. Plus rien ne peut vous "
+"Vous vous sentez bien? Vous avez dormi %dh %dm. Plus rien ne peut vous "
 "arrêter maintenant. 👊"
 
 #. / Sleep notification on wake up, slept below their typical sleep duration
@@ -3662,7 +3662,7 @@ msgid ""
 "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try "
 "to get more tonight!"
 msgstr ""
-"Un peu fatigué(e)? Vous avez dormi %dH %dM, soit %d%% en dessous de votre "
+"Un peu fatigué(e)? Vous avez dormi %dh %dm, soit %d%% en dessous de votre "
 "moyenne. Essayez de dormir un peu plus ce soir!"
 
 #: pebble/services/activity/activity_insights.c:1606
@@ -3671,9 +3671,9 @@ msgid ""
 "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is "
 "important for everything you do-try getting more shut eye tonight!"
 msgstr ""
-"Dans les vapes? Vous avez dormi %d h %d min, soit %d%% de moins que "
-"d’habitude. Le sommeil est important pour tout ce que vous faites, essayez "
-"de dormir un peu plus la nuit prochaine!"
+"Dans les vapes? Vous avez dormi %dh %dm, soit %d%% de moins que d’habitude. "
+"Le sommeil est important pour tout ce que vous faites, essayez de dormir un "
+"peu plus la nuit prochaine!"
 
 #: pebble/services/activity/activity_insights.c:1609
 #, c-format
@@ -3681,8 +3681,8 @@ msgid ""
 "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's "
 "not your best, but there's always tonight."
 msgstr ""
-"Nouvelle journée! Vous avez dormi %dH %dM, soit %d%% en dessous de votre "
-"moyenne. Ce n'est pas votre meilleure nuit, peut-être la prochaine?"
+"Nouvelle journée! Vous avez dormi %dh %dm, soit %d%% en dessous de votre "
+"moyenne. Ce n'est pas votre meilleure nuit, voyons voir la prochaine."
 
 #: pebble/services/activity/activity_insights.c:1612
 #, c-format
@@ -3690,7 +3690,7 @@ msgid ""
 "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go "
 "crush your day and then get back in bed 😉"
 msgstr ""
-"Booooon matin! Sommeil de %dH %dM, soit %d%% sous votre moyenne. Allez tout "
+"Booooon matin! Sommeil de %dh %dm, soit %d%% sous votre moyenne. Allez tout "
 "donner aujourd'hui et retournez vous coucher après. 😉"
 
 #: pebble/services/activity/activity_insights.c:1619
@@ -3699,7 +3699,7 @@ msgid ""
 "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for "
 "all your great ideas–how 'bout getting more tonight?"
 msgstr ""
-"Vous avez dormi %d h %d min, ce qui est %d%% en dessous de votre moyenne. Le "
+"Vous avez dormi %dh %dm, ce qui est %d%% en dessous de votre moyenne. Le "
 "sommeil est essentiel pour nourrir vos idées, et si vous dormiez un peu plus "
 "la nuit prochaine?"
 
@@ -3709,7 +3709,7 @@ msgid ""
 "You only slept for %dH %dM which is %d%% below your typical. We know you're "
 "busy, but try getting more tonight. We believe in you 😉"
 msgstr ""
-"Vous n'avez dormi que %d h %d min, soit %d%% de moins que d'habitude. On "
+"Vous n'avez dormi que %dh %dm, soit %d%% de moins que d'habitude. On "
 "comprend que vous êtes occupé(e) mais essayez de dormir plus ce soir. On "
 "croit en vous. 😉"
 
@@ -3719,8 +3719,8 @@ msgid ""
 "You slept for %dH %dM which is %d%% below your typical. We know stuff "
 "happens; take another crack at it tonight."
 msgstr ""
-"Sommeil de %dH %dM, soit %d%% en dessous de votre moyenne. Ça arrive, on "
-"reprend ça ce soir!"
+"Sommeil de %dh %dm, soit %d%% en dessous de votre moyenne. Ça arrive, on "
+"reprend ça ce soir."
 
 #: pebble/services/activity/activity_insights.c:1710
 #, c-format
