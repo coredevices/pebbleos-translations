@@ -206,13 +206,13 @@ msgid "%I:%M:%S %p"
 msgstr "%p %I:%M:%S"
 
 #: pebble/applib/pbl_std/timelocal.c:64
-#: pebble/applib/ui/date_time_selection_window_private.c:74
+#: pebble/applib/ui/date_time_selection_window_private.c:75
 #: pebble/apps/system/weather/expanded_view.c:133
 msgid "AM"
 msgstr "AM"
 
 #: pebble/applib/pbl_std/timelocal.c:65
-#: pebble/applib/ui/date_time_selection_window_private.c:76
+#: pebble/applib/ui/date_time_selection_window_private.c:77
 #: pebble/apps/system/weather/expanded_view.c:133
 msgid "PM"
 msgstr "PM"
@@ -562,81 +562,81 @@ msgstr "初期化中..."
 msgid "Decline dialog."
 msgstr "キャンセル用の画面です。"
 
-#: pebble/apps/system/alarms/alarm_detail.c:63
+#: pebble/apps/system/alarms/alarm_detail.c:62
 #, c-format
 msgid "Snooze delay set to %d minutes"
 msgstr "スヌーズを%d分に設定しました"
 
-#: pebble/apps/system/alarms/alarm_detail.c:275
+#: pebble/apps/system/alarms/alarm_detail.c:274
 #: pebble/apps/system/settings/quiet_time.c:337
 msgid "Delete"
 msgstr "削除"
 
-#: pebble/apps/system/alarms/alarm_detail.c:281
+#: pebble/apps/system/alarms/alarm_detail.c:280
 #: pebble/apps/system/settings/quiet_time.c:314
 msgid "Disable"
 msgstr "無効"
 
-#: pebble/apps/system/alarms/alarm_detail.c:281
+#: pebble/apps/system/alarms/alarm_detail.c:280
 #: pebble/apps/system/settings/quiet_time.c:318
 msgid "Enable"
 msgstr "有効"
 
-#: pebble/apps/system/alarms/alarm_detail.c:286
+#: pebble/apps/system/alarms/alarm_detail.c:285
 #: pebble/apps/system/alarms/alarm_editor.c:163
 msgid "Change Time"
 msgstr "時刻の変更"
 
-#: pebble/apps/system/alarms/alarm_detail.c:291
+#: pebble/apps/system/alarms/alarm_detail.c:290
 #: pebble/apps/system/settings/quiet_time.c:332
 msgid "Change Days"
 msgstr "曜日の変更"
 
-#: pebble/apps/system/alarms/alarm_detail.c:296
+#: pebble/apps/system/alarms/alarm_detail.c:295
 msgid "Convert to Basic Alarm"
 msgstr "通常のアラームに変更"
 
-#: pebble/apps/system/alarms/alarm_detail.c:297
+#: pebble/apps/system/alarms/alarm_detail.c:296
 msgid "Convert to Smart Alarm"
 msgstr "スマートアラームに変更"
 
-#: pebble/apps/system/alarms/alarm_detail.c:303
+#: pebble/apps/system/alarms/alarm_detail.c:302
 msgid "Sound"
 msgstr "アラーム音"
 
-#: pebble/apps/system/alarms/alarm_detail.c:309
+#: pebble/apps/system/alarms/alarm_detail.c:308
 msgid "Vibration: On"
 msgstr "振動：オン"
 
-#: pebble/apps/system/alarms/alarm_detail.c:310
+#: pebble/apps/system/alarms/alarm_detail.c:309
 msgid "Vibration: Off"
 msgstr "振動：オフ"
 
-#: pebble/apps/system/alarms/alarm_detail.c:315
+#: pebble/apps/system/alarms/alarm_detail.c:314
 msgid "Snooze Delay"
 msgstr "スヌーズの間隔"
 
-#: pebble/apps/system/alarms/alarm_detail.c:326
+#: pebble/apps/system/alarms/alarm_detail.c:325
 msgid "5 minutes"
 msgstr "5分"
 
-#: pebble/apps/system/alarms/alarm_detail.c:326
+#: pebble/apps/system/alarms/alarm_detail.c:325
 msgid "10 minutes"
 msgstr "10分"
 
-#: pebble/apps/system/alarms/alarm_detail.c:326
+#: pebble/apps/system/alarms/alarm_detail.c:325
 msgid "15 minutes"
 msgstr "15分"
 
-#: pebble/apps/system/alarms/alarm_detail.c:327
+#: pebble/apps/system/alarms/alarm_detail.c:326
 msgid "30 minutes"
 msgstr "30分"
 
-#: pebble/apps/system/alarms/alarm_detail.c:327
+#: pebble/apps/system/alarms/alarm_detail.c:326
 msgid "1 hour"
 msgstr "1時間"
 
-#: pebble/apps/system/alarms/alarm_detail.c:353
+#: pebble/apps/system/alarms/alarm_detail.c:352
 msgctxt "AlarmSound"
 msgid "Off"
 msgstr "オフ"
@@ -664,7 +664,7 @@ msgstr "通常のアラーム"
 
 #: pebble/apps/system/alarms/alarm_editor.c:261
 #: pebble/apps/system/alarms/alarms.c:351 pebble/services/alarms/alarm.c:461
-#: pebble/services/alarms/alarm_pin.c:77
+#: pebble/services/alarms/alarm_pin.c:78
 msgid "Smart Alarm"
 msgstr "スマートアラーム"
 
@@ -727,12 +727,12 @@ msgid "kcal"
 msgstr "kcal"
 
 #: pebble/apps/system/health/activity_detail_card.c:48
-#: pebble/services/activity/activity_insights.c:1839
+#: pebble/services/activity/activity_insights.c:1836
 msgid "mi"
 msgstr "mi"
 
 #: pebble/apps/system/health/activity_detail_card.c:48
-#: pebble/services/activity/activity_insights.c:1840
+#: pebble/services/activity/activity_insights.c:1837
 msgid "km"
 msgstr "km"
 
@@ -774,7 +774,7 @@ msgstr "%a: "
 msgid "SMTWTFS"
 msgstr "SMTWTFS"
 
-#: pebble/apps/system/health/health.c:79
+#: pebble/apps/system/health/health.c:78
 msgid ""
 "Psst! Want smart tips about your activity and sleep? You can enable Insights "
 "in the mobile app."
@@ -782,20 +782,20 @@ msgstr ""
 "ちょっとお知らせ！活動や睡眠に役立つアドバイスを受け取りませんか？"
 "スマートフォンのPebbleアプリで「インサイト」をオンにできます。"
 
-#: pebble/apps/system/health/health.c:111
+#: pebble/apps/system/health/health.c:110
 msgid ""
 "Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
 msgstr ""
 "歩数や睡眠などを記録しましょう！スマートフォンのPebbleアプリで「Pebble ヘルス"
 "」をオンにしてください。"
 
-#: pebble/apps/system/health/health.c:120
+#: pebble/apps/system/health/health.c:119
 msgid "Health requires the time to be synced. Please connect your phone."
 msgstr ""
 "Pebble ヘルスを使うには、時刻の同期が必要です。スマートフォンと接続してくださ"
 "い。"
 
-#: pebble/apps/system/health/health.c:187
+#: pebble/apps/system/health/health.c:186
 #: pebble/apps/system/settings/health.c:303
 #: pebble/services/timeline/timeline.c:943
 msgid "Health"
@@ -820,17 +820,17 @@ msgid "%d–%d BPM"
 msgstr "%d～%d回/分"
 
 #: pebble/apps/system/health/hr_detail_card.c:91
-#: pebble/services/activity/activity_insights.c:1945
+#: pebble/services/activity/activity_insights.c:1942
 msgid "Fat Burn"
 msgstr "脂肪燃焼"
 
 #: pebble/apps/system/health/hr_detail_card.c:94
-#: pebble/services/activity/activity_insights.c:1952
+#: pebble/services/activity/activity_insights.c:1949
 msgid "Endurance"
 msgstr "持久力"
 
 #: pebble/apps/system/health/hr_detail_card.c:97
-#: pebble/services/activity/activity_insights.c:1959
+#: pebble/services/activity/activity_insights.c:1956
 msgid "Performance"
 msgstr "高強度"
 
@@ -978,7 +978,7 @@ msgstr "リマインダー"
 
 #: pebble/apps/system/send_text/send_text.c:197
 #: pebble/apps/system/settings/health.c:184
-#: pebble/services/phone_call/util.c:17
+#: pebble/services/phone_call/util.c:18
 msgid "Unknown"
 msgstr "不明"
 
@@ -1231,7 +1231,9 @@ msgstr "表示時間"
 msgid "Timeout"
 msgstr "表示時間"
 
-#: pebble/apps/system/settings/display.c:239 pebble/services/vibes/vibes.def:19
+#: pebble/apps/system/settings/display.c:239
+#: pebble/include/pebble/services/vibes/vibes.def:19
+#: pebble/services/vibes/vibes.def:19
 msgid "Double Tap"
 msgstr "2回タップ"
 
@@ -2900,19 +2902,19 @@ msgstr "運動画面を開く"
 #. / Workout Label
 #: pebble/apps/system/workout/utils.c:95
 #: pebble/apps/system/workout/workout.c:269
-#: pebble/services/activity/activity_insights.c:1863
+#: pebble/services/activity/activity_insights.c:1860
 msgid "Workout"
 msgstr "運動"
 
 #. / Walk Label
 #: pebble/apps/system/workout/utils.c:98
-#: pebble/services/activity/activity_insights.c:1861
+#: pebble/services/activity/activity_insights.c:1858
 msgid "Walk"
 msgstr "ウォーキング"
 
 #. / Run Label
 #: pebble/apps/system/workout/utils.c:101
-#: pebble/services/activity/activity_insights.c:1859
+#: pebble/services/activity/activity_insights.c:1856
 msgid "Run"
 msgstr "ランニング"
 
@@ -2992,12 +2994,74 @@ msgstr "%d"
 msgid "%B %e"
 msgstr "%B%e日"
 
-#: pebble/popups/alarm_popup.c:60
+#: pebble/include/pebble/services/vibes/vibes.def:4
+#: pebble/services/vibes/vibes.def:4
+msgctxt "NotifVibe"
+msgid "Disabled"
+msgstr "無効"
+
+#. / Standard vibration pattern option that has a low intensity
+#: pebble/include/pebble/services/vibes/vibes.def:5
+#: pebble/include/pebble/services/vibes/vibes.def:6
+#: pebble/services/vibes/vibe_intensity.c:39 pebble/services/vibes/vibes.def:5
+#: pebble/services/vibes/vibes.def:6
+msgid "Standard - Low"
+msgstr "標準・弱"
+
+#. / Standard vibration pattern option that has a high intensity
+#: pebble/include/pebble/services/vibes/vibes.def:7
+#: pebble/include/pebble/services/vibes/vibes.def:8
+#: pebble/services/vibes/vibe_intensity.c:47 pebble/services/vibes/vibes.def:7
+#: pebble/services/vibes/vibes.def:8
+msgid "Standard - High"
+msgstr "標準・強"
+
+#: pebble/include/pebble/services/vibes/vibes.def:9
+#: pebble/services/vibes/vibes.def:9
+msgid "Pulse"
+msgstr "パルス"
+
+#: pebble/include/pebble/services/vibes/vibes.def:10
+#: pebble/services/vibes/vibes.def:10
+msgid "Nudge Nudge"
+msgstr "トントン"
+
+#: pebble/include/pebble/services/vibes/vibes.def:11
+#: pebble/services/vibes/vibes.def:11
+msgid "Jackhammer"
+msgstr "激しい振動"
+
+#: pebble/include/pebble/services/vibes/vibes.def:15
+#: pebble/services/vibes/vibes.def:15
+msgid "Gentle"
+msgstr "やさしい振動"
+
+#: pebble/include/pebble/services/vibes/vibes.def:16
+#: pebble/services/vibes/vibes.def:16
+msgid "Double Pulse Medium"
+msgstr "ダブルパルス・中"
+
+#: pebble/include/pebble/services/vibes/vibes.def:17
+#: pebble/services/vibes/vibes.def:17
+msgid "Pebble Morse"
+msgstr "Pebbleモールス"
+
+#: pebble/include/pebble/services/vibes/vibes.def:18
+#: pebble/services/vibes/vibes.def:18
+msgid "Heartbeat"
+msgstr "心拍"
+
+#: pebble/include/pebble/services/vibes/vibes.def:20
+#: pebble/services/vibes/vibes.def:20
+msgid "Wave"
+msgstr "ウェーブ"
+
+#: pebble/popups/alarm_popup.c:59
 #, c-format
 msgid "Snooze for %d minutes"
 msgstr "%d分間スヌーズ"
 
-#: pebble/popups/alarm_popup.c:78
+#: pebble/popups/alarm_popup.c:77
 msgid "Alarm dismissed"
 msgstr "アラームを停止しました"
 
@@ -3773,87 +3837,87 @@ msgstr ""
 msgid "%u Steps"
 msgstr "%u歩"
 
-#: pebble/services/activity/activity_insights.c:1792
+#: pebble/services/activity/activity_insights.c:1789
 msgid "Didn’t that walk feel good?"
 msgstr "散歩は気持ちよかったですか？"
 
-#: pebble/services/activity/activity_insights.c:1793
+#: pebble/services/activity/activity_insights.c:1790
 msgid "Way to keep it active!"
 msgstr "元気に動けていますね！"
 
-#: pebble/services/activity/activity_insights.c:1794
+#: pebble/services/activity/activity_insights.c:1791
 msgid "You got the moves!"
 msgstr "いい動きです！"
 
-#: pebble/services/activity/activity_insights.c:1795
+#: pebble/services/activity/activity_insights.c:1792
 msgid "Gettin' your step on?"
 msgstr "今日も歩いていますか？"
 
-#: pebble/services/activity/activity_insights.c:1805
+#: pebble/services/activity/activity_insights.c:1802
 msgid "Feelin' hot? Cause you're on 🔥"
 msgstr "熱くなってきましたか？絶好調です 🔥"
 
-#: pebble/services/activity/activity_insights.c:1806
+#: pebble/services/activity/activity_insights.c:1803
 msgid "Hey lightning bolt, way to go!"
 msgstr "稲妻みたいな勢いですね！すごい！"
 
-#: pebble/services/activity/activity_insights.c:1807
+#: pebble/services/activity/activity_insights.c:1804
 msgid "You're a machine!"
 msgstr "まるで機械のような力強さ！"
 
-#: pebble/services/activity/activity_insights.c:1808
+#: pebble/services/activity/activity_insights.c:1805
 msgid "Hey speedster, we can barely keep up!"
 msgstr "速すぎてついていけません！"
 
-#: pebble/services/activity/activity_insights.c:1809
+#: pebble/services/activity/activity_insights.c:1806
 msgid "Way to show us what you're made of 👊"
 msgstr "すごい力を見せてくれましたね 👊"
 
-#: pebble/services/activity/activity_insights.c:1819
+#: pebble/services/activity/activity_insights.c:1816
 msgid "Workin' up a sweat?"
 msgstr "いい汗かいていますか？"
 
-#: pebble/services/activity/activity_insights.c:1820
+#: pebble/services/activity/activity_insights.c:1817
 msgid "Well done 💪"
 msgstr "よく頑張りました 💪"
 
-#: pebble/services/activity/activity_insights.c:1821
+#: pebble/services/activity/activity_insights.c:1818
 msgid "Endorphin rush?"
 msgstr "気分が上がってきましたか？"
 
-#: pebble/services/activity/activity_insights.c:1822
+#: pebble/services/activity/activity_insights.c:1819
 msgid "Can't stop, won't stop 👊"
 msgstr "まだまだ止まりません 👊"
 
-#: pebble/services/activity/activity_insights.c:1823
+#: pebble/services/activity/activity_insights.c:1820
 msgid "Keepin' that heart healthy! ❤"
 msgstr "心臓も元気に保ちましょう ❤"
 
-#: pebble/services/activity/activity_insights.c:1852
-#: pebble/services/activity/activity_insights.c:1944
-#: pebble/services/activity/activity_insights.c:1951
-#: pebble/services/activity/activity_insights.c:1958
+#: pebble/services/activity/activity_insights.c:1849
+#: pebble/services/activity/activity_insights.c:1941
+#: pebble/services/activity/activity_insights.c:1948
+#: pebble/services/activity/activity_insights.c:1955
 #, c-format
 msgid "%d Min"
 msgstr "%d分"
 
-#: pebble/services/activity/activity_insights.c:1881
+#: pebble/services/activity/activity_insights.c:1878
 msgid "Avg Pace"
 msgstr "平均ペース"
 
-#: pebble/services/activity/activity_insights.c:1897
+#: pebble/services/activity/activity_insights.c:1894
 msgid "Distance"
 msgstr "距離"
 
-#: pebble/services/activity/activity_insights.c:1909
+#: pebble/services/activity/activity_insights.c:1906
 msgid "Steps"
 msgstr "歩数"
 
-#: pebble/services/activity/activity_insights.c:1923
+#: pebble/services/activity/activity_insights.c:1920
 msgid "Active Calories"
 msgstr "活動中の消費カロリー"
 
-#: pebble/services/activity/activity_insights.c:1936
+#: pebble/services/activity/activity_insights.c:1933
 msgid "Avg HR"
 msgstr "平均心拍数"
 
@@ -3889,7 +3953,7 @@ msgstr "min"
 msgid "%d.%d"
 msgstr "%d.%d"
 
-#: pebble/services/alarms/alarm.c:461 pebble/services/alarms/alarm_pin.c:77
+#: pebble/services/alarms/alarm.c:461 pebble/services/alarms/alarm_pin.c:78
 msgid "Alarm"
 msgstr "アラーム"
 
@@ -3957,7 +4021,7 @@ msgstr "毎週金曜"
 msgid "Saturdays"
 msgstr "毎週土曜"
 
-#: pebble/services/alarms/alarm_pin.c:90
+#: pebble/services/alarms/alarm_pin.c:91
 msgid "Edit"
 msgstr "編集"
 
@@ -4176,11 +4240,11 @@ msgstr "添付ファイルを送信しました"
 msgid "Call Back"
 msgstr "折り返し電話"
 
-#: pebble/services/notifications/ancs/ancs_notifications.c:439
+#: pebble/services/notifications/ancs/ancs_notifications.c:440
 msgid "iPhone Notifications Blocked"
 msgstr "iPhoneからの通知がブロックされています"
 
-#: pebble/services/notifications/ancs/ancs_notifications.c:442
+#: pebble/services/notifications/ancs/ancs_notifications.c:443
 msgid ""
 "Your iPhone is not sharing notifications with this watch. On your iPhone, "
 "open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share "
@@ -4341,59 +4405,10 @@ msgstr "日の出"
 msgid "Sunset"
 msgstr "日の入り"
 
-#. / Standard vibration pattern option that has a low intensity
-#: pebble/services/vibes/vibe_intensity.c:38 pebble/services/vibes/vibes.def:5
-#: pebble/services/vibes/vibes.def:6
-msgid "Standard - Low"
-msgstr "標準・弱"
-
 #. / Standard vibration pattern option that has a medium intensity
-#: pebble/services/vibes/vibe_intensity.c:42
+#: pebble/services/vibes/vibe_intensity.c:43
 msgid "Standard - Medium"
 msgstr "標準・中"
-
-#. / Standard vibration pattern option that has a high intensity
-#: pebble/services/vibes/vibe_intensity.c:46 pebble/services/vibes/vibes.def:7
-#: pebble/services/vibes/vibes.def:8
-msgid "Standard - High"
-msgstr "標準・強"
-
-#: pebble/services/vibes/vibes.def:4
-msgctxt "NotifVibe"
-msgid "Disabled"
-msgstr "無効"
-
-#: pebble/services/vibes/vibes.def:9
-msgid "Pulse"
-msgstr "パルス"
-
-#: pebble/services/vibes/vibes.def:10
-msgid "Nudge Nudge"
-msgstr "トントン"
-
-#: pebble/services/vibes/vibes.def:11
-msgid "Jackhammer"
-msgstr "激しい振動"
-
-#: pebble/services/vibes/vibes.def:15
-msgid "Gentle"
-msgstr "やさしい振動"
-
-#: pebble/services/vibes/vibes.def:16
-msgid "Double Pulse Medium"
-msgstr "ダブルパルス・中"
-
-#: pebble/services/vibes/vibes.def:17
-msgid "Pebble Morse"
-msgstr "Pebbleモールス"
-
-#: pebble/services/vibes/vibes.def:18
-msgid "Heartbeat"
-msgstr "心拍"
-
-#: pebble/services/vibes/vibes.def:20
-msgid "Wave"
-msgstr "ウェーブ"
 
 #: pebble/shell/normal/battery_ui.c:357
 msgid "Fully Charged"
