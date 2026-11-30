@@ -5,7 +5,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
 "PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: 张华威 <huaweizhang276@gmail.com>\n"
+"Last-Translator: Howard Kuang <kuangxilai@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "translate.repebble.com/projects/pebbleos/watch/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -562,7 +562,7 @@ msgstr "正在重试"
 
 #: pebble/applib/voice/voice_window.c:686
 msgid "Retrying offline"
-msgstr "正在离线重试"
+msgstr "正在采用离线模型重试"
 
 #: pebble/applib/voice/voice_window.c:1135
 msgid "Listening"
@@ -745,7 +745,7 @@ msgstr "失败"
 
 #: pebble/apps/system/health/activity_detail_card.c:37
 msgid "kcal"
-msgstr "kcal"
+msgstr "千卡路里"
 
 #: pebble/apps/system/health/activity_detail_card.c:48
 #: pebble/services/activity/activity_insights.c:1836
@@ -2287,7 +2287,7 @@ msgstr " 小时"
 #. / "Golden hour" abbreviated, for where the full label does not fit
 #: pebble/apps/system/weather/expanded_view.c:238
 msgid "Golden hr"
-msgstr ""
+msgstr "黄金时段"
 
 #: pebble/apps/system/weather/expanded_view.c:872
 #: pebble/apps/system/weather/globe_view.c:3730
@@ -3382,7 +3382,7 @@ msgstr "%uH %uM 睡眠"
 
 #: pebble/services/activity/activity_insights.c:911
 msgid "New day, new you! An early night gets you back on track 💪"
-msgstr ""
+msgstr "新的一天，新的自己！早睡可以让您第二天更有精力！"
 
 #: pebble/services/activity/activity_insights.c:912
 msgid "Short night! Try going to bed a little earlier tonight."
@@ -3635,6 +3635,8 @@ msgid ""
 "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
 "early night tonight and you'll be unstoppable 👊"
 msgstr ""
+"早上好，您昨晚睡了 %dH小时%d分钟。绝大部分的成年人每天都需要睡满至少七个小时"
+"，今晚早点睡，您第二天会感到势不可挡👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
