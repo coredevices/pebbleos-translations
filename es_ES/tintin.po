@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: 38.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
-"PO-Revision-Date: 2026-10-22 15:23+0000\n"
-"Last-Translator: Gerard Marull Paretas <gerard@teslabs.com>\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"Last-Translator: Javier de la Torre Martinez <dekland.ab@gmail.com>\n"
 "Language-Team: Spanish <https://translate.repebble.com/projects/pebbleos/"
 "watch/es/>\n"
 "Language: es_ES\n"
@@ -533,11 +533,11 @@ msgstr "¿Perdón? Prueba otra vez."
 
 #: pebble/applib/voice/voice_window.c:683
 msgid "Retrying"
-msgstr ""
+msgstr "Reintentando"
 
 #: pebble/applib/voice/voice_window.c:686
 msgid "Retrying offline"
-msgstr ""
+msgstr "Reintentando sin conexión"
 
 #: pebble/applib/voice/voice_window.c:1135
 msgid "Listening"
@@ -1124,12 +1124,12 @@ msgstr "Programación"
 
 #: pebble/apps/system/settings/dark_mode_menu.c:77
 msgid "DARK MODE"
-msgstr ""
+msgstr "MODO OSCURO"
 
 #: pebble/apps/system/settings/dark_mode_menu.c:77
 #: pebble/apps/system/settings/themes.c:158
 msgid "Dark Mode"
-msgstr ""
+msgstr "Modo Oscuro"
 
 #: pebble/apps/system/settings/display.c:96
 #: pebble/apps/system/settings/display.c:752
@@ -1397,7 +1397,7 @@ msgstr "Millas"
 
 #: pebble/apps/system/settings/health.c:31
 msgid "Playful"
-msgstr ""
+msgstr "Juguetón"
 
 #: pebble/apps/system/settings/health.c:42
 msgid "5 Minutes"
@@ -1804,7 +1804,7 @@ msgstr "Sensibilidad de movimiento"
 
 #: pebble/apps/system/settings/system.c:497
 msgid "Kraepelin"
-msgstr ""
+msgstr "Kraepelin"
 
 #: pebble/apps/system/settings/system.c:498
 msgid "van Hees"
@@ -3208,7 +3208,7 @@ msgstr "Esta app necesita una nueva versión del firmware Pebble."
 
 #: pebble/process_management/process_manager.c:336
 msgid "This app needs hardware this watch does not have."
-msgstr ""
+msgstr "Esta aplicación requiere un hardware del que este reloj no dispone."
 
 #: pebble/process_management/process_manager.c:382
 msgid "This app uses RockyJS which is no longer supported."
@@ -3365,26 +3365,34 @@ msgstr "%uH %uM sueño"
 #: pebble/services/activity/activity_insights.c:911
 msgid "New day, new you! An early night gets you back on track 💪"
 msgstr ""
+"¡Nuevo día, nueva versión de ti! Acostarse temprano te ayuda a retomar el "
+"buen camino 💪"
 
 #: pebble/services/activity/activity_insights.c:912
 msgid "Short night! Try going to bed a little earlier tonight."
-msgstr ""
+msgstr "¡Noche corta! Intenta acostarte un poco más temprano esta noche."
 
 #: pebble/services/activity/activity_insights.c:916
 msgid "So close! A few more zzz's tonight and you're golden 😃"
 msgstr ""
+"¡Ya casi! Unas cuantas horas más de sueño esta noche y listo, ¡quedarás como "
+"nuevo! 😃"
 
 #: pebble/services/activity/activity_insights.c:917
 msgid "Almost there! A little more sleep tonight would help."
-msgstr ""
+msgstr "¡Ya casi estamos! Dormir un poco más esta noche ayudaría."
 
 #: pebble/services/activity/activity_insights.c:923
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
 msgstr ""
+"¡Un sueño reparador! Es ideal para recuperar horas de descanso; mantén una "
+"rutina constante."
 
 #: pebble/services/activity/activity_insights.c:925
 msgid "A long night! Great for catching up; a steady routine helps most."
 msgstr ""
+"¡Una noche larga! Viene muy bien para ponerse al día; una rutina constante "
+"suele ser de gran ayuda."
 
 #: pebble/services/activity/activity_insights.c:958
 msgid "Nap Time"
@@ -3568,6 +3576,8 @@ msgid ""
 "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
 "try heading to bed earlier tonight."
 msgstr ""
+"¿Noche corta? Has dormido %dH %dM. La mayoría de los adultos necesitan al "
+"menos 7 horas; intenta acostarte más temprano esta noche."
 
 #: pebble/services/activity/activity_insights.c:1480
 #, c-format
@@ -3575,6 +3585,8 @@ msgid ""
 "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more "
 "tonight 😉"
 msgstr ""
+"Dormiste %dH %dM. El sueño impulsa todo lo que haces; ¡intentemos dormir más "
+"esta noche! 😉"
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1488
@@ -3582,6 +3594,8 @@ msgstr ""
 msgid ""
 "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr ""
+"Dormiste %dH %dM. ¡Ya casi lo logras! Un poco más esta noche marcará una "
+"gran diferencia."
 
 #: pebble/services/activity/activity_insights.c:1490
 #, fuzzy, c-format
@@ -3602,6 +3616,8 @@ msgid ""
 "You slept for %dH %dM. A long night can help you catch up after short ones; "
 "a steady routine is what counts."
 msgstr ""
+"Dormiste %dH %dM. Una noche larga puede ayudarte a recuperar el sueño tras "
+"noches más breves; lo que realmente importa es mantener una rutina constante."
 
 #: pebble/services/activity/activity_insights.c:1500
 #, c-format
@@ -3609,6 +3625,9 @@ msgid ""
 "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most "
 "adults do best with 7 to 9 hours."
 msgstr ""
+"¿Has descansado bien? Has dormido %dH %dM. Dormir más ayuda a recuperarse, "
+"pero la mayoría de los adultos obtienen mejores resultados con entre 7 y 9 "
+"horas de sueño."
 
 #: pebble/services/activity/activity_insights.c:1509
 #, c-format
@@ -3616,6 +3635,9 @@ msgid ""
 "You slept for %dH %dM. That's a long night! Great for recovering, but a "
 "regular bedtime and wake time will help you feel your best."
 msgstr ""
+"Dormiste %dH %dM. ¡Ha sido una noche larga! Es excelente para recuperarse, "
+"pero mantener un horario regular para acostarte y despertarte te ayudará a "
+"sentirte lo mejor posible."
 
 #: pebble/services/activity/activity_insights.c:1512
 #, c-format
@@ -3623,6 +3645,9 @@ msgid ""
 "You slept for %dH %dM, more than most adults need. Catching up now and then "
 "is fine; try to keep a steady routine."
 msgstr ""
+"Dormiste %dH %dM, más de lo que necesitan la mayoría de los adultos. "
+"Recuperar el sueño de vez en cuando está bien; intenta mantener una rutina "
+"constante."
 
 #. / Playful sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1521
@@ -3631,6 +3656,8 @@ msgid ""
 "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
 "go get 'em 💪"
 msgstr ""
+"¡Nuevo día, nueva versión de ti! Dormiste %dH %dM. Esta noche tienes una "
+"nueva oportunidad para alcanzar más de 7 horas; ¡a por ello! 💪"
 
 #: pebble/services/activity/activity_insights.c:1523
 #, c-format
@@ -3638,6 +3665,8 @@ msgid ""
 "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
 "early night tonight and you'll be unstoppable 👊"
 msgstr ""
+"¡Buenos días! Has dormido %dH %dM. La mayoría de los adultos necesitan al "
+"menos 7 horas; acuéstate temprano esta noche y serás imparable 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
@@ -3646,6 +3675,8 @@ msgid ""
 "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
 "tonight 😴"
 msgstr ""
+"¡Casi a tope de energía! Has dormido %dH %dM. ¡Intenta descansar un poco más "
+"esta noche! 😴"
 
 #: pebble/services/activity/activity_insights.c:1533
 #, c-format
@@ -3653,6 +3684,8 @@ msgid ""
 "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
 "you'll be golden 😃"
 msgstr ""
+"¡Casi lo logras! Dormiste %dH %dM. ¡Intenta dormir un poquito más esta noche "
+"y estarás perfecto! 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
@@ -3686,6 +3719,9 @@ msgid ""
 "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
 "bedtime and wake time keep you at your best."
 msgstr ""
+"¡Vaya, qué siesta épica! Has dormido %dH %dM. Recuperar el sueño está bien; "
+"mantener un horario regular para acostarte y levantarte te ayuda a rendir al "
+"máximo."
 
 #: pebble/services/activity/activity_insights.c:1553
 #, fuzzy, c-format
