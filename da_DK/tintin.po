@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: 3.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-26 22:44+0200\n"
-"PO-Revision-Date: 2026-11-18 12:11+0000\n"
+"PO-Revision-Date: 2026-11-30 14:21+0000\n"
 "Last-Translator: Hans Henrik Juhl <hans@kopula.dk>\n"
 "Language-Team: Danish <https://translate.repebble.com/projects/pebbleos/"
 "watch/da/>\n"
@@ -2080,18 +2080,12 @@ msgid "Turn Off Airplane Mode?"
 msgstr "Slå flytilstand fra?"
 
 #: pebble/apps/system/toggle/airplane_mode.c:29
-#, fuzzy
-#| msgid "Airplane Mode"
 msgid ""
 "Airplane Mode\n"
 "On"
 msgstr "Flytilstand"
 
 #: pebble/apps/system/toggle/airplane_mode.c:30
-#, fuzzy
-#| msgid ""
-#| "Airplane\n"
-#| "Mode Off"
 msgid ""
 "Airplane Mode\n"
 "Off"
@@ -2183,16 +2177,13 @@ msgid "Watchfaces"
 msgstr "Urskiver"
 
 #: pebble/apps/system/weather/expanded_view.c:153
-#, fuzzy
-#| msgid "Sunset --:--"
 msgid "Sunset at --:--"
-msgstr "Solnedgang --:--"
+msgstr "Solnedgang kl. --:--"
 
 #: pebble/apps/system/weather/expanded_view.c:156
-#, fuzzy, c-format
-#| msgid "Sunset %s"
+#, c-format
 msgid "Sunset at %s"
-msgstr "Solnedgang %s"
+msgstr "Solnedgang kl. %s"
 
 #. / When the evening golden hour starts, unknown
 #: pebble/apps/system/weather/expanded_view.c:164
@@ -2227,8 +2218,6 @@ msgstr "Senest opdateret %s"
 
 #. / Label of the sunset's time, in a narrow row with the time: keep it short
 #: pebble/apps/system/weather/expanded_view.c:232
-#, fuzzy
-#| msgid "Sunset"
 msgctxt "SunsetCard"
 msgid "Sunset"
 msgstr "Solnedgang"
@@ -2360,178 +2349,120 @@ msgid "Weather"
 msgstr "Vejr"
 
 #: pebble/apps/system/weather/weather_app_layout.c:432
-#, fuzzy
-#| msgid "Snow likely"
 msgid "Snow likely."
-msgstr "Sandsynlighed for sne"
+msgstr "Sandsynlighed for sne."
 
 #: pebble/apps/system/weather/weather_app_layout.c:434
-#, fuzzy
-#| msgid "Sleet likely"
 msgid "Sleet likely."
-msgstr "Sandsynlighed for slud"
+msgstr "Sandsynlighed for slud."
 
 #: pebble/apps/system/weather/weather_app_layout.c:436
-#, fuzzy
-#| msgid "Rain likely"
 msgid "Rain likely."
-msgstr "Sandsynlighed for regn"
+msgstr "Sandsynlighed for regn."
 
 #: pebble/apps/system/weather/weather_app_layout.c:444
-#, fuzzy
-#| msgid "Chance of snow"
 msgid "Chance of snow."
-msgstr "Risiko for sne"
+msgstr "Risiko for sne."
 
 #: pebble/apps/system/weather/weather_app_layout.c:446
-#, fuzzy
-#| msgid "Chance of sleet"
 msgid "Chance of sleet."
-msgstr "Risiko for slud"
+msgstr "Risiko for slud."
 
 #: pebble/apps/system/weather/weather_app_layout.c:448
-#, fuzzy
-#| msgid "Chance of rain"
 msgid "Chance of rain."
-msgstr "Risiko for regn"
+msgstr "Risiko for regn."
 
 #: pebble/apps/system/weather/weather_app_layout.c:491
-#, fuzzy
-#| msgid "Hail"
 msgid "Hail."
-msgstr "Hagl"
+msgstr "Hagl."
 
 #: pebble/apps/system/weather/weather_app_layout.c:493
-#, fuzzy
-#| msgid "Chance of storms"
 msgid "Chance of storms."
-msgstr "Risiko for storm"
+msgstr "Risiko for storm."
 
 #: pebble/apps/system/weather/weather_app_layout.c:495
-#, fuzzy
-#| msgid "Heavy snow"
 msgid "Heavy snow."
-msgstr "Kraftig sne"
+msgstr "Kraftig sne."
 
 #: pebble/apps/system/weather/weather_app_layout.c:497
-#, fuzzy
-#| msgid "Heavy rain"
 msgid "Heavy rain."
-msgstr "Kraftig regn"
+msgstr "Kraftig regn."
 
 #: pebble/apps/system/weather/weather_app_layout.c:499
-#, fuzzy
-#| msgid "Wintry mix"
 msgid "Wintry mix."
-msgstr "Vintervejr"
+msgstr "Vintervejr."
 
 #: pebble/apps/system/weather/weather_app_layout.c:501
-#, fuzzy
-#| msgid "Flood risk"
 msgid "Flood risk."
-msgstr "Oversvømmelsesrisiko"
+msgstr "Oversvømmelsesrisiko."
 
 #: pebble/apps/system/weather/weather_app_layout.c:503
-#, fuzzy
-#| msgid "Strong winds"
 msgid "Strong winds."
-msgstr "Kraftig vind"
+msgstr "Kraftig vind."
 
 #: pebble/apps/system/weather/weather_app_layout.c:506
-#, fuzzy
-#| msgid "Below freezing"
 msgid "Below freezing."
-msgstr "Frost"
+msgstr "Frost."
 
 #: pebble/apps/system/weather/weather_app_layout.c:508
-#, fuzzy
-#| msgid "Hard frost"
 msgid "Hard frost."
-msgstr "Hård frost"
+msgstr "Hård frost."
 
 #: pebble/apps/system/weather/weather_app_layout.c:511
-#, fuzzy
-#| msgid "Feels below freezing"
 msgid "Feels freezing."
-msgstr "Føles som frost"
+msgstr "Føles som frost."
 
 #: pebble/apps/system/weather/weather_app_layout.c:511
-#, fuzzy
-#| msgid "Feels below freezing"
 msgid "Feels below freezing."
-msgstr "Føles som frost"
+msgstr "Føles som frost."
 
 #: pebble/apps/system/weather/weather_app_layout.c:513
-#, fuzzy
-#| msgid "Heatwave"
 msgid "Heatwave."
-msgstr "Hedebølge"
+msgstr "Hedebølge."
 
 #: pebble/apps/system/weather/weather_app_layout.c:515
-#, fuzzy
-#| msgid "Very high UV"
 msgid "Very high UV."
-msgstr "Meget høj UV"
+msgstr "Meget høj UV."
 
 #: pebble/apps/system/weather/weather_app_layout.c:517
-#, fuzzy
-#| msgid "High UV"
 msgid "High UV."
-msgstr "Høj UV"
+msgstr "Høj UV."
 
 #: pebble/apps/system/weather/weather_app_layout.c:520
-#, fuzzy
-#| msgid "Poor visibility"
 msgid "Poor visibility."
-msgstr "Ringe sigtbarhed"
+msgstr "Ringe sigtbarhed."
 
 #: pebble/apps/system/weather/weather_app_layout.c:522
-#, fuzzy
-#| msgid "High humidity"
 msgid "High humidity."
-msgstr "Høj luftfugtighed"
+msgstr "Høj luftfugtighed."
 
 #: pebble/apps/system/weather/weather_app_layout.c:528
-#, fuzzy
-#| msgid "Windy"
 msgid "Windy."
-msgstr "Blæsende"
+msgstr "Blæsende."
 
 #: pebble/apps/system/weather/weather_app_layout.c:537
-#, fuzzy
-#| msgid "Clear skies"
 msgid "Clear skies."
-msgstr "Skyfrit"
+msgstr "Skyfrit."
 
 #: pebble/apps/system/weather/weather_app_layout.c:539
-#, fuzzy
-#| msgid "Light winds"
 msgid "Light winds."
-msgstr "Let vind"
+msgstr "Let vind."
 
 #: pebble/apps/system/weather/weather_app_layout.c:542
-#, fuzzy
-#| msgid "Calm breeze"
 msgid "Calm breeze."
-msgstr "Let brise"
+msgstr "Let brise."
 
 #: pebble/apps/system/weather/weather_app_layout.c:545
-#, fuzzy
-#| msgid "Fair conditions"
 msgid "Fair conditions."
-msgstr "Smukt vejr"
+msgstr "Smukt vejr."
 
 #: pebble/apps/system/weather/weather_app_layout.c:547
-#, fuzzy
-#| msgid "Mild conditions"
 msgid "Mild conditions."
-msgstr "Mildt vejr"
+msgstr "Mildt vejr."
 
 #: pebble/apps/system/weather/weather_app_layout.c:549
-#, fuzzy
-#| msgid "All clear"
 msgid "All clear."
-msgstr "Klart vejr"
+msgstr "Klart vejr."
 
 #: pebble/apps/system/weather/weather_app_layout.c:559
 msgid "N"
@@ -2583,45 +2514,39 @@ msgstr "km/t"
 
 #. / Wind after a warning about wind: direction, speed, unit ("Light winds. SW 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:605
-#, fuzzy, c-format
-#| msgid "%s at %d%s."
+#, c-format
 msgid "%s %d%s."
 msgstr "%s-lig med %d %s."
 
 #. / Wind: direction, speed, unit ("Winds SW 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:608
-#, fuzzy, c-format
-#| msgid "Winds %s at %d%s."
+#, c-format
 msgid "Winds %s %d%s."
 msgstr "Vind fra %s med %d %s."
 
 #. / Wind after a warning about wind, no direction: speed, unit ("Light winds. 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:615
-#, fuzzy, c-format
-#| msgid "At %d%s."
+#, c-format
 msgid "%d%s."
-msgstr "med %d %s."
+msgstr "%d %s."
 
 #. / Wind, no direction: speed, unit ("Winds 12mph.")
 #: pebble/apps/system/weather/weather_app_layout.c:618
-#, fuzzy, c-format
-#| msgid "Winds at %d%s."
+#, c-format
 msgid "Winds %d%s."
 msgstr "Vind %d %s."
 
 #. / Chance of precipitation, abbreviated. It ends the description, so no full stop.
 #: pebble/apps/system/weather/weather_app_layout.c:644
-#, fuzzy, c-format
-#| msgid "Precipitation %d%%."
+#, c-format
 msgid "Precip. %d%%"
-msgstr "Nedbør %d%%."
+msgstr "Nedbør %d%%"
 
 #. / Chance of precipitation. It ends the description, so no full stop.
 #: pebble/apps/system/weather/weather_app_layout.c:647
-#, fuzzy, c-format
-#| msgid "Precipitation %d%%."
+#, c-format
 msgid "Precipitation %d%%"
-msgstr "Nedbør %d%%."
+msgstr "Nedbør %d%%"
 
 #: pebble/apps/system/weather/weather_app_layout.c:706
 #, c-format
@@ -3297,8 +3222,6 @@ msgstr ""
 "søvn i nat."
 
 #: pebble/services/activity/activity_insights.c:923
-#, fuzzy
-#| msgid "A long night! Great for catching up; a steady routine helps most."
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
 msgstr ""
 "En god lang nat, hvor du fik hentet noget af det tabte. Det er dog bedst, "
@@ -3571,16 +3494,13 @@ msgid ""
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1523
-#, fuzzy, c-format
-#| msgid ""
-#| "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
-#| "try heading to bed earlier tonight."
+#, c-format
 msgid ""
 "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
 "early night tonight and you'll be unstoppable 👊"
 msgstr ""
 "Det blev en kort nat. Du sov i %dt og %dm. De fleste voksne behøver mindst 7 "
-"timers søvn, så prøv at komme lidt tidligere i seng i aften."
+"timers søvn, så prøv at komme lidt tidligere i seng i aften"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
@@ -3599,16 +3519,13 @@ msgstr ""
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
-#, fuzzy, c-format
-#| msgid ""
-#| "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above "
-#| "your typical. Keep it up."
+#, c-format
 msgid ""
 "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
 "keep that routine steady."
 msgstr ""
-"Du fik virkelig sovet igennem! Du sov i %dt og %dm, hvilket er %d%% mere end "
-"du plejer. Ingen klager herfra.."
+"Du fik virkelig sovet igennem! Du sov i %dt og %dm, hvilket er mere end du "
+"plejer. Ingen klager herfra..."
 
 #: pebble/services/activity/activity_insights.c:1543
 #, fuzzy, c-format
