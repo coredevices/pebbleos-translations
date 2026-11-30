@@ -207,13 +207,13 @@ msgid "%I:%M:%S %p"
 msgstr "%I:%M:%S %p"
 
 #: pebble/applib/pbl_std/timelocal.c:64
-#: pebble/applib/ui/date_time_selection_window_private.c:74
+#: pebble/applib/ui/date_time_selection_window_private.c:75
 #: pebble/apps/system/weather/expanded_view.c:133
 msgid "AM"
 msgstr "AM"
 
 #: pebble/applib/pbl_std/timelocal.c:65
-#: pebble/applib/ui/date_time_selection_window_private.c:76
+#: pebble/applib/ui/date_time_selection_window_private.c:77
 #: pebble/apps/system/weather/expanded_view.c:133
 msgid "PM"
 msgstr "PM"
@@ -563,81 +563,81 @@ msgstr "Сброс..."
 msgid "Decline dialog."
 msgstr "Отклонить диалог."
 
-#: pebble/apps/system/alarms/alarm_detail.c:63
+#: pebble/apps/system/alarms/alarm_detail.c:62
 #, c-format
 msgid "Snooze delay set to %d minutes"
 msgstr "Установлено на %d минут"
 
-#: pebble/apps/system/alarms/alarm_detail.c:275
+#: pebble/apps/system/alarms/alarm_detail.c:274
 #: pebble/apps/system/settings/quiet_time.c:337
 msgid "Delete"
 msgstr "Удалить"
 
-#: pebble/apps/system/alarms/alarm_detail.c:281
+#: pebble/apps/system/alarms/alarm_detail.c:280
 #: pebble/apps/system/settings/quiet_time.c:314
 msgid "Disable"
 msgstr "Отключить"
 
-#: pebble/apps/system/alarms/alarm_detail.c:281
+#: pebble/apps/system/alarms/alarm_detail.c:280
 #: pebble/apps/system/settings/quiet_time.c:318
 msgid "Enable"
 msgstr "Включить"
 
-#: pebble/apps/system/alarms/alarm_detail.c:286
+#: pebble/apps/system/alarms/alarm_detail.c:285
 #: pebble/apps/system/alarms/alarm_editor.c:163
 msgid "Change Time"
 msgstr "Изменить время"
 
-#: pebble/apps/system/alarms/alarm_detail.c:291
+#: pebble/apps/system/alarms/alarm_detail.c:290
 #: pebble/apps/system/settings/quiet_time.c:332
 msgid "Change Days"
 msgstr "Изменить дни"
 
-#: pebble/apps/system/alarms/alarm_detail.c:296
+#: pebble/apps/system/alarms/alarm_detail.c:295
 msgid "Convert to Basic Alarm"
 msgstr "Сделать обычным"
 
-#: pebble/apps/system/alarms/alarm_detail.c:297
+#: pebble/apps/system/alarms/alarm_detail.c:296
 msgid "Convert to Smart Alarm"
 msgstr "Сделать умным"
 
-#: pebble/apps/system/alarms/alarm_detail.c:303
+#: pebble/apps/system/alarms/alarm_detail.c:302
 msgid "Sound"
 msgstr "Звук"
 
-#: pebble/apps/system/alarms/alarm_detail.c:309
+#: pebble/apps/system/alarms/alarm_detail.c:308
 msgid "Vibration: On"
 msgstr "Вибрация: Вкл"
 
-#: pebble/apps/system/alarms/alarm_detail.c:310
+#: pebble/apps/system/alarms/alarm_detail.c:309
 msgid "Vibration: Off"
 msgstr "Вибрация: Выкл"
 
-#: pebble/apps/system/alarms/alarm_detail.c:315
+#: pebble/apps/system/alarms/alarm_detail.c:314
 msgid "Snooze Delay"
 msgstr "Задержка повтора"
 
-#: pebble/apps/system/alarms/alarm_detail.c:326
+#: pebble/apps/system/alarms/alarm_detail.c:325
 msgid "5 minutes"
 msgstr "5 минут"
 
-#: pebble/apps/system/alarms/alarm_detail.c:326
+#: pebble/apps/system/alarms/alarm_detail.c:325
 msgid "10 minutes"
 msgstr "10 минут"
 
-#: pebble/apps/system/alarms/alarm_detail.c:326
+#: pebble/apps/system/alarms/alarm_detail.c:325
 msgid "15 minutes"
 msgstr "15 минут"
 
-#: pebble/apps/system/alarms/alarm_detail.c:327
+#: pebble/apps/system/alarms/alarm_detail.c:326
 msgid "30 minutes"
 msgstr "30 минут"
 
-#: pebble/apps/system/alarms/alarm_detail.c:327
+#: pebble/apps/system/alarms/alarm_detail.c:326
 msgid "1 hour"
 msgstr "1 час"
 
-#: pebble/apps/system/alarms/alarm_detail.c:353
+#: pebble/apps/system/alarms/alarm_detail.c:352
 msgctxt "AlarmSound"
 msgid "Off"
 msgstr "Выкл"
@@ -665,7 +665,7 @@ msgstr "Обычный"
 
 #: pebble/apps/system/alarms/alarm_editor.c:261
 #: pebble/apps/system/alarms/alarms.c:351 pebble/services/alarms/alarm.c:461
-#: pebble/services/alarms/alarm_pin.c:77
+#: pebble/services/alarms/alarm_pin.c:78
 msgid "Smart Alarm"
 msgstr "Умный"
 
@@ -775,7 +775,7 @@ msgstr "%a: "
 msgid "SMTWTFS"
 msgstr "ВПВСЧПС"
 
-#: pebble/apps/system/health/health.c:79
+#: pebble/apps/system/health/health.c:78
 msgid ""
 "Psst! Want smart tips about your activity and sleep? You can enable Insights "
 "in the mobile app."
@@ -783,19 +783,19 @@ msgstr ""
 "Псс! Хотите умные подсказки про свою активность и сон? Можете включить их в "
 "мобильном приложении."
 
-#: pebble/apps/system/health/health.c:111
+#: pebble/apps/system/health/health.c:110
 msgid ""
 "Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
 msgstr ""
 "Отслеживайте шаги, сон и многое другое! Включите Pebble Health в приложении."
 
-#: pebble/apps/system/health/health.c:120
+#: pebble/apps/system/health/health.c:119
 msgid "Health requires the time to be synced. Please connect your phone."
 msgstr ""
 "Для работы Health требуется синхронизировать время. Пожалуйста, подключите "
 "телефон."
 
-#: pebble/apps/system/health/health.c:187
+#: pebble/apps/system/health/health.c:186
 #: pebble/apps/system/settings/health.c:303
 #: pebble/services/timeline/timeline.c:943
 msgid "Health"
@@ -980,7 +980,7 @@ msgstr "Напоминание"
 
 #: pebble/apps/system/send_text/send_text.c:197
 #: pebble/apps/system/settings/health.c:184
-#: pebble/services/phone_call/util.c:17
+#: pebble/services/phone_call/util.c:18
 msgid "Unknown"
 msgstr "Неизвестно"
 
@@ -1233,7 +1233,9 @@ msgstr "ИНТЕРВАЛ"
 msgid "Timeout"
 msgstr "Интервал"
 
-#: pebble/apps/system/settings/display.c:239 pebble/services/vibes/vibes.def:19
+#: pebble/apps/system/settings/display.c:239
+#: pebble/include/pebble/services/vibes/vibes.def:19
+#: pebble/services/vibes/vibes.def:19
 msgid "Double Tap"
 msgstr "Два нажатия"
 
@@ -2915,12 +2917,74 @@ msgstr "%d"
 msgid "%B %e"
 msgstr "%B %e"
 
-#: pebble/popups/alarm_popup.c:60
+#: pebble/include/pebble/services/vibes/vibes.def:4
+#: pebble/services/vibes/vibes.def:4
+msgctxt "NotifVibe"
+msgid "Disabled"
+msgstr "Выкл"
+
+#. / Standard vibration pattern option that has a low intensity
+#: pebble/include/pebble/services/vibes/vibes.def:5
+#: pebble/include/pebble/services/vibes/vibes.def:6
+#: pebble/services/vibes/vibe_intensity.c:39 pebble/services/vibes/vibes.def:5
+#: pebble/services/vibes/vibes.def:6
+msgid "Standard - Low"
+msgstr "Стандарт - Слабая"
+
+#. / Standard vibration pattern option that has a high intensity
+#: pebble/include/pebble/services/vibes/vibes.def:7
+#: pebble/include/pebble/services/vibes/vibes.def:8
+#: pebble/services/vibes/vibe_intensity.c:47 pebble/services/vibes/vibes.def:7
+#: pebble/services/vibes/vibes.def:8
+msgid "Standard - High"
+msgstr "Стандарт - Высокая"
+
+#: pebble/include/pebble/services/vibes/vibes.def:9
+#: pebble/services/vibes/vibes.def:9
+msgid "Pulse"
+msgstr "Pulse"
+
+#: pebble/include/pebble/services/vibes/vibes.def:10
+#: pebble/services/vibes/vibes.def:10
+msgid "Nudge Nudge"
+msgstr "Nudge Nudge"
+
+#: pebble/include/pebble/services/vibes/vibes.def:11
+#: pebble/services/vibes/vibes.def:11
+msgid "Jackhammer"
+msgstr "Jackhammer"
+
+#: pebble/include/pebble/services/vibes/vibes.def:15
+#: pebble/services/vibes/vibes.def:15
+msgid "Gentle"
+msgstr "Gentle"
+
+#: pebble/include/pebble/services/vibes/vibes.def:16
+#: pebble/services/vibes/vibes.def:16
+msgid "Double Pulse Medium"
+msgstr "Double Pulse Medium"
+
+#: pebble/include/pebble/services/vibes/vibes.def:17
+#: pebble/services/vibes/vibes.def:17
+msgid "Pebble Morse"
+msgstr "Pebble Morse"
+
+#: pebble/include/pebble/services/vibes/vibes.def:18
+#: pebble/services/vibes/vibes.def:18
+msgid "Heartbeat"
+msgstr "Heartbeat"
+
+#: pebble/include/pebble/services/vibes/vibes.def:20
+#: pebble/services/vibes/vibes.def:20
+msgid "Wave"
+msgstr "Wave"
+
+#: pebble/popups/alarm_popup.c:59
 #, c-format
 msgid "Snooze for %d minutes"
 msgstr "Отложено на %d минут"
 
-#: pebble/popups/alarm_popup.c:78
+#: pebble/popups/alarm_popup.c:77
 msgid "Alarm dismissed"
 msgstr "Будильник отключен"
 
@@ -3811,7 +3875,7 @@ msgstr "мин"
 msgid "%d.%d"
 msgstr "%d.%d"
 
-#: pebble/services/alarms/alarm.c:461 pebble/services/alarms/alarm_pin.c:77
+#: pebble/services/alarms/alarm.c:461 pebble/services/alarms/alarm_pin.c:78
 msgid "Alarm"
 msgstr "Будильник"
 
@@ -3879,7 +3943,7 @@ msgstr "По Пт"
 msgid "Saturdays"
 msgstr "По Сб"
 
-#: pebble/services/alarms/alarm_pin.c:90
+#: pebble/services/alarms/alarm_pin.c:91
 msgid "Edit"
 msgstr "Изменить"
 
@@ -4098,11 +4162,11 @@ msgstr "отправлено вложение"
 msgid "Call Back"
 msgstr "Перезвонить"
 
-#: pebble/services/notifications/ancs/ancs_notifications.c:439
+#: pebble/services/notifications/ancs/ancs_notifications.c:440
 msgid "iPhone Notifications Blocked"
 msgstr "Уведомления iPhone заблокированы"
 
-#: pebble/services/notifications/ancs/ancs_notifications.c:442
+#: pebble/services/notifications/ancs/ancs_notifications.c:443
 msgid ""
 "Your iPhone is not sharing notifications with this watch. On your iPhone, "
 "open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share "
@@ -4268,59 +4332,10 @@ msgstr "Восход"
 msgid "Sunset"
 msgstr "Закат"
 
-#. / Standard vibration pattern option that has a low intensity
-#: pebble/services/vibes/vibe_intensity.c:38 pebble/services/vibes/vibes.def:5
-#: pebble/services/vibes/vibes.def:6
-msgid "Standard - Low"
-msgstr "Стандарт - Слабая"
-
 #. / Standard vibration pattern option that has a medium intensity
-#: pebble/services/vibes/vibe_intensity.c:42
+#: pebble/services/vibes/vibe_intensity.c:43
 msgid "Standard - Medium"
 msgstr "Стандарт - Средняя"
-
-#. / Standard vibration pattern option that has a high intensity
-#: pebble/services/vibes/vibe_intensity.c:46 pebble/services/vibes/vibes.def:7
-#: pebble/services/vibes/vibes.def:8
-msgid "Standard - High"
-msgstr "Стандарт - Высокая"
-
-#: pebble/services/vibes/vibes.def:4
-msgctxt "NotifVibe"
-msgid "Disabled"
-msgstr "Выкл"
-
-#: pebble/services/vibes/vibes.def:9
-msgid "Pulse"
-msgstr "Pulse"
-
-#: pebble/services/vibes/vibes.def:10
-msgid "Nudge Nudge"
-msgstr "Nudge Nudge"
-
-#: pebble/services/vibes/vibes.def:11
-msgid "Jackhammer"
-msgstr "Jackhammer"
-
-#: pebble/services/vibes/vibes.def:15
-msgid "Gentle"
-msgstr "Gentle"
-
-#: pebble/services/vibes/vibes.def:16
-msgid "Double Pulse Medium"
-msgstr "Double Pulse Medium"
-
-#: pebble/services/vibes/vibes.def:17
-msgid "Pebble Morse"
-msgstr "Pebble Morse"
-
-#: pebble/services/vibes/vibes.def:18
-msgid "Heartbeat"
-msgstr "Heartbeat"
-
-#: pebble/services/vibes/vibes.def:20
-msgid "Wave"
-msgstr "Wave"
 
 #: pebble/shell/normal/battery_ui.c:357
 msgid "Fully Charged"
