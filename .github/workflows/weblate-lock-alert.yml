@@ -1,0 +1,62 @@
+name: Weblate lock alert
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      threshold_minutes:
+        description: Alert after the component has been locked for this many minutes
+        type: string
+        default: '30'
+      dry_run:
+        description: Check lock status without posting to Slack or saving state
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weblate-lock-alert
+  cancel-in-progress: false
+
+jobs:
+  check-lock:
+    if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Restore alert state
+        if: inputs.dry_run != true
+        uses: actions/cache/restore@v4
+        with:
+          path: .weblate-lock-state.json
+          key: weblate-lock-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            weblate-lock-state-
+
+      - name: Check Weblate lock duration
+        id: check
+        env:
+          WEBLATE_API_TOKEN: ${{ secrets.WEBLATE_API_TOKEN }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL: ${{ secrets.SLACK_CHANNEL }}
+          LOCK_THRESHOLD_MINUTES: ${{ inputs.threshold_minutes || vars.WEBLATE_LOCK_THRESHOLD_MINUTES || '30' }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=(--state-file .weblate-lock-state.json)
+          if [ "$DRY_RUN" = true ]; then
+            args+=(--dry-run)
+          fi
+          python3 tools/weblate_lock_alert.py "${args[@]}"
+
+      - name: Save alert state
+        if: steps.check.outputs.state_changed == 'true' && inputs.dry_run != true
+        uses: actions/cache/save@v4
+        with:
+          path: .weblate-lock-state.json
+          key: weblate-lock-state-${{ github.run_id }}-${{ github.run_attempt }}
