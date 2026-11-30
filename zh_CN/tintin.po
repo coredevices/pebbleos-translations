@@ -5,7 +5,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
 "PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: 2317944753 <2317944753@qq.com>\n"
+"Last-Translator: ricky xu <rickyxu@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "translate.repebble.com/projects/pebbleos/watch/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -1413,7 +1413,7 @@ msgstr "英里"
 
 #: pebble/apps/system/settings/health.c:31
 msgid "Playful"
-msgstr ""
+msgstr "趣味"
 
 #: pebble/apps/system/settings/health.c:42
 msgid "5 Minutes"
@@ -1447,7 +1447,7 @@ msgstr "禁用"
 #: pebble/apps/system/settings/health.c:106
 #: pebble/apps/system/settings/health.c:191
 msgid "Insights Style"
-msgstr ""
+msgstr "洞察风格"
 
 #: pebble/apps/system/settings/health.c:129
 #: pebble/apps/system/settings/health.c:197
@@ -2238,24 +2238,24 @@ msgstr "日落 %s"
 #. / When the evening golden hour starts, unknown
 #: pebble/apps/system/weather/expanded_view.c:164
 msgid "Golden hour: --:--"
-msgstr ""
+msgstr "黄金时段：--:--"
 
 #. / When the evening golden hour starts ("Golden hour: 5:41 PM")
 #: pebble/apps/system/weather/expanded_view.c:168
 #, c-format
 msgid "Golden hour: %s"
-msgstr ""
+msgstr "黄金时段：%s"
 
 #. / The feels-like temperature when it is unknown
 #: pebble/apps/system/weather/expanded_view.c:185
 msgid "Feels like --"
-msgstr ""
+msgstr "体感 --"
 
 #. / The feels-like temperature, a label of its own: no full stop
 #: pebble/apps/system/weather/expanded_view.c:190
 #, c-format
 msgid "Feels like %d°"
-msgstr ""
+msgstr "体感 %d°"
 
 #: pebble/apps/system/weather/expanded_view.c:218
 msgid "Last updated --:--"
@@ -3382,7 +3382,7 @@ msgstr "%uH %uM 睡眠"
 
 #: pebble/services/activity/activity_insights.c:911
 msgid "New day, new you! An early night gets you back on track 💪"
-msgstr "新的一天，新的自己！早睡可以让您第二天更有精力！"
+msgstr "新的一天，新的自己！今晚早点睡就能找回状态 💪"
 
 #: pebble/services/activity/activity_insights.c:912
 msgid "Short night! Try going to bed a little earlier tonight."
@@ -3390,7 +3390,7 @@ msgstr "昨晚睡的短！试着早点睡吧。"
 
 #: pebble/services/activity/activity_insights.c:916
 msgid "So close! A few more zzz's tonight and you're golden 😃"
-msgstr ""
+msgstr "就差一点！今晚再多睡一会儿就完美了 😃"
 
 #: pebble/services/activity/activity_insights.c:917
 msgid "Almost there! A little more sleep tonight would help."
@@ -3398,7 +3398,7 @@ msgstr "就差一点！今晚多睡会儿会有帮助。"
 
 #: pebble/services/activity/activity_insights.c:923
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
-msgstr ""
+msgstr "睡得真不错！补足了睡眠，继续保持规律作息吧。"
 
 #: pebble/services/activity/activity_insights.c:925
 msgid "A long night! Great for catching up; a steady routine helps most."
@@ -3627,16 +3627,14 @@ msgstr ""
 msgid ""
 "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
 "go get 'em 💪"
-msgstr ""
+msgstr "新的一天，新的自己！您睡了 %d小时 %d分。今晚再冲 7 小时以上，加油 💪"
 
 #: pebble/services/activity/activity_insights.c:1523
 #, c-format
 msgid ""
 "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
 "early night tonight and you'll be unstoppable 👊"
-msgstr ""
-"早上好，您昨晚睡了 %dH小时%d分钟。绝大部分的成年人每天都需要睡满至少七个小时"
-"，今晚早点睡，您第二天会感到势不可挡👊"
+msgstr "早上好！昨晚睡了 %d 小时 %d 分钟。今晚继续保持，争取睡得更好 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
@@ -3644,14 +3642,14 @@ msgstr ""
 msgid ""
 "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
 "tonight 😴"
-msgstr ""
+msgstr "快充满电啦！昨晚睡了 %d 小时 %d 分钟。今晚再多睡一会儿吧 😴"
 
 #: pebble/services/activity/activity_insights.c:1533
 #, c-format
 msgid ""
 "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
 "you'll be golden 😃"
-msgstr ""
+msgstr "就差一点！昨晚睡了 %d 小时 %d 分钟。今晚再多睡一会儿就好啦 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
@@ -3680,7 +3678,7 @@ msgstr "嗯...舒服的一夜。您睡了 %d小时 %d分，比平时多了 %d%%�
 msgid ""
 "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
 "bedtime and wake time keep you at your best."
-msgstr ""
+msgstr "哇，睡得真香！昨晚睡了 %d 小时 %d 分钟。好好补觉，继续保持规律作息吧。"
 
 #: pebble/services/activity/activity_insights.c:1553
 #, fuzzy, c-format
