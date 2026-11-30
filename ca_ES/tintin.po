@@ -1009,57 +1009,57 @@ msgstr "Cap"
 msgid "Background App"
 msgstr "App en segon pla"
 
-#: pebble/apps/system/settings/bluetooth.c:120
+#: pebble/apps/system/settings/bluetooth.c:119
 msgid "<Untitled>"
 msgstr "<Sense títol>"
 
-#: pebble/apps/system/settings/bluetooth.c:161
+#: pebble/apps/system/settings/bluetooth.c:160
 msgid "Pairing Instructions"
 msgstr "Instruccions d'enllaç"
 
-#: pebble/apps/system/settings/bluetooth.c:165
+#: pebble/apps/system/settings/bluetooth.c:164
 #, c-format
 msgid "%u Paired Phones"
 msgstr "%u telèfons enllaçats"
 
-#: pebble/apps/system/settings/bluetooth.c:166
+#: pebble/apps/system/settings/bluetooth.c:165
 #, c-format
 msgid "%u Paired Phone"
 msgstr "%u telèfon enllaçat"
 
-#: pebble/apps/system/settings/bluetooth.c:259
+#: pebble/apps/system/settings/bluetooth.c:258
 msgid "Connected"
 msgstr "Connectat"
 
-#: pebble/apps/system/settings/bluetooth.c:286
+#: pebble/apps/system/settings/bluetooth.c:285
 msgid "Forget this device to pair a new device."
 msgstr "Oblida aquest dispositiu per enllaçar-ne un de nou."
 
-#: pebble/apps/system/settings/bluetooth.c:289
+#: pebble/apps/system/settings/bluetooth.c:288
 msgid "Disable Airplane Mode to connect."
 msgstr "Desactiva el mode avió per connectar."
 
-#: pebble/apps/system/settings/bluetooth.c:291
+#: pebble/apps/system/settings/bluetooth.c:290
 msgid "Open the Pebble app on your phone to connect."
 msgstr "Obre l'app Pebble al telèfon per connectar."
 
-#: pebble/apps/system/settings/bluetooth.c:366
+#: pebble/apps/system/settings/bluetooth.c:365
 msgid "Connection"
 msgstr "Connexió"
 
-#: pebble/apps/system/settings/bluetooth.c:370
+#: pebble/apps/system/settings/bluetooth.c:369
 msgid "Airplane Mode"
 msgstr "Mode avió"
 
-#: pebble/apps/system/settings/bluetooth.c:380
+#: pebble/apps/system/settings/bluetooth.c:379
 msgid "Disabling..."
 msgstr "Desactivant..."
 
-#: pebble/apps/system/settings/bluetooth.c:381
+#: pebble/apps/system/settings/bluetooth.c:380
 msgid "Enabling..."
 msgstr "Activant..."
 
-#: pebble/apps/system/settings/bluetooth.c:511
+#: pebble/apps/system/settings/bluetooth.c:510
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
@@ -1084,7 +1084,7 @@ msgstr "Recorda oblidar també la connexió Bluetooth del Pebble des del telèfo
 #: pebble/apps/system/settings/quiet_time.c:611
 #: pebble/apps/system/settings/quiet_time.c:616
 #: pebble/apps/system/settings/quiet_time.c:636
-#: pebble/apps/system/settings/system.c:1333
+#: pebble/apps/system/settings/system.c:1350
 #: pebble/apps/system/settings/timeline.c:193
 #: pebble/apps/system/settings/vibe_patterns.c:91
 msgid "Off"
@@ -1104,7 +1104,7 @@ msgstr "Desactivat"
 #: pebble/apps/system/settings/quiet_time.c:610
 #: pebble/apps/system/settings/quiet_time.c:615
 #: pebble/apps/system/settings/quiet_time.c:635
-#: pebble/apps/system/settings/system.c:1333
+#: pebble/apps/system/settings/system.c:1350
 #: pebble/apps/system/settings/timeline.c:190
 #: pebble/apps/system/settings/vibe_patterns.c:91
 msgid "On"
@@ -1127,7 +1127,7 @@ msgstr ""
 
 #: pebble/apps/system/settings/display.c:88
 #: pebble/apps/system/settings/display.c:712
-#: pebble/apps/system/settings/system.c:213
+#: pebble/apps/system/settings/system.c:214
 msgid "Language"
 msgstr "Idioma"
 
@@ -1159,17 +1159,17 @@ msgid "Text Size"
 msgstr "Mida del text"
 
 #: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:444
+#: pebble/apps/system/settings/system.c:445
 msgid "Low"
 msgstr "Baix"
 
 #: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:445
+#: pebble/apps/system/settings/system.c:446
 msgid "Medium"
 msgstr "Mitjà"
 
 #: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:445
+#: pebble/apps/system/settings/system.c:446
 msgid "High"
 msgstr "Alt"
 
@@ -1414,9 +1414,9 @@ msgstr "1 hora"
 
 #: pebble/apps/system/settings/health.c:43
 #: pebble/apps/system/settings/health.c:66
-#: pebble/apps/system/settings/system.c:555
-#: pebble/apps/system/settings/system.c:571
-#: pebble/apps/system/settings/system.c:574
+#: pebble/apps/system/settings/system.c:556
+#: pebble/apps/system/settings/system.c:572
+#: pebble/apps/system/settings/system.c:575
 msgid "Disabled"
 msgstr "Desactivat"
 
@@ -1702,203 +1702,203 @@ msgstr "Configuració"
 msgid "Volume"
 msgstr "Volum"
 
-#: pebble/apps/system/settings/system.c:165
-#: pebble/apps/system/settings/system.c:260
+#: pebble/apps/system/settings/system.c:166
+#: pebble/apps/system/settings/system.c:261
 msgid "Information"
 msgstr "Informació"
 
-#: pebble/apps/system/settings/system.c:166
-#: pebble/apps/system/settings/system.c:1001
+#: pebble/apps/system/settings/system.c:167
+#: pebble/apps/system/settings/system.c:1002
 msgid "Certification"
 msgstr "Certificació"
 
-#: pebble/apps/system/settings/system.c:167
+#: pebble/apps/system/settings/system.c:168
 msgid "Stand-By Mode"
 msgstr "Mode espera"
 
-#: pebble/apps/system/settings/system.c:168
-#: pebble/apps/system/settings/system.c:643
+#: pebble/apps/system/settings/system.c:169
+#: pebble/apps/system/settings/system.c:644
 msgid "Debugging"
 msgstr "Depuració"
 
-#: pebble/apps/system/settings/system.c:169
+#: pebble/apps/system/settings/system.c:170
 msgid "Shut Down"
 msgstr "Apaga"
 
-#: pebble/apps/system/settings/system.c:170
+#: pebble/apps/system/settings/system.c:171
 msgid "Factory Reset"
 msgstr "Restabliment de fàbrica"
 
-#: pebble/apps/system/settings/system.c:211
+#: pebble/apps/system/settings/system.c:212
 msgid "BT Address"
 msgstr "Adreça BT"
 
-#: pebble/apps/system/settings/system.c:212
+#: pebble/apps/system/settings/system.c:213
 msgid "Firmware"
 msgstr "Firmware"
 
-#: pebble/apps/system/settings/system.c:214
+#: pebble/apps/system/settings/system.c:215
 msgid "Recovery"
 msgstr "Recuperació"
 
-#: pebble/apps/system/settings/system.c:215
+#: pebble/apps/system/settings/system.c:216
 msgid "Bootloader"
 msgstr "Carregador d'arrencada"
 
-#: pebble/apps/system/settings/system.c:216
+#: pebble/apps/system/settings/system.c:217
 msgid "Hardware"
 msgstr "Maquinari"
 
-#: pebble/apps/system/settings/system.c:217
+#: pebble/apps/system/settings/system.c:218
 msgid "Serial"
 msgstr "Sèrie"
 
-#: pebble/apps/system/settings/system.c:218
+#: pebble/apps/system/settings/system.c:219
 msgid "Uptime"
 msgstr "Temps actiu"
 
-#: pebble/apps/system/settings/system.c:219
+#: pebble/apps/system/settings/system.c:220
 msgid "Legal"
 msgstr "Legal"
 
-#: pebble/apps/system/settings/system.c:356
+#: pebble/apps/system/settings/system.c:357
 msgid "Core dump and reboot?"
 msgstr "Bolcar memòria i reiniciar?"
 
-#: pebble/apps/system/settings/system.c:444
+#: pebble/apps/system/settings/system.c:445
 msgid "Very Low"
 msgstr "Molt baix"
 
-#: pebble/apps/system/settings/system.c:444
+#: pebble/apps/system/settings/system.c:445
 msgid "Medium-Low"
 msgstr "Mitjà-baix"
 
-#: pebble/apps/system/settings/system.c:445
+#: pebble/apps/system/settings/system.c:446
 msgid "Medium-High"
 msgstr "Mitjà-alt"
 
-#: pebble/apps/system/settings/system.c:446
+#: pebble/apps/system/settings/system.c:447
 msgid "Very High"
 msgstr "Molt alt"
 
-#: pebble/apps/system/settings/system.c:472
-#: pebble/apps/system/settings/system.c:526
+#: pebble/apps/system/settings/system.c:473
+#: pebble/apps/system/settings/system.c:527
 msgid "Motion Sensitivity"
 msgstr "Sensibilitat al moviment"
 
-#: pebble/apps/system/settings/system.c:484
+#: pebble/apps/system/settings/system.c:485
 msgid "Kraepelin"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:485
+#: pebble/apps/system/settings/system.c:486
 msgid "van Hees"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:500
-#: pebble/apps/system/settings/system.c:530
+#: pebble/apps/system/settings/system.c:501
+#: pebble/apps/system/settings/system.c:531
 msgid "Sleep Algorithm"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:522
+#: pebble/apps/system/settings/system.c:523
 msgid "CoreDump now"
 msgstr "Bolca memòria ara"
 
-#: pebble/apps/system/settings/system.c:523
+#: pebble/apps/system/settings/system.c:524
 msgid "CoreDump shortcut"
 msgstr "Drecera de bolcat"
 
-#: pebble/apps/system/settings/system.c:524
+#: pebble/apps/system/settings/system.c:525
 msgid "ALS Threshold"
 msgstr "Llindar d'ALS"
 
-#: pebble/apps/system/settings/system.c:528
+#: pebble/apps/system/settings/system.c:529
 msgid "Shake Log Info"
 msgstr "Registre info sacsejada"
 
-#: pebble/apps/system/settings/system.c:529
+#: pebble/apps/system/settings/system.c:530
 msgid "Vibe Log Info"
 msgstr "Registre info vibració"
 
-#: pebble/apps/system/settings/system.c:531
+#: pebble/apps/system/settings/system.c:532
 msgid "Compact Settings DBs"
 msgstr "Compacta BD de configuració"
 
-#: pebble/apps/system/settings/system.c:533
+#: pebble/apps/system/settings/system.c:534
 msgid "SpO2 Test"
 msgstr "Test SpO2"
 
-#: pebble/apps/system/settings/system.c:554
+#: pebble/apps/system/settings/system.c:555
 msgid "10 back-button presses"
 msgstr "10 pulsacions del botó enrere"
 
-#: pebble/apps/system/settings/system.c:570
-#: pebble/apps/system/settings/system.c:573
+#: pebble/apps/system/settings/system.c:571
+#: pebble/apps/system/settings/system.c:574
 msgid "Enabled"
 msgstr "Activat"
 
-#: pebble/apps/system/settings/system.c:718
+#: pebble/apps/system/settings/system.c:719
 msgid "PebbleOS developers only!"
 msgstr "Només desenvolupadors de PebbleOS!"
 
-#: pebble/apps/system/settings/system.c:965
+#: pebble/apps/system/settings/system.c:966
 msgid "See details..."
 msgstr "Mostra els detalls..."
 
-#: pebble/apps/system/settings/system.c:1023
+#: pebble/apps/system/settings/system.c:1024
 msgid "Company"
 msgstr "Empresa"
 
-#: pebble/apps/system/settings/system.c:1031
+#: pebble/apps/system/settings/system.c:1032
 msgid "Product Model"
 msgstr "Model del producte"
 
-#: pebble/apps/system/settings/system.c:1038
+#: pebble/apps/system/settings/system.c:1039
 msgid "Product Type"
 msgstr "Tipus de producte"
 
-#: pebble/apps/system/settings/system.c:1045
+#: pebble/apps/system/settings/system.c:1046
 msgid "Trademark"
 msgstr "Marca comercial"
 
-#: pebble/apps/system/settings/system.c:1052
+#: pebble/apps/system/settings/system.c:1053
 msgid "Place of Origin"
 msgstr "Lloc d'origen"
 
-#: pebble/apps/system/settings/system.c:1059
+#: pebble/apps/system/settings/system.c:1060
 msgid "DC Input"
 msgstr "Entrada de CC"
 
-#: pebble/apps/system/settings/system.c:1066
+#: pebble/apps/system/settings/system.c:1067
 msgid "Rated Voltage"
 msgstr "Tensió nominal"
 
-#: pebble/apps/system/settings/system.c:1073
+#: pebble/apps/system/settings/system.c:1074
 msgid "Milliampere-hour"
 msgstr "Mil·liampere-hora"
 
-#: pebble/apps/system/settings/system.c:1080
+#: pebble/apps/system/settings/system.c:1081
 msgid "Watt-hour"
 msgstr "Watt-hora"
 
-#: pebble/apps/system/settings/system.c:1094
+#: pebble/apps/system/settings/system.c:1095
 msgid "Canada IC"
 msgstr "IC del Canadà"
 
-#: pebble/apps/system/settings/system.c:1101
+#: pebble/apps/system/settings/system.c:1102
 msgid "Canada ISED"
 msgstr "ISED del Canadà"
 
-#: pebble/apps/system/settings/system.c:1115
-#: pebble/apps/system/settings/system.c:1223
+#: pebble/apps/system/settings/system.c:1116
+#: pebble/apps/system/settings/system.c:1224
 msgid "South Korea KCC"
 msgstr "KCC de Corea del Sud"
 
-#: pebble/apps/system/settings/system.c:1313
+#: pebble/apps/system/settings/system.c:1330
 msgid "Do you want to shut down?"
 msgstr "Vols apagar?"
 
 #. / Refers to the class of all non-score vibes, e.g. 3rd party app vibes
-#: pebble/apps/system/settings/system.c:1400
+#: pebble/apps/system/settings/system.c:1417
 #: pebble/apps/system/settings/vibe_patterns.c:72
 msgid "System"
 msgstr "Sistema"
@@ -3001,7 +3001,7 @@ msgstr "Posposa durant %d minuts"
 msgid "Alarm dismissed"
 msgstr "Alarma descartada"
 
-#: pebble/popups/bluetooth_pairing_ui.c:229
+#: pebble/popups/bluetooth_pairing_ui.c:230
 msgid "Pair?"
 msgstr "Vols enllaçar?"
 
