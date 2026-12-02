@@ -965,7 +965,9 @@ msgstr "Rimuovi"
 msgid "Added"
 msgstr "Aggiunto"
 
+#. / Banner title of reminders
 #: pebble/apps/system/reminders/reminder.c:304
+#: pebble/services/timeline/notification_layout.c:969
 msgid "Reminder"
 msgstr "Promemoria"
 
@@ -2803,7 +2805,7 @@ msgstr "Allenamento attivo. Verrà chiuso a breve. Aprilo per continuare."
 
 #: pebble/apps/system/workout/utils.c:32
 #: pebble/services/activity/activity_insights.c:1281
-#: pebble/services/notifications/ancs/ancs_item.c:157
+#: pebble/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "Ignora"
 
@@ -3012,52 +3014,52 @@ msgstr "Funzione disponibile con Pebble Health. Attivarlo nell'app mobile."
 msgid "Listening..."
 msgstr "In ascolto..."
 
-#: pebble/popups/notifications/notification_window.c:728
+#: pebble/popups/notifications/notification_window.c:925
 msgid "Snoozed"
 msgstr "Posticipato"
 
-#: pebble/popups/notifications/notification_window.c:761
+#: pebble/popups/notifications/notification_window.c:958
 msgid "Muted"
 msgstr "Silenziato"
 
-#: pebble/popups/notifications/notification_window.c:931
+#: pebble/popups/notifications/notification_window.c:1128
 msgid "Snooze"
 msgstr "Posticipa"
 
-#: pebble/popups/notifications/notification_window.c:949
+#: pebble/popups/notifications/notification_window.c:1146
 #, c-format
 msgid "Mute %s"
 msgstr "Silenzia %s"
 
-#: pebble/popups/notifications/notification_window.c:967
+#: pebble/popups/notifications/notification_window.c:1164
 msgid "Mute 1 Hour"
 msgstr "Silenzia 1h"
 
-#: pebble/popups/notifications/notification_window.c:970
+#: pebble/popups/notifications/notification_window.c:1167
 msgid "Mute Today"
 msgstr "Silenzia oggi"
 
-#: pebble/popups/notifications/notification_window.c:973
+#: pebble/popups/notifications/notification_window.c:1170
 msgid "Mute Always"
 msgstr "Silenzia sempre"
 
-#: pebble/popups/notifications/notification_window.c:976
+#: pebble/popups/notifications/notification_window.c:1173
 msgid "Mute Weekends"
 msgstr "Silenzia weekend"
 
-#: pebble/popups/notifications/notification_window.c:979
+#: pebble/popups/notifications/notification_window.c:1176
 msgid "Mute Weekdays"
 msgstr "Silenzia feriali"
 
-#: pebble/popups/notifications/notification_window.c:987
+#: pebble/popups/notifications/notification_window.c:1184
 msgid "Dismiss All"
 msgstr "Chiudi tutto"
 
-#: pebble/popups/notifications/notification_window.c:993
+#: pebble/popups/notifications/notification_window.c:1190
 msgid "End Quiet Time"
 msgstr "Fine silenzioso"
 
-#: pebble/popups/notifications/notification_window.c:994
+#: pebble/popups/notifications/notification_window.c:1191
 msgid "Start Quiet Time"
 msgstr "Avvia silenzioso"
 
@@ -4099,11 +4101,11 @@ msgstr "dopodomani"
 msgid "the foreseeable future"
 msgstr "futuro prevedibile"
 
-#: pebble/services/notifications/ancs/ancs_item.c:116
+#: pebble/services/notifications/ancs/ancs_item.c:117
 msgid "sent an attachment"
 msgstr "inviato un allegato"
 
-#: pebble/services/notifications/ancs/ancs_item.c:164
+#: pebble/services/notifications/ancs/ancs_item.c:165
 msgid "Call Back"
 msgstr "Richiama"
 

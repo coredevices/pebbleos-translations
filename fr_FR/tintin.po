@@ -991,7 +991,9 @@ msgstr "Effacer"
 msgid "Added"
 msgstr "Ajouté"
 
+#. / Banner title of reminders
 #: pebble/apps/system/reminders/reminder.c:304
+#: pebble/services/timeline/notification_layout.c:969
 msgid "Reminder"
 msgstr "Rappel"
 
@@ -2961,7 +2963,7 @@ msgstr ""
 
 #: pebble/apps/system/workout/utils.c:32
 #: pebble/services/activity/activity_insights.c:1281
-#: pebble/services/notifications/ancs/ancs_item.c:157
+#: pebble/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "Ignorer"
 
@@ -3177,52 +3179,52 @@ msgstr ""
 msgid "Listening..."
 msgstr "J'écoute..."
 
-#: pebble/popups/notifications/notification_window.c:728
+#: pebble/popups/notifications/notification_window.c:925
 msgid "Snoozed"
 msgstr "Ok !"
 
-#: pebble/popups/notifications/notification_window.c:761
+#: pebble/popups/notifications/notification_window.c:958
 msgid "Muted"
 msgstr "Bloqué"
 
-#: pebble/popups/notifications/notification_window.c:931
+#: pebble/popups/notifications/notification_window.c:1128
 msgid "Snooze"
 msgstr "Répéter"
 
-#: pebble/popups/notifications/notification_window.c:949
+#: pebble/popups/notifications/notification_window.c:1146
 #, c-format
 msgid "Mute %s"
 msgstr "Bloquer %s"
 
-#: pebble/popups/notifications/notification_window.c:967
+#: pebble/popups/notifications/notification_window.c:1164
 msgid "Mute 1 Hour"
 msgstr "Couper 1 heure"
 
-#: pebble/popups/notifications/notification_window.c:970
+#: pebble/popups/notifications/notification_window.c:1167
 msgid "Mute Today"
 msgstr "Couper aujourd’hui"
 
-#: pebble/popups/notifications/notification_window.c:973
+#: pebble/popups/notifications/notification_window.c:1170
 msgid "Mute Always"
 msgstr "Toujours bloquer"
 
-#: pebble/popups/notifications/notification_window.c:976
+#: pebble/popups/notifications/notification_window.c:1173
 msgid "Mute Weekends"
 msgstr "Bloquer le week-end"
 
-#: pebble/popups/notifications/notification_window.c:979
+#: pebble/popups/notifications/notification_window.c:1176
 msgid "Mute Weekdays"
 msgstr "Bloquer en semaine"
 
-#: pebble/popups/notifications/notification_window.c:987
+#: pebble/popups/notifications/notification_window.c:1184
 msgid "Dismiss All"
 msgstr "Tout Ignorer"
 
-#: pebble/popups/notifications/notification_window.c:993
+#: pebble/popups/notifications/notification_window.c:1190
 msgid "End Quiet Time"
 msgstr "Désactiver Tranquillité"
 
-#: pebble/popups/notifications/notification_window.c:994
+#: pebble/popups/notifications/notification_window.c:1191
 msgid "Start Quiet Time"
 msgstr "Activer Tranquillité"
 
@@ -4311,11 +4313,11 @@ msgstr "après-demain"
 msgid "the foreseeable future"
 msgstr "plusieurs jours"
 
-#: pebble/services/notifications/ancs/ancs_item.c:116
+#: pebble/services/notifications/ancs/ancs_item.c:117
 msgid "sent an attachment"
 msgstr "a envoyé un fichier joint"
 
-#: pebble/services/notifications/ancs/ancs_item.c:164
+#: pebble/services/notifications/ancs/ancs_item.c:165
 msgid "Call Back"
 msgstr "Rappeler"
 

@@ -971,7 +971,9 @@ msgstr "Usuń"
 msgid "Added"
 msgstr "Dodano"
 
+#. / Banner title of reminders
 #: pebble/apps/system/reminders/reminder.c:304
+#: pebble/services/timeline/notification_layout.c:969
 msgid "Reminder"
 msgstr "Przypomnienie"
 
@@ -2942,7 +2944,7 @@ msgstr ""
 
 #: pebble/apps/system/workout/utils.c:32
 #: pebble/services/activity/activity_insights.c:1281
-#: pebble/services/notifications/ancs/ancs_item.c:157
+#: pebble/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "Odrzuć"
 
@@ -3157,52 +3159,52 @@ msgstr ""
 msgid "Listening..."
 msgstr "Słucham"
 
-#: pebble/popups/notifications/notification_window.c:728
+#: pebble/popups/notifications/notification_window.c:925
 msgid "Snoozed"
 msgstr "Odłożono"
 
-#: pebble/popups/notifications/notification_window.c:761
+#: pebble/popups/notifications/notification_window.c:958
 msgid "Muted"
 msgstr "Wyciszono"
 
-#: pebble/popups/notifications/notification_window.c:931
+#: pebble/popups/notifications/notification_window.c:1128
 msgid "Snooze"
 msgstr "Drzemka"
 
-#: pebble/popups/notifications/notification_window.c:949
+#: pebble/popups/notifications/notification_window.c:1146
 #, c-format
 msgid "Mute %s"
 msgstr "Wycisz %s"
 
-#: pebble/popups/notifications/notification_window.c:967
+#: pebble/popups/notifications/notification_window.c:1164
 msgid "Mute 1 Hour"
 msgstr "Wycisz na godzinę"
 
-#: pebble/popups/notifications/notification_window.c:970
+#: pebble/popups/notifications/notification_window.c:1167
 msgid "Mute Today"
 msgstr "Wycisz na dziś"
 
-#: pebble/popups/notifications/notification_window.c:973
+#: pebble/popups/notifications/notification_window.c:1170
 msgid "Mute Always"
 msgstr "Zawsze wyciszaj"
 
-#: pebble/popups/notifications/notification_window.c:976
+#: pebble/popups/notifications/notification_window.c:1173
 msgid "Mute Weekends"
 msgstr "Wycisz w weekendy"
 
-#: pebble/popups/notifications/notification_window.c:979
+#: pebble/popups/notifications/notification_window.c:1176
 msgid "Mute Weekdays"
 msgstr "Wycisz w dni robocze"
 
-#: pebble/popups/notifications/notification_window.c:987
+#: pebble/popups/notifications/notification_window.c:1184
 msgid "Dismiss All"
 msgstr "Odrzuć wszystkie"
 
-#: pebble/popups/notifications/notification_window.c:993
+#: pebble/popups/notifications/notification_window.c:1190
 msgid "End Quiet Time"
 msgstr "Zakończ wyciszenie"
 
-#: pebble/popups/notifications/notification_window.c:994
+#: pebble/popups/notifications/notification_window.c:1191
 msgid "Start Quiet Time"
 msgstr "Rozpocznij wyciszenie"
 
@@ -4269,11 +4271,11 @@ msgstr "pojutrze"
 msgid "the foreseeable future"
 msgstr "najbliższa przyszłość"
 
-#: pebble/services/notifications/ancs/ancs_item.c:116
+#: pebble/services/notifications/ancs/ancs_item.c:117
 msgid "sent an attachment"
 msgstr "wysyła załącznik"
 
-#: pebble/services/notifications/ancs/ancs_item.c:164
+#: pebble/services/notifications/ancs/ancs_item.c:165
 msgid "Call Back"
 msgstr "Oddzwoń"
 

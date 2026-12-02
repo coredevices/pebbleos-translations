@@ -972,7 +972,9 @@ msgstr "削除"
 msgid "Added"
 msgstr "追加しました"
 
+#. / Banner title of reminders
 #: pebble/apps/system/reminders/reminder.c:304
+#: pebble/services/timeline/notification_layout.c:969
 msgid "Reminder"
 msgstr "リマインダー"
 
@@ -2887,7 +2889,7 @@ msgstr ""
 
 #: pebble/apps/system/workout/utils.c:32
 #: pebble/services/activity/activity_insights.c:1281
-#: pebble/services/notifications/ancs/ancs_item.c:157
+#: pebble/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "閉じる"
 
@@ -3100,52 +3102,52 @@ msgstr ""
 msgid "Listening..."
 msgstr "聞き取り中…"
 
-#: pebble/popups/notifications/notification_window.c:728
+#: pebble/popups/notifications/notification_window.c:925
 msgid "Snoozed"
 msgstr "再通知を設定しました"
 
-#: pebble/popups/notifications/notification_window.c:761
+#: pebble/popups/notifications/notification_window.c:958
 msgid "Muted"
 msgstr "ミュートしました"
 
-#: pebble/popups/notifications/notification_window.c:931
+#: pebble/popups/notifications/notification_window.c:1128
 msgid "Snooze"
 msgstr "後で通知"
 
-#: pebble/popups/notifications/notification_window.c:949
+#: pebble/popups/notifications/notification_window.c:1146
 #, c-format
 msgid "Mute %s"
 msgstr "%sをミュート"
 
-#: pebble/popups/notifications/notification_window.c:967
+#: pebble/popups/notifications/notification_window.c:1164
 msgid "Mute 1 Hour"
 msgstr "1時間ミュート"
 
-#: pebble/popups/notifications/notification_window.c:970
+#: pebble/popups/notifications/notification_window.c:1167
 msgid "Mute Today"
 msgstr "今日だけミュート"
 
-#: pebble/popups/notifications/notification_window.c:973
+#: pebble/popups/notifications/notification_window.c:1170
 msgid "Mute Always"
 msgstr "常にミュート"
 
-#: pebble/popups/notifications/notification_window.c:976
+#: pebble/popups/notifications/notification_window.c:1173
 msgid "Mute Weekends"
 msgstr "週末はミュート"
 
-#: pebble/popups/notifications/notification_window.c:979
+#: pebble/popups/notifications/notification_window.c:1176
 msgid "Mute Weekdays"
 msgstr "平日はミュート"
 
-#: pebble/popups/notifications/notification_window.c:987
+#: pebble/popups/notifications/notification_window.c:1184
 msgid "Dismiss All"
 msgstr "すべて閉じる"
 
-#: pebble/popups/notifications/notification_window.c:993
+#: pebble/popups/notifications/notification_window.c:1190
 msgid "End Quiet Time"
 msgstr "集中モードを終了"
 
-#: pebble/popups/notifications/notification_window.c:994
+#: pebble/popups/notifications/notification_window.c:1191
 msgid "Start Quiet Time"
 msgstr "集中モードを開始"
 
@@ -4232,11 +4234,11 @@ msgstr "明後日"
 msgid "the foreseeable future"
 msgstr "しばらく先"
 
-#: pebble/services/notifications/ancs/ancs_item.c:116
+#: pebble/services/notifications/ancs/ancs_item.c:117
 msgid "sent an attachment"
 msgstr "添付ファイルを送信しました"
 
-#: pebble/services/notifications/ancs/ancs_item.c:164
+#: pebble/services/notifications/ancs/ancs_item.c:165
 msgid "Call Back"
 msgstr "折り返し電話"
 

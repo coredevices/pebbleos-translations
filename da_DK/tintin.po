@@ -970,7 +970,9 @@ msgstr "Fjern"
 msgid "Added"
 msgstr "Tilføjet"
 
+#. / Banner title of reminders
 #: pebble/apps/system/reminders/reminder.c:304
+#: pebble/services/timeline/notification_layout.c:969
 msgid "Reminder"
 msgstr "Påmindelse"
 
@@ -2801,7 +2803,7 @@ msgstr ""
 
 #: pebble/apps/system/workout/utils.c:32
 #: pebble/services/activity/activity_insights.c:1281
-#: pebble/services/notifications/ancs/ancs_item.c:157
+#: pebble/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "Afvis"
 
@@ -3016,52 +3018,52 @@ msgstr ""
 msgid "Listening..."
 msgstr "Lytter…"
 
-#: pebble/popups/notifications/notification_window.c:728
+#: pebble/popups/notifications/notification_window.c:925
 msgid "Snoozed"
 msgstr "Slumrer"
 
-#: pebble/popups/notifications/notification_window.c:761
+#: pebble/popups/notifications/notification_window.c:958
 msgid "Muted"
 msgstr "Lyd slået fra"
 
-#: pebble/popups/notifications/notification_window.c:931
+#: pebble/popups/notifications/notification_window.c:1128
 msgid "Snooze"
 msgstr "Slumring"
 
-#: pebble/popups/notifications/notification_window.c:949
+#: pebble/popups/notifications/notification_window.c:1146
 #, c-format
 msgid "Mute %s"
 msgstr "Slå lyd fra %s"
 
-#: pebble/popups/notifications/notification_window.c:967
+#: pebble/popups/notifications/notification_window.c:1164
 msgid "Mute 1 Hour"
 msgstr "Slå lyd fra i 1 time"
 
-#: pebble/popups/notifications/notification_window.c:970
+#: pebble/popups/notifications/notification_window.c:1167
 msgid "Mute Today"
 msgstr "Slå lyd fra i dag"
 
-#: pebble/popups/notifications/notification_window.c:973
+#: pebble/popups/notifications/notification_window.c:1170
 msgid "Mute Always"
 msgstr "Slå lyd fra alle dage"
 
-#: pebble/popups/notifications/notification_window.c:976
+#: pebble/popups/notifications/notification_window.c:1173
 msgid "Mute Weekends"
 msgstr "Slå lyd fra i weekender"
 
-#: pebble/popups/notifications/notification_window.c:979
+#: pebble/popups/notifications/notification_window.c:1176
 msgid "Mute Weekdays"
 msgstr "Slå lyd fra på hverdage"
 
-#: pebble/popups/notifications/notification_window.c:987
+#: pebble/popups/notifications/notification_window.c:1184
 msgid "Dismiss All"
 msgstr "Afvis alle"
 
-#: pebble/popups/notifications/notification_window.c:993
+#: pebble/popups/notifications/notification_window.c:1190
 msgid "End Quiet Time"
 msgstr "Afslut stilletid"
 
-#: pebble/popups/notifications/notification_window.c:994
+#: pebble/popups/notifications/notification_window.c:1191
 msgid "Start Quiet Time"
 msgstr "Start stilletid"
 
@@ -4168,11 +4170,11 @@ msgstr "i overmorgen"
 msgid "the foreseeable future"
 msgstr "den nærmeste fremtid"
 
-#: pebble/services/notifications/ancs/ancs_item.c:116
+#: pebble/services/notifications/ancs/ancs_item.c:117
 msgid "sent an attachment"
 msgstr "sendte en fil"
 
-#: pebble/services/notifications/ancs/ancs_item.c:164
+#: pebble/services/notifications/ancs/ancs_item.c:165
 msgid "Call Back"
 msgstr "Ring tilbage"
 
