@@ -769,7 +769,7 @@ msgstr "CALORIES"
 
 #. / Distance Label
 #: pebble/apps/system/health/activity_detail_card.c:90
-#: pebble/apps/system/workout/active.c:194
+#: pebble/apps/system/workout/active.c:198
 msgid "DISTANCE"
 msgstr "DISTANCE"
 
@@ -866,7 +866,7 @@ msgid "TIME IN ZONES"
 msgstr "TEMPS EN ZONES"
 
 #: pebble/apps/system/health/hr_summary_card.c:137
-#: pebble/apps/system/workout/active.c:1115
+#: pebble/apps/system/workout/active.c:1119
 msgid "BPM"
 msgstr "BPM"
 
@@ -2719,224 +2719,224 @@ msgid "UV INDEX"
 msgstr "INDICE UV"
 
 #. / Zone 1 HR Label
-#: pebble/apps/system/workout/active.c:137
+#: pebble/apps/system/workout/active.c:141
 msgid "FAT BURN"
 msgstr "MODÉRÉ"
 
 #. / Zone 2 HR Label
-#: pebble/apps/system/workout/active.c:140
+#: pebble/apps/system/workout/active.c:144
 msgid "ENDURANCE"
 msgstr "INTENSE"
 
 #. / Zone 3 HR Label
-#: pebble/apps/system/workout/active.c:143
+#: pebble/apps/system/workout/active.c:147
 msgid "PERFORMANCE"
 msgstr "VIGOUREUX"
 
 #. / Default/Zone 0 HR Label
-#: pebble/apps/system/workout/active.c:146
+#: pebble/apps/system/workout/active.c:150
 msgid "HEART RATE"
 msgstr "RYTHME"
 
 #. / Duration Label
-#: pebble/apps/system/workout/active.c:163
+#: pebble/apps/system/workout/active.c:167
 msgid "DURATION"
 msgstr "DURÉE"
 
 #. / Average Pace Label
-#: pebble/apps/system/workout/active.c:167
+#: pebble/apps/system/workout/active.c:171
 msgid "AVG PACE"
 msgstr "RYTHME MOY"
 
-#: pebble/apps/system/workout/active.c:171
+#: pebble/apps/system/workout/active.c:175
 msgid "AVG PACE (/MI)"
 msgstr "CADENCE MOY. (/MI)"
 
-#: pebble/apps/system/workout/active.c:171
+#: pebble/apps/system/workout/active.c:175
 msgid "AVG PACE (/KM)"
 msgstr "CADENCE MOY. (/KM)"
 
 #. / Pace Label
-#: pebble/apps/system/workout/active.c:176
+#: pebble/apps/system/workout/active.c:180
 msgid "PACE"
 msgstr "ALLURE"
 
 #. / Pace Label with units
-#: pebble/apps/system/workout/active.c:179
+#: pebble/apps/system/workout/active.c:183
 msgid "PACE (/MI)"
 msgstr "CADENCE (/MI)"
 
-#: pebble/apps/system/workout/active.c:180
+#: pebble/apps/system/workout/active.c:184
 msgid "PACE (/KM)"
 msgstr "CADENCE (/KM)"
 
 #. / Speed Label
-#: pebble/apps/system/workout/active.c:185
+#: pebble/apps/system/workout/active.c:189
 msgid "SPEED"
 msgstr "VITESSE"
 
 #. / Speed Label with units
-#: pebble/apps/system/workout/active.c:188
+#: pebble/apps/system/workout/active.c:192
 msgid "SPEED (MPH)"
 msgstr "VITESSE (MPH)"
 
-#: pebble/apps/system/workout/active.c:189
+#: pebble/apps/system/workout/active.c:193
 msgid "SPEED (KM/H)"
 msgstr "VITESSE (KM/H)"
 
 #. / Distance Label with units
-#: pebble/apps/system/workout/active.c:197
+#: pebble/apps/system/workout/active.c:201
 msgid "DISTANCE (MI)"
 msgstr "DISTANCE (MI)"
 
-#: pebble/apps/system/workout/active.c:198
+#: pebble/apps/system/workout/active.c:202
 msgid "DISTANCE (KM)"
 msgstr "DISTANCE (KM)"
 
 #. / Steps Label
-#: pebble/apps/system/workout/active.c:202
-#: pebble/apps/system/workout/active.c:1186
-#: pebble/apps/system/workout/active.c:1204
-#: pebble/apps/system/workout/active.c:1229
+#: pebble/apps/system/workout/active.c:206
+#: pebble/apps/system/workout/active.c:1190
+#: pebble/apps/system/workout/active.c:1208
+#: pebble/apps/system/workout/active.c:1233
 msgid "STEPS"
 msgstr "PAS"
 
-#: pebble/apps/system/workout/active.c:307
-#: pebble/apps/system/workout/active.c:364
+#: pebble/apps/system/workout/active.c:311
+#: pebble/apps/system/workout/active.c:368
 msgid "MI"
 msgstr "MI"
 
-#: pebble/apps/system/workout/active.c:307
-#: pebble/apps/system/workout/active.c:364
+#: pebble/apps/system/workout/active.c:311
+#: pebble/apps/system/workout/active.c:368
 msgid "KM"
 msgstr "KM"
 
-#: pebble/apps/system/workout/active.c:383
+#: pebble/apps/system/workout/active.c:387
 msgid "MPH"
 msgstr "MPH"
 
-#: pebble/apps/system/workout/active.c:383
+#: pebble/apps/system/workout/active.c:387
 msgid "KM/H"
 msgstr "KM/H"
 
-#: pebble/apps/system/workout/active.c:1054
+#: pebble/apps/system/workout/active.c:1058
 msgid "COMPLETE"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1057
+#: pebble/apps/system/workout/active.c:1061
 msgid "END WORKOUT?"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1061
+#: pebble/apps/system/workout/active.c:1065
 msgid "PAUSED"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1115
+#: pebble/apps/system/workout/active.c:1119
 #, fuzzy
 #| msgid "AVG "
 msgid "AVG"
 msgstr "MOY. "
 
-#: pebble/apps/system/workout/active.c:1118
-#: pebble/apps/system/workout/active.c:1270
+#: pebble/apps/system/workout/active.c:1122
+#: pebble/apps/system/workout/active.c:1274
 #, fuzzy, c-format
 #| msgid "%d"
 msgid "Z%d"
 msgstr "%d"
 
-#: pebble/apps/system/workout/active.c:1174
-#: pebble/apps/system/workout/active.c:1220
-#: pebble/apps/system/workout/active.c:1465
+#: pebble/apps/system/workout/active.c:1178
+#: pebble/apps/system/workout/active.c:1224
+#: pebble/apps/system/workout/active.c:1469
 #, fuzzy
 #| msgid "TOTAL"
 msgid "TOTAL TIME"
 msgstr "TOTAL"
 
-#: pebble/apps/system/workout/active.c:1174
-#: pebble/apps/system/workout/active.c:1220
+#: pebble/apps/system/workout/active.c:1178
+#: pebble/apps/system/workout/active.c:1224
 #, fuzzy
 #| msgid "TIMEOUT"
 msgid "TIMER"
 msgstr "TIMEOUT"
 
-#: pebble/apps/system/workout/active.c:1181
+#: pebble/apps/system/workout/active.c:1185
 #, fuzzy
 #| msgid "DISTANCE (MI)"
 msgid "DIST MI"
 msgstr "DISTANCE (MI)"
 
-#: pebble/apps/system/workout/active.c:1182
+#: pebble/apps/system/workout/active.c:1186
 #, fuzzy
 #| msgid "DISTANCE (KM)"
 msgid "DIST KM"
 msgstr "DISTANCE (KM)"
 
-#: pebble/apps/system/workout/active.c:1183
-#: pebble/apps/system/workout/active.c:1216
+#: pebble/apps/system/workout/active.c:1187
+#: pebble/apps/system/workout/active.c:1220
 #, fuzzy
 #| msgid "PACE (/MI)"
 msgid "PACE /MI"
 msgstr "CADENCE (/MI)"
 
-#: pebble/apps/system/workout/active.c:1184
-#: pebble/apps/system/workout/active.c:1217
+#: pebble/apps/system/workout/active.c:1188
+#: pebble/apps/system/workout/active.c:1221
 #, fuzzy
 #| msgid "PACE (/KM)"
 msgid "PACE /KM"
 msgstr "CADENCE (/KM)"
 
-#: pebble/apps/system/workout/active.c:1188
-#: pebble/apps/system/workout/active.c:1205
-#: pebble/apps/system/workout/active.c:1230
-#: pebble/apps/system/workout/active.c:1467
+#: pebble/apps/system/workout/active.c:1192
+#: pebble/apps/system/workout/active.c:1209
+#: pebble/apps/system/workout/active.c:1234
+#: pebble/apps/system/workout/active.c:1471
 msgid "KCAL"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1203
-#: pebble/apps/system/workout/active.c:1228
+#: pebble/apps/system/workout/active.c:1207
+#: pebble/apps/system/workout/active.c:1232
 msgid "CADENCE"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1214
+#: pebble/apps/system/workout/active.c:1218
 #, fuzzy
 #| msgid "SPEED (MPH)"
 msgid "SPEED MPH"
 msgstr "VITESSE (MPH)"
 
-#: pebble/apps/system/workout/active.c:1215
+#: pebble/apps/system/workout/active.c:1219
 #, fuzzy
 #| msgid "SPEED (KM/H)"
 msgid "SPEED KM/H"
 msgstr "VITESSE (KM/H)"
 
-#: pebble/apps/system/workout/active.c:1223
-#: pebble/apps/system/workout/active.c:1426
-#: pebble/apps/system/workout/active.c:1466
+#: pebble/apps/system/workout/active.c:1227
+#: pebble/apps/system/workout/active.c:1430
+#: pebble/apps/system/workout/active.c:1470
 #, fuzzy
 #| msgid "AVG "
 msgid "AVG BPM"
 msgstr "MOY. "
 
-#: pebble/apps/system/workout/active.c:1247
+#: pebble/apps/system/workout/active.c:1251
 #, fuzzy
 #| msgid "TIME IN ZONES"
 msgid "TIME IN ZONE"
 msgstr "TEMPS EN ZONES"
 
-#: pebble/apps/system/workout/active.c:1395
+#: pebble/apps/system/workout/active.c:1399
 msgid "LAST MINUTE"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1398
+#: pebble/apps/system/workout/active.c:1402
 msgid "WAITING FOR HR"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1423
+#: pebble/apps/system/workout/active.c:1427
 #, c-format
 msgid "ZONE %d"
 msgstr ""
 
-#: pebble/apps/system/workout/active.c:1426
+#: pebble/apps/system/workout/active.c:1430
 msgid "MEASURING"
 msgstr ""
 
@@ -2977,7 +2977,7 @@ msgstr "Libre"
 
 #. / Workout Label
 #: pebble/apps/system/workout/utils.c:95
-#: pebble/apps/system/workout/workout.c:269
+#: pebble/apps/system/workout/workout.c:277
 #: pebble/services/activity/activity_insights.c:1860
 msgid "Workout"
 msgstr "Exercice"
@@ -3021,7 +3021,7 @@ msgstr ""
 "Course\n"
 "détectée"
 
-#: pebble/apps/system/workout/workout.c:167
+#: pebble/apps/system/workout/workout.c:168
 msgid ""
 "Workout\n"
 "Ended"
@@ -3029,16 +3029,22 @@ msgstr ""
 "Fin de\n"
 "l'exercice"
 
-#: pebble/apps/system/workout/workout.c:193
+#: pebble/apps/system/workout/workout.c:194
 msgid "Workout requires the time to be synced. Please connect your phone."
 msgstr ""
 "Workout nécessite la synchronisation de l’heure. Connecte ton téléphone."
 
-#: pebble/apps/system/workout/workout.c:202
+#: pebble/apps/system/workout/workout.c:203
 msgid "Enable Pebble Health in the mobile app to track workouts"
 msgstr "Activer Pebble Bien-Être sur votre téléphone pour suivre vos activités"
 
-#: pebble/apps/system/workout/workout.c:211
+#: pebble/apps/system/workout/workout.c:212
+msgid ""
+"To pause a workout, double-press the pause button. This stops accidental "
+"pauses."
+msgstr ""
+
+#: pebble/apps/system/workout/workout.c:219
 msgid ""
 "Wear your watch snug and 2 fingers' width above your wrist bone for best "
 "results."
