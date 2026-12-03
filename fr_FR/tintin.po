@@ -956,7 +956,7 @@ msgid "No notifications"
 msgstr "Pas de notifications"
 
 #: pebble/apps/system/notifications.c:1117
-#: pebble/apps/system/settings/notifications.c:493
+#: pebble/apps/system/settings/notifications.c:495
 #: pebble/apps/system/settings/quiet_time.c:541
 #: pebble/apps/system/settings/quiet_time.c:626
 #: pebble/apps/system/settings/vibe_patterns.c:61
@@ -993,7 +993,7 @@ msgstr "Ajouté"
 
 #. / Banner title of reminders
 #: pebble/apps/system/reminders/reminder.c:304
-#: pebble/services/timeline/notification_layout.c:969
+#: pebble/services/timeline/notification_layout.c:991
 msgid "Reminder"
 msgstr "Rappel"
 
@@ -1102,7 +1102,7 @@ msgstr "Vous devez aussi oublier la connexion Bluetooth sur votre téléphone."
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:206
 #: pebble/apps/system/settings/health.c:211
-#: pebble/apps/system/settings/notifications.c:380
+#: pebble/apps/system/settings/notifications.c:382
 #: pebble/apps/system/settings/quiet_time.c:492
 #: pebble/apps/system/settings/quiet_time.c:531
 #: pebble/apps/system/settings/quiet_time.c:537
@@ -1123,7 +1123,7 @@ msgstr "Désactivé"
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:205
 #: pebble/apps/system/settings/health.c:211
-#: pebble/apps/system/settings/notifications.c:379
+#: pebble/apps/system/settings/notifications.c:381
 #: pebble/apps/system/settings/quiet_time.c:530
 #: pebble/apps/system/settings/quiet_time.c:537
 #: pebble/apps/system/settings/quiet_time.c:542
@@ -1180,7 +1180,7 @@ msgstr "Grand"
 #: pebble/apps/system/settings/display.c:112
 #: pebble/apps/system/settings/display.c:705
 #: pebble/apps/system/settings/notifications.c:134
-#: pebble/apps/system/settings/notifications.c:353
+#: pebble/apps/system/settings/notifications.c:355
 msgid "Text Size"
 msgstr "Taille du Texte"
 
@@ -1248,7 +1248,7 @@ msgstr "TIMEOUT"
 #: pebble/apps/system/settings/display.c:229
 #: pebble/apps/system/settings/display.c:493
 #: pebble/apps/system/settings/notifications.c:193
-#: pebble/apps/system/settings/notifications.c:358
+#: pebble/apps/system/settings/notifications.c:360
 msgid "Timeout"
 msgstr "Timeout"
 
@@ -1324,7 +1324,7 @@ msgstr "RÉTROÉCLAIRAGE"
 #: pebble/apps/system/settings/display.c:316
 #: pebble/apps/system/settings/display.c:438
 #: pebble/apps/system/settings/display.c:680
-#: pebble/apps/system/settings/notifications.c:378
+#: pebble/apps/system/settings/notifications.c:380
 #: pebble/apps/system/settings/quiet_time.c:587
 #: pebble/apps/system/settings/quiet_time.c:630
 msgid "Backlight"
@@ -1497,7 +1497,7 @@ msgstr "Bloquer notifications"
 
 #. / The option in the Settings app for filtering notifications by type.
 #: pebble/apps/system/settings/notifications.c:94
-#: pebble/apps/system/settings/notifications.c:348
+#: pebble/apps/system/settings/notifications.c:350
 msgid "Filter"
 msgstr "Filtre"
 
@@ -1541,7 +1541,7 @@ msgstr "Noir uni"
 #. / Status bar title for the Notification Design Style settings screen
 #. / String within Settings->Notifications that describes the notification design style
 #: pebble/apps/system/settings/notifications.c:225
-#: pebble/apps/system/settings/notifications.c:365
+#: pebble/apps/system/settings/notifications.c:367
 msgid "Banner Style"
 msgstr "Style de bannière"
 
@@ -1553,7 +1553,7 @@ msgstr "Début"
 #. / Status bar title for the Notification Vibe Timing settings screen
 #. / String within Settings->Notifications that describes when vibration happens
 #: pebble/apps/system/settings/notifications.c:257
-#: pebble/apps/system/settings/notifications.c:372
+#: pebble/apps/system/settings/notifications.c:374
 msgid "Vibe Timing"
 msgstr "Moment vibration"
 
@@ -1570,30 +1570,40 @@ msgstr "Gras"
 msgid "Big & Bold"
 msgstr "Grand et gras"
 
+#: pebble/apps/system/settings/notifications.c:270
+#, fuzzy
+#| msgid "Big & Bold"
+msgid "Bigger & Bolder"
+msgstr "Grand et gras"
+
+#: pebble/apps/system/settings/notifications.c:271
+msgid "Huge"
+msgstr ""
+
 #. / Status bar title for the Notification Status Bar Style settings screen
-#: pebble/apps/system/settings/notifications.c:291
+#: pebble/apps/system/settings/notifications.c:293
 msgid "Clock Style"
 msgstr "Style d'horloge"
 
 #. / Disable notification grouping
-#: pebble/apps/system/settings/notifications.c:302
+#: pebble/apps/system/settings/notifications.c:304
 msgid "Never"
 msgstr ""
 
 #. / Group notifications received within one day
-#: pebble/apps/system/settings/notifications.c:304
+#: pebble/apps/system/settings/notifications.c:306
 #, fuzzy
 #| msgid "All Day"
 msgid "1 Day"
 msgstr "Journée"
 
 #. / Group notifications received within one week
-#: pebble/apps/system/settings/notifications.c:306
+#: pebble/apps/system/settings/notifications.c:308
 msgid "1 Week"
 msgstr ""
 
 #. / Group all notifications
-#: pebble/apps/system/settings/notifications.c:308
+#: pebble/apps/system/settings/notifications.c:310
 #, fuzzy
 #| msgid "All day"
 msgid "All"
@@ -1601,13 +1611,13 @@ msgstr "Journée"
 
 #. / Title for the notification sender grouping settings screen
 #. / Notification settings item for grouping notifications by sender
-#: pebble/apps/system/settings/notifications.c:326
-#: pebble/apps/system/settings/notifications.c:385
+#: pebble/apps/system/settings/notifications.c:328
+#: pebble/apps/system/settings/notifications.c:387
 msgid "Group by Sender"
 msgstr ""
 
 #. / String within Settings->Notifications that selects the notification status bar style
-#: pebble/apps/system/settings/notifications.c:392
+#: pebble/apps/system/settings/notifications.c:394
 msgid "Status Bar"
 msgstr "Barre d'état"
 
