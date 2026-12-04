@@ -126,66 +126,66 @@ msgstr "11月"
 msgid "December"
 msgstr "12月"
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1481
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
 msgid "Sun"
 msgstr "日"
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1481
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
 msgid "Mon"
 msgstr "月"
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1483
 msgid "Tue"
 msgstr "火"
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1483
 msgid "Wed"
 msgstr "水"
 
-#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1483
+#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1484
 msgid "Thu"
 msgstr "木"
 
-#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1483
+#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1484
 msgid "Fri"
 msgstr "金"
 
-#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1484
+#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1485
 msgid "Sat"
 msgstr "土"
 
 #: pebble/applib/pbl_std/timelocal.c:53
-#: pebble/apps/system/weather/weather.c:162
+#: pebble/apps/system/weather/weather.c:163
 msgid "Sunday"
 msgstr "日曜"
 
 #: pebble/applib/pbl_std/timelocal.c:53
-#: pebble/apps/system/weather/weather.c:162
+#: pebble/apps/system/weather/weather.c:163
 msgid "Monday"
 msgstr "月曜"
 
 #: pebble/applib/pbl_std/timelocal.c:53
-#: pebble/apps/system/weather/weather.c:162
+#: pebble/apps/system/weather/weather.c:163
 msgid "Tuesday"
 msgstr "火曜"
 
 #: pebble/applib/pbl_std/timelocal.c:54
-#: pebble/apps/system/weather/weather.c:163
+#: pebble/apps/system/weather/weather.c:164
 msgid "Wednesday"
 msgstr "水曜"
 
 #: pebble/applib/pbl_std/timelocal.c:54
-#: pebble/apps/system/weather/weather.c:163
+#: pebble/apps/system/weather/weather.c:164
 msgid "Thursday"
 msgstr "木曜"
 
 #: pebble/applib/pbl_std/timelocal.c:54
-#: pebble/apps/system/weather/weather.c:163
+#: pebble/apps/system/weather/weather.c:164
 msgid "Friday"
 msgstr "金曜"
 
 #: pebble/applib/pbl_std/timelocal.c:55
-#: pebble/apps/system/weather/weather.c:164
+#: pebble/apps/system/weather/weather.c:165
 msgid "Saturday"
 msgstr "土曜"
 
@@ -469,25 +469,25 @@ msgstr " 年"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:46 pebble/services/alarms/alarm.c:1426
+#: pebble/applib/ui/day_picker.c:46 pebble/services/alarms/alarm.c:1427
 msgid "Every Day"
 msgstr "毎日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:47 pebble/services/alarms/alarm.c:1436
+#: pebble/applib/ui/day_picker.c:47 pebble/services/alarms/alarm.c:1437
 msgid "Weekdays"
 msgstr "平日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:48 pebble/services/alarms/alarm.c:1446
+#: pebble/applib/ui/day_picker.c:48 pebble/services/alarms/alarm.c:1447
 msgid "Weekends"
 msgstr "週末"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:49 pebble/services/alarms/alarm.c:1468
+#: pebble/applib/ui/day_picker.c:49 pebble/services/alarms/alarm.c:1469
 msgid "Custom"
 msgstr "カスタム"
 
@@ -663,7 +663,7 @@ msgid "Basic Alarm"
 msgstr "通常のアラーム"
 
 #: pebble/apps/system/alarms/alarm_editor.c:261
-#: pebble/apps/system/alarms/alarms.c:351 pebble/services/alarms/alarm.c:461
+#: pebble/apps/system/alarms/alarms.c:351 pebble/services/alarms/alarm.c:462
 #: pebble/services/alarms/alarm_pin.c:78
 msgid "Smart Alarm"
 msgstr "スマートアラーム"
@@ -718,7 +718,7 @@ msgid "Incompatible JS"
 msgstr "アプリのJSが非対応です"
 
 #: pebble/apps/system/app_fetch_ui.c:139
-#: pebble/services/timeline/timeline_actions.c:271
+#: pebble/services/timeline/timeline_actions.c:272
 msgid "Failed"
 msgstr "失敗しました"
 
@@ -755,9 +755,9 @@ msgstr "距離"
 msgid "TOTAL"
 msgstr "合計"
 
-#: pebble/apps/system/health/detail_card.c:726
-#: pebble/apps/system/weather/weather.c:157 pebble/services/clock/service.c:579
-#: pebble/services/clock/service.c:782
+#: pebble/apps/system/health/detail_card.c:727
+#: pebble/apps/system/weather/weather.c:158 pebble/services/clock/service.c:580
+#: pebble/services/clock/service.c:783
 msgid "Today"
 msgstr "今日"
 
@@ -869,7 +869,7 @@ msgstr "深い眠り"
 msgid "30 DAY"
 msgstr "30日平均"
 
-#: pebble/apps/system/health/sleep_summary_card.c:215
+#: pebble/apps/system/health/sleep_summary_card.c:216
 msgid ""
 "No sleep data,\n"
 "wear your watch\n"
@@ -879,7 +879,7 @@ msgstr ""
 "Pebbleをつけて\n"
 "寝てみましょう"
 
-#: pebble/apps/system/health/ui.c:69
+#: pebble/apps/system/health/ui.c:70
 #, c-format
 msgid "TYPICAL %s"
 msgstr "%s曜の平均"
@@ -954,26 +954,26 @@ msgstr "通知をすべて削除"
 msgid "Nothing"
 msgstr "何もしない"
 
-#: pebble/apps/system/reminders/reminder.c:60
+#: pebble/apps/system/reminders/reminder.c:61
 msgid "Completed"
 msgstr "完了"
 
-#: pebble/apps/system/reminders/reminder.c:64
+#: pebble/apps/system/reminders/reminder.c:65
 msgid "Postpone"
 msgstr "後で通知"
 
-#: pebble/apps/system/reminders/reminder.c:68
+#: pebble/apps/system/reminders/reminder.c:69
 #: pebble/services/activity/activity_insights.c:469
 #: pebble/services/timeline/timeline.c:660
 msgid "Remove"
 msgstr "削除"
 
-#: pebble/apps/system/reminders/reminder.c:118
+#: pebble/apps/system/reminders/reminder.c:119
 msgid "Added"
 msgstr "追加しました"
 
 #. / Banner title of reminders
-#: pebble/apps/system/reminders/reminder.c:304
+#: pebble/apps/system/reminders/reminder.c:305
 #: pebble/services/timeline/notification_layout.c:991
 msgid "Reminder"
 msgstr "リマインダー"
@@ -2317,58 +2317,58 @@ msgstr "登録地点なし"
 msgid "Add them in the app"
 msgstr "アプリで追加してください"
 
-#: pebble/apps/system/weather/weather.c:110
+#: pebble/apps/system/weather/weather.c:111
 #: pebble/services/weather/weather_types.c:51
 msgid "Sunny"
 msgstr "晴れ"
 
-#: pebble/apps/system/weather/weather.c:112
+#: pebble/apps/system/weather/weather.c:113
 #: pebble/services/weather/weather_types.c:53
 msgid "Partly Cloudy"
 msgstr "晴れ時々くもり"
 
-#: pebble/apps/system/weather/weather.c:114
+#: pebble/apps/system/weather/weather.c:115
 #: pebble/services/weather/weather_types.c:55
 msgid "Cloudy"
 msgstr "くもり"
 
-#: pebble/apps/system/weather/weather.c:116
+#: pebble/apps/system/weather/weather.c:117
 #: pebble/services/weather/weather_types.c:57
 msgid "Light Rain"
 msgstr "小雨"
 
-#: pebble/apps/system/weather/weather.c:118
+#: pebble/apps/system/weather/weather.c:119
 #: pebble/services/weather/weather_types.c:59
 msgid "Rain"
 msgstr "雨"
 
-#: pebble/apps/system/weather/weather.c:120
+#: pebble/apps/system/weather/weather.c:121
 #: pebble/services/weather/weather_types.c:61
 msgid "Light Snow"
 msgstr "小雪"
 
-#: pebble/apps/system/weather/weather.c:122
+#: pebble/apps/system/weather/weather.c:123
 #: pebble/services/weather/weather_types.c:63
 msgid "Snow"
 msgstr "雪"
 
-#: pebble/apps/system/weather/weather.c:124
+#: pebble/apps/system/weather/weather.c:125
 #: pebble/services/weather/weather_types.c:65
 msgid "Rain & Snow"
 msgstr "雨と雪"
 
-#: pebble/apps/system/weather/weather.c:136
+#: pebble/apps/system/weather/weather.c:137
 #, fuzzy
 #| msgid "Clear All"
 msgid "Clear"
 msgstr "すべて削除"
 
-#: pebble/apps/system/weather/weather.c:159 pebble/services/clock/service.c:786
-#: pebble/services/timeline/timeline_actions.c:1045
+#: pebble/apps/system/weather/weather.c:160 pebble/services/clock/service.c:787
+#: pebble/services/timeline/timeline_actions.c:1046
 msgid "Tomorrow"
 msgstr "明日"
 
-#: pebble/apps/system/weather/weather.c:408
+#: pebble/apps/system/weather/weather.c:409
 msgid ""
 "No location information available. To see weather, add locations in your "
 "Pebble mobile app."
@@ -2376,7 +2376,7 @@ msgstr ""
 "位置情報がありません。天気を表示するには、スマートフォンのPebbleアプリで場所"
 "を追加してください。"
 
-#: pebble/apps/system/weather/weather.c:857
+#: pebble/apps/system/weather/weather.c:858
 #: pebble/services/timeline/timeline.c:931
 msgid "Weather"
 msgstr "天気"
@@ -3002,13 +3002,13 @@ msgstr "%d,%03d"
 #: pebble/apps/watch/kickstart/kickstart.c:481
 #: pebble/services/activity/health_util.c:93
 #: pebble/services/activity/health_util.c:110
-#: pebble/services/clock/service.c:1008
+#: pebble/services/clock/service.c:1009
 #, c-format
 msgid "%d"
 msgstr "%d"
 
 #: pebble/apps/watch/tictoc/bw/tictoc_bw.c:77
-#: pebble/services/clock/service.c:885 pebble/services/clock/service.c:893
+#: pebble/services/clock/service.c:886 pebble/services/clock/service.c:894
 msgid "%B %e"
 msgstr "%B%e日"
 
@@ -3074,12 +3074,12 @@ msgstr "心拍"
 msgid "Wave"
 msgstr "ウェーブ"
 
-#: pebble/popups/alarm_popup.c:59
+#: pebble/popups/alarm_popup.c:60
 #, c-format
 msgid "Snooze for %d minutes"
 msgstr "%d分間スヌーズ"
 
-#: pebble/popups/alarm_popup.c:77
+#: pebble/popups/alarm_popup.c:78
 msgid "Alarm dismissed"
 msgstr "アラームを停止しました"
 
@@ -3118,52 +3118,52 @@ msgstr ""
 msgid "Listening..."
 msgstr "聞き取り中…"
 
-#: pebble/popups/notifications/notification_window.c:925
+#: pebble/popups/notifications/notification_window.c:926
 msgid "Snoozed"
 msgstr "再通知を設定しました"
 
-#: pebble/popups/notifications/notification_window.c:958
+#: pebble/popups/notifications/notification_window.c:959
 msgid "Muted"
 msgstr "ミュートしました"
 
-#: pebble/popups/notifications/notification_window.c:1128
+#: pebble/popups/notifications/notification_window.c:1129
 msgid "Snooze"
 msgstr "後で通知"
 
-#: pebble/popups/notifications/notification_window.c:1146
+#: pebble/popups/notifications/notification_window.c:1147
 #, c-format
 msgid "Mute %s"
 msgstr "%sをミュート"
 
-#: pebble/popups/notifications/notification_window.c:1164
+#: pebble/popups/notifications/notification_window.c:1165
 msgid "Mute 1 Hour"
 msgstr "1時間ミュート"
 
-#: pebble/popups/notifications/notification_window.c:1167
+#: pebble/popups/notifications/notification_window.c:1168
 msgid "Mute Today"
 msgstr "今日だけミュート"
 
-#: pebble/popups/notifications/notification_window.c:1170
+#: pebble/popups/notifications/notification_window.c:1171
 msgid "Mute Always"
 msgstr "常にミュート"
 
-#: pebble/popups/notifications/notification_window.c:1173
+#: pebble/popups/notifications/notification_window.c:1174
 msgid "Mute Weekends"
 msgstr "週末はミュート"
 
-#: pebble/popups/notifications/notification_window.c:1176
+#: pebble/popups/notifications/notification_window.c:1177
 msgid "Mute Weekdays"
 msgstr "平日はミュート"
 
-#: pebble/popups/notifications/notification_window.c:1184
+#: pebble/popups/notifications/notification_window.c:1185
 msgid "Dismiss All"
 msgstr "すべて閉じる"
 
-#: pebble/popups/notifications/notification_window.c:1190
+#: pebble/popups/notifications/notification_window.c:1191
 msgid "End Quiet Time"
 msgstr "集中モードを終了"
 
-#: pebble/popups/notifications/notification_window.c:1191
+#: pebble/popups/notifications/notification_window.c:1192
 msgid "Start Quiet Time"
 msgstr "集中モードを開始"
 
@@ -3971,71 +3971,71 @@ msgstr "min"
 msgid "%d.%d"
 msgstr "%d.%d"
 
-#: pebble/services/alarms/alarm.c:461 pebble/services/alarms/alarm_pin.c:78
+#: pebble/services/alarms/alarm.c:462 pebble/services/alarms/alarm_pin.c:78
 msgid "Alarm"
 msgstr "アラーム"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1422
+#: pebble/services/alarms/alarm.c:1423
 msgid "EVERY DAY"
 msgstr "毎日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1432
+#: pebble/services/alarms/alarm.c:1433
 msgid "WEEKDAYS"
 msgstr "平日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1442
+#: pebble/services/alarms/alarm.c:1443
 msgid "WEEKENDS"
 msgstr "週末"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1453
+#: pebble/services/alarms/alarm.c:1454
 msgid "ONCE"
 msgstr "1回のみ"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1457
+#: pebble/services/alarms/alarm.c:1458
 msgid "Once"
 msgstr "1回のみ"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1464
+#: pebble/services/alarms/alarm.c:1465
 msgid "CUSTOM"
 msgstr "カスタム"
 
-#: pebble/services/alarms/alarm.c:1485
+#: pebble/services/alarms/alarm.c:1486
 msgid "Sundays"
 msgstr "毎週日曜"
 
-#: pebble/services/alarms/alarm.c:1485
+#: pebble/services/alarms/alarm.c:1486
 msgid "Mondays"
 msgstr "毎週月曜"
 
-#: pebble/services/alarms/alarm.c:1486
+#: pebble/services/alarms/alarm.c:1487
 msgid "Tuesdays"
 msgstr "毎週火曜"
 
-#: pebble/services/alarms/alarm.c:1486
+#: pebble/services/alarms/alarm.c:1487
 msgid "Wednesdays"
 msgstr "毎週水曜"
 
-#: pebble/services/alarms/alarm.c:1487
+#: pebble/services/alarms/alarm.c:1488
 msgid "Thursdays"
 msgstr "毎週木曜"
 
-#: pebble/services/alarms/alarm.c:1487
+#: pebble/services/alarms/alarm.c:1488
 msgid "Fridays"
 msgstr "毎週金曜"
 
-#: pebble/services/alarms/alarm.c:1488
+#: pebble/services/alarms/alarm.c:1489
 msgid "Saturdays"
 msgstr "毎週土曜"
 
@@ -4059,194 +4059,194 @@ msgstr "ベル"
 msgid "Chime"
 msgstr "チャイム"
 
-#: pebble/services/clock/service.c:553 pebble/services/clock/service.c:856
+#: pebble/services/clock/service.c:554 pebble/services/clock/service.c:857
 msgid "%R"
 msgstr "%R"
 
-#: pebble/services/clock/service.c:553
+#: pebble/services/clock/service.c:554
 msgid "%l:%M"
 msgstr "%l:%M"
 
-#: pebble/services/clock/service.c:565
+#: pebble/services/clock/service.c:566
 #, c-format
 msgid "%p"
 msgstr "%p"
 
-#: pebble/services/clock/service.c:581
+#: pebble/services/clock/service.c:582
 #: pebble/services/timeline/timeline_layout.c:437
 msgid "All day"
 msgstr "終日"
 
-#: pebble/services/clock/service.c:594 pebble/services/clock/service.c:606
-#: pebble/services/clock/service.c:962
+#: pebble/services/clock/service.c:595 pebble/services/clock/service.c:607
+#: pebble/services/clock/service.c:963
 msgid "Now"
 msgstr "今"
 
-#: pebble/services/clock/service.c:598
+#: pebble/services/clock/service.c:599
 msgid " MIN. TO"
 msgstr " 分後"
 
-#: pebble/services/clock/service.c:784 pebble/services/clock/service.c:866
-#: pebble/services/clock/service.c:874
+#: pebble/services/clock/service.c:785 pebble/services/clock/service.c:867
+#: pebble/services/clock/service.c:875
 msgid "Yesterday"
 msgstr "昨日"
 
-#: pebble/services/clock/service.c:789 pebble/services/clock/service.c:904
-#: pebble/services/clock/service.c:912
+#: pebble/services/clock/service.c:790 pebble/services/clock/service.c:905
+#: pebble/services/clock/service.c:913
 #, c-format
 msgid "%A"
 msgstr "%A"
 
-#: pebble/services/clock/service.c:792
+#: pebble/services/clock/service.c:793
 msgid "%B %d"
 msgstr "%B%d日"
 
-#: pebble/services/clock/service.c:852
+#: pebble/services/clock/service.c:853
 msgid "%l:%M %p"
 msgstr "%p%l:%M"
 
-#: pebble/services/clock/service.c:864
+#: pebble/services/clock/service.c:865
 msgid "Yesterday, %l:%M %p"
 msgstr "昨日 %p%l:%M"
 
-#: pebble/services/clock/service.c:872
+#: pebble/services/clock/service.c:873
 msgid "Yesterday, %R"
 msgstr "昨日 %R"
 
-#: pebble/services/clock/service.c:883
+#: pebble/services/clock/service.c:884
 msgid "%b %e, %l:%M %p"
 msgstr "%b%e日 %p%l:%M"
 
-#: pebble/services/clock/service.c:891
+#: pebble/services/clock/service.c:892
 msgid "%b %e, %R"
 msgstr "%b%e日 %R"
 
-#: pebble/services/clock/service.c:902
+#: pebble/services/clock/service.c:903
 msgid "%a, %l:%M %p"
 msgstr "%a曜 %p%l:%M"
 
-#: pebble/services/clock/service.c:910
+#: pebble/services/clock/service.c:911
 msgid "%a, %R"
 msgstr "%a曜 %R"
 
-#: pebble/services/clock/service.c:939
+#: pebble/services/clock/service.c:940
 #, c-format
 msgid "%lu H AGO"
 msgstr "%lu時間前"
 
-#: pebble/services/clock/service.c:941
+#: pebble/services/clock/service.c:942
 msgid "An hour ago"
 msgstr "1時間前"
 
-#: pebble/services/clock/service.c:943
+#: pebble/services/clock/service.c:944
 #, c-format
 msgid "%lu hours ago"
 msgstr "%lu時間前"
 
-#: pebble/services/clock/service.c:953
+#: pebble/services/clock/service.c:954
 #, c-format
 msgid "%lu MIN AGO"
 msgstr "%lu分前"
 
-#: pebble/services/clock/service.c:955
+#: pebble/services/clock/service.c:956
 #, c-format
 msgid "%lu minute ago"
 msgstr "%lu分前"
 
-#: pebble/services/clock/service.c:957
+#: pebble/services/clock/service.c:958
 #, c-format
 msgid "%lu minutes ago"
 msgstr "%lu分前"
 
-#: pebble/services/clock/service.c:962
+#: pebble/services/clock/service.c:963
 msgid "NOW"
 msgstr "今"
 
-#: pebble/services/clock/service.c:971
+#: pebble/services/clock/service.c:972
 #, c-format
 msgid "IN %lu MIN"
 msgstr "%lu分後"
 
-#: pebble/services/clock/service.c:973
+#: pebble/services/clock/service.c:974
 #, c-format
 msgid "In %lu minute"
 msgstr "%lu分後"
 
-#: pebble/services/clock/service.c:975
+#: pebble/services/clock/service.c:976
 #, c-format
 msgid "In %lu minutes"
 msgstr "%lu分後"
 
-#: pebble/services/clock/service.c:985
+#: pebble/services/clock/service.c:986
 #, c-format
 msgid "IN %lu H"
 msgstr "%lu時間後"
 
-#: pebble/services/clock/service.c:987
+#: pebble/services/clock/service.c:988
 #, c-format
 msgid "In %lu hour"
 msgstr "%lu時間後"
 
-#: pebble/services/clock/service.c:989
+#: pebble/services/clock/service.c:990
 #, c-format
 msgid "In %lu hours"
 msgstr "%lu時間後"
 
-#: pebble/services/clock/service.c:1000 pebble/services/clock/service.c:1004
+#: pebble/services/clock/service.c:1001 pebble/services/clock/service.c:1005
 #, c-format
 msgid "%m/%d"
 msgstr "%m/%d"
 
-#: pebble/services/clock/service.c:1013
+#: pebble/services/clock/service.c:1014
 msgid "%b "
 msgstr "%b "
 
-#: pebble/services/clock/service.c:1013
+#: pebble/services/clock/service.c:1014
 msgid "%B "
 msgstr "%B "
 
-#: pebble/services/clock/service.c:1017
+#: pebble/services/clock/service.c:1018
 #, c-format
 msgid "%e"
 msgstr "%e日"
 
-#: pebble/services/clock/service.c:1068
+#: pebble/services/clock/service.c:1069
 msgid "this morning"
 msgstr "今日の午前"
 
-#: pebble/services/clock/service.c:1069
+#: pebble/services/clock/service.c:1070
 msgid "this afternoon"
 msgstr "今日の午後"
 
-#: pebble/services/clock/service.c:1070
+#: pebble/services/clock/service.c:1071
 msgid "this evening"
 msgstr "今日の夕方"
 
-#: pebble/services/clock/service.c:1071
+#: pebble/services/clock/service.c:1072
 msgid "tonight"
 msgstr "今夜"
 
-#: pebble/services/clock/service.c:1072
+#: pebble/services/clock/service.c:1073
 msgid "tomorrow morning"
 msgstr "明日の午前"
 
-#: pebble/services/clock/service.c:1073
+#: pebble/services/clock/service.c:1074
 msgid "tomorrow afternoon"
 msgstr "明日の午後"
 
-#: pebble/services/clock/service.c:1074
+#: pebble/services/clock/service.c:1075
 msgid "tomorrow evening"
 msgstr "明日の夕方"
 
-#: pebble/services/clock/service.c:1075
+#: pebble/services/clock/service.c:1076
 msgid "tomorrow night"
 msgstr "明日の夜"
 
-#: pebble/services/clock/service.c:1076 pebble/services/clock/service.c:1077
+#: pebble/services/clock/service.c:1077 pebble/services/clock/service.c:1078
 msgid "the day after tomorrow"
 msgstr "明後日"
 
-#: pebble/services/clock/service.c:1078
+#: pebble/services/clock/service.c:1079
 msgid "the foreseeable future"
 msgstr "しばらく先"
 
@@ -4359,7 +4359,7 @@ msgstr "リマインダー"
 msgid "Intercom"
 msgstr "インターコム"
 
-#: pebble/services/timeline/timeline_actions.c:702
+#: pebble/services/timeline/timeline_actions.c:703
 msgid ""
 "Quickly dismiss all notifications by holding the Select button for 2 seconds "
 "from any incoming notification."
@@ -4367,47 +4367,47 @@ msgstr ""
 "通知が届いたときに中央ボタンを2秒間長押しすると、すべての通知をすばやく閉じら"
 "れます。"
 
-#: pebble/services/timeline/timeline_actions.c:790
+#: pebble/services/timeline/timeline_actions.c:791
 msgid "Ok"
 msgstr "OK"
 
-#: pebble/services/timeline/timeline_actions.c:791
+#: pebble/services/timeline/timeline_actions.c:792
 msgid "Yes"
 msgstr "はい"
 
-#: pebble/services/timeline/timeline_actions.c:792
+#: pebble/services/timeline/timeline_actions.c:793
 msgid "No"
 msgstr "いいえ"
 
-#: pebble/services/timeline/timeline_actions.c:793
+#: pebble/services/timeline/timeline_actions.c:794
 msgid "Call me"
 msgstr "電話して"
 
-#: pebble/services/timeline/timeline_actions.c:794
+#: pebble/services/timeline/timeline_actions.c:795
 msgid "Call you later"
 msgstr "後で電話します"
 
-#: pebble/services/timeline/timeline_actions.c:918
+#: pebble/services/timeline/timeline_actions.c:919
 msgid "Reply with Voice"
 msgstr "音声で返信"
 
-#: pebble/services/timeline/timeline_actions.c:919
+#: pebble/services/timeline/timeline_actions.c:920
 msgid "Voice"
 msgstr "音声"
 
-#: pebble/services/timeline/timeline_actions.c:929
+#: pebble/services/timeline/timeline_actions.c:930
 msgid "Canned messages"
 msgstr "定型文"
 
-#: pebble/services/timeline/timeline_actions.c:933
+#: pebble/services/timeline/timeline_actions.c:934
 msgid "Emoji"
 msgstr "絵文字"
 
-#: pebble/services/timeline/timeline_actions.c:1037
+#: pebble/services/timeline/timeline_actions.c:1038
 msgid "In 15 minutes"
 msgstr "15分後"
 
-#: pebble/services/timeline/timeline_actions.c:1041
+#: pebble/services/timeline/timeline_actions.c:1042
 msgid "Later today"
 msgstr "今日の後ほど"
 

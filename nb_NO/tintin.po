@@ -127,66 +127,66 @@ msgstr ""
 msgid "December"
 msgstr ""
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1481
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
 msgid "Sun"
 msgstr ""
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1481
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
 msgid "Mon"
 msgstr ""
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1483
 msgid "Tue"
 msgstr ""
 
-#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1482
+#: pebble/applib/pbl_std/timelocal.c:50 pebble/services/alarms/alarm.c:1483
 msgid "Wed"
 msgstr ""
 
-#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1483
+#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1484
 msgid "Thu"
 msgstr ""
 
-#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1483
+#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1484
 msgid "Fri"
 msgstr ""
 
-#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1484
+#: pebble/applib/pbl_std/timelocal.c:51 pebble/services/alarms/alarm.c:1485
 msgid "Sat"
 msgstr ""
 
 #: pebble/applib/pbl_std/timelocal.c:53
-#: pebble/apps/system/weather/weather.c:162
+#: pebble/apps/system/weather/weather.c:163
 msgid "Sunday"
 msgstr ""
 
 #: pebble/applib/pbl_std/timelocal.c:53
-#: pebble/apps/system/weather/weather.c:162
+#: pebble/apps/system/weather/weather.c:163
 msgid "Monday"
 msgstr ""
 
 #: pebble/applib/pbl_std/timelocal.c:53
-#: pebble/apps/system/weather/weather.c:162
+#: pebble/apps/system/weather/weather.c:163
 msgid "Tuesday"
 msgstr ""
 
 #: pebble/applib/pbl_std/timelocal.c:54
-#: pebble/apps/system/weather/weather.c:163
+#: pebble/apps/system/weather/weather.c:164
 msgid "Wednesday"
 msgstr ""
 
 #: pebble/applib/pbl_std/timelocal.c:54
-#: pebble/apps/system/weather/weather.c:163
+#: pebble/apps/system/weather/weather.c:164
 msgid "Thursday"
 msgstr ""
 
 #: pebble/applib/pbl_std/timelocal.c:54
-#: pebble/apps/system/weather/weather.c:163
+#: pebble/apps/system/weather/weather.c:164
 msgid "Friday"
 msgstr ""
 
 #: pebble/applib/pbl_std/timelocal.c:55
-#: pebble/apps/system/weather/weather.c:164
+#: pebble/apps/system/weather/weather.c:165
 msgid "Saturday"
 msgstr ""
 
@@ -470,25 +470,25 @@ msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:46 pebble/services/alarms/alarm.c:1426
+#: pebble/applib/ui/day_picker.c:46 pebble/services/alarms/alarm.c:1427
 msgid "Every Day"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:47 pebble/services/alarms/alarm.c:1436
+#: pebble/applib/ui/day_picker.c:47 pebble/services/alarms/alarm.c:1437
 msgid "Weekdays"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:48 pebble/services/alarms/alarm.c:1446
+#: pebble/applib/ui/day_picker.c:48 pebble/services/alarms/alarm.c:1447
 msgid "Weekends"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/applib/ui/day_picker.c:49 pebble/services/alarms/alarm.c:1468
+#: pebble/applib/ui/day_picker.c:49 pebble/services/alarms/alarm.c:1469
 msgid "Custom"
 msgstr ""
 
@@ -664,7 +664,7 @@ msgid "Basic Alarm"
 msgstr ""
 
 #: pebble/apps/system/alarms/alarm_editor.c:261
-#: pebble/apps/system/alarms/alarms.c:351 pebble/services/alarms/alarm.c:461
+#: pebble/apps/system/alarms/alarms.c:351 pebble/services/alarms/alarm.c:462
 #: pebble/services/alarms/alarm_pin.c:78
 msgid "Smart Alarm"
 msgstr ""
@@ -715,7 +715,7 @@ msgid "Incompatible JS"
 msgstr ""
 
 #: pebble/apps/system/app_fetch_ui.c:139
-#: pebble/services/timeline/timeline_actions.c:271
+#: pebble/services/timeline/timeline_actions.c:272
 msgid "Failed"
 msgstr ""
 
@@ -752,9 +752,9 @@ msgstr ""
 msgid "TOTAL"
 msgstr ""
 
-#: pebble/apps/system/health/detail_card.c:726
-#: pebble/apps/system/weather/weather.c:157 pebble/services/clock/service.c:579
-#: pebble/services/clock/service.c:782
+#: pebble/apps/system/health/detail_card.c:727
+#: pebble/apps/system/weather/weather.c:158 pebble/services/clock/service.c:580
+#: pebble/services/clock/service.c:783
 msgid "Today"
 msgstr ""
 
@@ -860,14 +860,14 @@ msgstr ""
 msgid "30 DAY"
 msgstr ""
 
-#: pebble/apps/system/health/sleep_summary_card.c:215
+#: pebble/apps/system/health/sleep_summary_card.c:216
 msgid ""
 "No sleep data,\n"
 "wear your watch\n"
 "to sleep"
 msgstr ""
 
-#: pebble/apps/system/health/ui.c:69
+#: pebble/apps/system/health/ui.c:70
 #, c-format
 msgid "TYPICAL %s"
 msgstr ""
@@ -940,26 +940,26 @@ msgstr ""
 msgid "Nothing"
 msgstr ""
 
-#: pebble/apps/system/reminders/reminder.c:60
+#: pebble/apps/system/reminders/reminder.c:61
 msgid "Completed"
 msgstr ""
 
-#: pebble/apps/system/reminders/reminder.c:64
+#: pebble/apps/system/reminders/reminder.c:65
 msgid "Postpone"
 msgstr ""
 
-#: pebble/apps/system/reminders/reminder.c:68
+#: pebble/apps/system/reminders/reminder.c:69
 #: pebble/services/activity/activity_insights.c:469
 #: pebble/services/timeline/timeline.c:660
 msgid "Remove"
 msgstr ""
 
-#: pebble/apps/system/reminders/reminder.c:118
+#: pebble/apps/system/reminders/reminder.c:119
 msgid "Added"
 msgstr ""
 
 #. / Banner title of reminders
-#: pebble/apps/system/reminders/reminder.c:304
+#: pebble/apps/system/reminders/reminder.c:305
 #: pebble/services/timeline/notification_layout.c:991
 msgid "Reminder"
 msgstr ""
@@ -2279,62 +2279,62 @@ msgstr ""
 msgid "Add them in the app"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:110
+#: pebble/apps/system/weather/weather.c:111
 #: pebble/services/weather/weather_types.c:51
 msgid "Sunny"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:112
+#: pebble/apps/system/weather/weather.c:113
 #: pebble/services/weather/weather_types.c:53
 msgid "Partly Cloudy"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:114
+#: pebble/apps/system/weather/weather.c:115
 #: pebble/services/weather/weather_types.c:55
 msgid "Cloudy"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:116
+#: pebble/apps/system/weather/weather.c:117
 #: pebble/services/weather/weather_types.c:57
 msgid "Light Rain"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:118
+#: pebble/apps/system/weather/weather.c:119
 #: pebble/services/weather/weather_types.c:59
 msgid "Rain"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:120
+#: pebble/apps/system/weather/weather.c:121
 #: pebble/services/weather/weather_types.c:61
 msgid "Light Snow"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:122
+#: pebble/apps/system/weather/weather.c:123
 #: pebble/services/weather/weather_types.c:63
 msgid "Snow"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:124
+#: pebble/apps/system/weather/weather.c:125
 #: pebble/services/weather/weather_types.c:65
 msgid "Rain & Snow"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:136
+#: pebble/apps/system/weather/weather.c:137
 msgid "Clear"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:159 pebble/services/clock/service.c:786
-#: pebble/services/timeline/timeline_actions.c:1045
+#: pebble/apps/system/weather/weather.c:160 pebble/services/clock/service.c:787
+#: pebble/services/timeline/timeline_actions.c:1046
 msgid "Tomorrow"
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:408
+#: pebble/apps/system/weather/weather.c:409
 msgid ""
 "No location information available. To see weather, add locations in your "
 "Pebble mobile app."
 msgstr ""
 
-#: pebble/apps/system/weather/weather.c:857
+#: pebble/apps/system/weather/weather.c:858
 #: pebble/services/timeline/timeline.c:931
 msgid "Weather"
 msgstr "Vær"
@@ -2884,13 +2884,13 @@ msgstr ""
 #: pebble/apps/watch/kickstart/kickstart.c:481
 #: pebble/services/activity/health_util.c:93
 #: pebble/services/activity/health_util.c:110
-#: pebble/services/clock/service.c:1008
+#: pebble/services/clock/service.c:1009
 #, c-format
 msgid "%d"
 msgstr ""
 
 #: pebble/apps/watch/tictoc/bw/tictoc_bw.c:77
-#: pebble/services/clock/service.c:885 pebble/services/clock/service.c:893
+#: pebble/services/clock/service.c:886 pebble/services/clock/service.c:894
 msgid "%B %e"
 msgstr ""
 
@@ -2956,12 +2956,12 @@ msgstr ""
 msgid "Wave"
 msgstr ""
 
-#: pebble/popups/alarm_popup.c:59
+#: pebble/popups/alarm_popup.c:60
 #, c-format
 msgid "Snooze for %d minutes"
 msgstr ""
 
-#: pebble/popups/alarm_popup.c:77
+#: pebble/popups/alarm_popup.c:78
 msgid "Alarm dismissed"
 msgstr ""
 
@@ -2993,52 +2993,52 @@ msgstr ""
 msgid "Listening..."
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:925
+#: pebble/popups/notifications/notification_window.c:926
 msgid "Snoozed"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:958
+#: pebble/popups/notifications/notification_window.c:959
 msgid "Muted"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1128
+#: pebble/popups/notifications/notification_window.c:1129
 msgid "Snooze"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1146
+#: pebble/popups/notifications/notification_window.c:1147
 #, c-format
 msgid "Mute %s"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1164
+#: pebble/popups/notifications/notification_window.c:1165
 msgid "Mute 1 Hour"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1167
+#: pebble/popups/notifications/notification_window.c:1168
 msgid "Mute Today"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1170
+#: pebble/popups/notifications/notification_window.c:1171
 msgid "Mute Always"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1173
+#: pebble/popups/notifications/notification_window.c:1174
 msgid "Mute Weekends"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1176
+#: pebble/popups/notifications/notification_window.c:1177
 msgid "Mute Weekdays"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1184
+#: pebble/popups/notifications/notification_window.c:1185
 msgid "Dismiss All"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1190
+#: pebble/popups/notifications/notification_window.c:1191
 msgid "End Quiet Time"
 msgstr ""
 
-#: pebble/popups/notifications/notification_window.c:1191
+#: pebble/popups/notifications/notification_window.c:1192
 msgid "Start Quiet Time"
 msgstr ""
 
@@ -3749,71 +3749,71 @@ msgstr ""
 msgid "%d.%d"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:461 pebble/services/alarms/alarm_pin.c:78
+#: pebble/services/alarms/alarm.c:462 pebble/services/alarms/alarm_pin.c:78
 msgid "Alarm"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1422
+#: pebble/services/alarms/alarm.c:1423
 msgid "EVERY DAY"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1432
+#: pebble/services/alarms/alarm.c:1433
 msgid "WEEKDAYS"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1442
+#: pebble/services/alarms/alarm.c:1443
 msgid "WEEKENDS"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1453
+#: pebble/services/alarms/alarm.c:1454
 msgid "ONCE"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1457
+#: pebble/services/alarms/alarm.c:1458
 msgid "Once"
 msgstr ""
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/services/alarms/alarm.c:1464
+#: pebble/services/alarms/alarm.c:1465
 msgid "CUSTOM"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:1485
+#: pebble/services/alarms/alarm.c:1486
 msgid "Sundays"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:1485
+#: pebble/services/alarms/alarm.c:1486
 msgid "Mondays"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:1486
+#: pebble/services/alarms/alarm.c:1487
 msgid "Tuesdays"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:1486
+#: pebble/services/alarms/alarm.c:1487
 msgid "Wednesdays"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:1487
+#: pebble/services/alarms/alarm.c:1488
 msgid "Thursdays"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:1487
+#: pebble/services/alarms/alarm.c:1488
 msgid "Fridays"
 msgstr ""
 
-#: pebble/services/alarms/alarm.c:1488
+#: pebble/services/alarms/alarm.c:1489
 msgid "Saturdays"
 msgstr ""
 
@@ -3837,194 +3837,194 @@ msgstr ""
 msgid "Chime"
 msgstr ""
 
-#: pebble/services/clock/service.c:553 pebble/services/clock/service.c:856
+#: pebble/services/clock/service.c:554 pebble/services/clock/service.c:857
 msgid "%R"
 msgstr ""
 
-#: pebble/services/clock/service.c:553
+#: pebble/services/clock/service.c:554
 msgid "%l:%M"
 msgstr ""
 
-#: pebble/services/clock/service.c:565
+#: pebble/services/clock/service.c:566
 #, c-format
 msgid "%p"
 msgstr ""
 
-#: pebble/services/clock/service.c:581
+#: pebble/services/clock/service.c:582
 #: pebble/services/timeline/timeline_layout.c:437
 msgid "All day"
 msgstr ""
 
-#: pebble/services/clock/service.c:594 pebble/services/clock/service.c:606
-#: pebble/services/clock/service.c:962
+#: pebble/services/clock/service.c:595 pebble/services/clock/service.c:607
+#: pebble/services/clock/service.c:963
 msgid "Now"
 msgstr ""
 
-#: pebble/services/clock/service.c:598
+#: pebble/services/clock/service.c:599
 msgid " MIN. TO"
 msgstr ""
 
-#: pebble/services/clock/service.c:784 pebble/services/clock/service.c:866
-#: pebble/services/clock/service.c:874
+#: pebble/services/clock/service.c:785 pebble/services/clock/service.c:867
+#: pebble/services/clock/service.c:875
 msgid "Yesterday"
 msgstr ""
 
-#: pebble/services/clock/service.c:789 pebble/services/clock/service.c:904
-#: pebble/services/clock/service.c:912
+#: pebble/services/clock/service.c:790 pebble/services/clock/service.c:905
+#: pebble/services/clock/service.c:913
 #, c-format
 msgid "%A"
 msgstr ""
 
-#: pebble/services/clock/service.c:792
+#: pebble/services/clock/service.c:793
 msgid "%B %d"
 msgstr ""
 
-#: pebble/services/clock/service.c:852
+#: pebble/services/clock/service.c:853
 msgid "%l:%M %p"
 msgstr ""
 
-#: pebble/services/clock/service.c:864
+#: pebble/services/clock/service.c:865
 msgid "Yesterday, %l:%M %p"
 msgstr ""
 
-#: pebble/services/clock/service.c:872
+#: pebble/services/clock/service.c:873
 msgid "Yesterday, %R"
 msgstr ""
 
-#: pebble/services/clock/service.c:883
+#: pebble/services/clock/service.c:884
 msgid "%b %e, %l:%M %p"
 msgstr ""
 
-#: pebble/services/clock/service.c:891
+#: pebble/services/clock/service.c:892
 msgid "%b %e, %R"
 msgstr ""
 
-#: pebble/services/clock/service.c:902
+#: pebble/services/clock/service.c:903
 msgid "%a, %l:%M %p"
 msgstr ""
 
-#: pebble/services/clock/service.c:910
+#: pebble/services/clock/service.c:911
 msgid "%a, %R"
 msgstr ""
 
-#: pebble/services/clock/service.c:939
+#: pebble/services/clock/service.c:940
 #, c-format
 msgid "%lu H AGO"
 msgstr ""
 
-#: pebble/services/clock/service.c:941
+#: pebble/services/clock/service.c:942
 msgid "An hour ago"
 msgstr ""
 
-#: pebble/services/clock/service.c:943
+#: pebble/services/clock/service.c:944
 #, c-format
 msgid "%lu hours ago"
 msgstr ""
 
-#: pebble/services/clock/service.c:953
+#: pebble/services/clock/service.c:954
 #, c-format
 msgid "%lu MIN AGO"
 msgstr ""
 
-#: pebble/services/clock/service.c:955
+#: pebble/services/clock/service.c:956
 #, c-format
 msgid "%lu minute ago"
 msgstr ""
 
-#: pebble/services/clock/service.c:957
+#: pebble/services/clock/service.c:958
 #, c-format
 msgid "%lu minutes ago"
 msgstr ""
 
-#: pebble/services/clock/service.c:962
+#: pebble/services/clock/service.c:963
 msgid "NOW"
 msgstr ""
 
-#: pebble/services/clock/service.c:971
+#: pebble/services/clock/service.c:972
 #, c-format
 msgid "IN %lu MIN"
 msgstr ""
 
-#: pebble/services/clock/service.c:973
+#: pebble/services/clock/service.c:974
 #, c-format
 msgid "In %lu minute"
 msgstr ""
 
-#: pebble/services/clock/service.c:975
+#: pebble/services/clock/service.c:976
 #, c-format
 msgid "In %lu minutes"
 msgstr ""
 
-#: pebble/services/clock/service.c:985
+#: pebble/services/clock/service.c:986
 #, c-format
 msgid "IN %lu H"
 msgstr ""
 
-#: pebble/services/clock/service.c:987
+#: pebble/services/clock/service.c:988
 #, c-format
 msgid "In %lu hour"
 msgstr ""
 
-#: pebble/services/clock/service.c:989
+#: pebble/services/clock/service.c:990
 #, c-format
 msgid "In %lu hours"
 msgstr ""
 
-#: pebble/services/clock/service.c:1000 pebble/services/clock/service.c:1004
+#: pebble/services/clock/service.c:1001 pebble/services/clock/service.c:1005
 #, c-format
 msgid "%m/%d"
 msgstr ""
 
-#: pebble/services/clock/service.c:1013
+#: pebble/services/clock/service.c:1014
 msgid "%b "
 msgstr ""
 
-#: pebble/services/clock/service.c:1013
+#: pebble/services/clock/service.c:1014
 msgid "%B "
 msgstr ""
 
-#: pebble/services/clock/service.c:1017
+#: pebble/services/clock/service.c:1018
 #, c-format
 msgid "%e"
 msgstr ""
 
-#: pebble/services/clock/service.c:1068
+#: pebble/services/clock/service.c:1069
 msgid "this morning"
 msgstr ""
 
-#: pebble/services/clock/service.c:1069
+#: pebble/services/clock/service.c:1070
 msgid "this afternoon"
 msgstr ""
 
-#: pebble/services/clock/service.c:1070
+#: pebble/services/clock/service.c:1071
 msgid "this evening"
 msgstr ""
 
-#: pebble/services/clock/service.c:1071
+#: pebble/services/clock/service.c:1072
 msgid "tonight"
 msgstr ""
 
-#: pebble/services/clock/service.c:1072
+#: pebble/services/clock/service.c:1073
 msgid "tomorrow morning"
 msgstr ""
 
-#: pebble/services/clock/service.c:1073
+#: pebble/services/clock/service.c:1074
 msgid "tomorrow afternoon"
 msgstr ""
 
-#: pebble/services/clock/service.c:1074
+#: pebble/services/clock/service.c:1075
 msgid "tomorrow evening"
 msgstr ""
 
-#: pebble/services/clock/service.c:1075
+#: pebble/services/clock/service.c:1076
 msgid "tomorrow night"
 msgstr ""
 
-#: pebble/services/clock/service.c:1076 pebble/services/clock/service.c:1077
+#: pebble/services/clock/service.c:1077 pebble/services/clock/service.c:1078
 msgid "the day after tomorrow"
 msgstr ""
 
-#: pebble/services/clock/service.c:1078
+#: pebble/services/clock/service.c:1079
 msgid "the foreseeable future"
 msgstr ""
 
@@ -4130,53 +4130,53 @@ msgstr ""
 msgid "Intercom"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:702
+#: pebble/services/timeline/timeline_actions.c:703
 msgid ""
 "Quickly dismiss all notifications by holding the Select button for 2 seconds "
 "from any incoming notification."
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:790
+#: pebble/services/timeline/timeline_actions.c:791
 msgid "Ok"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:791
+#: pebble/services/timeline/timeline_actions.c:792
 msgid "Yes"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:792
+#: pebble/services/timeline/timeline_actions.c:793
 msgid "No"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:793
+#: pebble/services/timeline/timeline_actions.c:794
 msgid "Call me"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:794
+#: pebble/services/timeline/timeline_actions.c:795
 msgid "Call you later"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:918
+#: pebble/services/timeline/timeline_actions.c:919
 msgid "Reply with Voice"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:919
+#: pebble/services/timeline/timeline_actions.c:920
 msgid "Voice"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:929
+#: pebble/services/timeline/timeline_actions.c:930
 msgid "Canned messages"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:933
+#: pebble/services/timeline/timeline_actions.c:934
 msgid "Emoji"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:1037
+#: pebble/services/timeline/timeline_actions.c:1038
 msgid "In 15 minutes"
 msgstr ""
 
-#: pebble/services/timeline/timeline_actions.c:1041
+#: pebble/services/timeline/timeline_actions.c:1042
 msgid "Later today"
 msgstr ""
 
