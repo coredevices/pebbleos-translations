@@ -696,7 +696,7 @@ msgstr ""
 "します。"
 
 #: pebble/apps/system/alarms/alarms.c:480
-#: pebble/apps/system/settings/vibe_patterns.c:65
+#: pebble/apps/system/settings/vibe_patterns.c:66
 #: pebble/services/timeline/timeline.c:939
 msgid "Alarms"
 msgstr "アラーム"
@@ -940,7 +940,7 @@ msgstr "通知はありません"
 #: pebble/apps/system/settings/notifications.c:495
 #: pebble/apps/system/settings/quiet_time.c:541
 #: pebble/apps/system/settings/quiet_time.c:626
-#: pebble/apps/system/settings/vibe_patterns.c:61
+#: pebble/apps/system/settings/vibe_patterns.c:62
 #: pebble/services/timeline/timeline.c:923
 msgid "Notifications"
 msgstr "通知"
@@ -1077,9 +1077,9 @@ msgstr "スマホのBluetooth設定でもPebbleの登録を解除してくださ
 
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
 #: pebble/apps/system/settings/dark_mode_menu.c:18
-#: pebble/apps/system/settings/display.c:463
-#: pebble/apps/system/settings/display.c:696
-#: pebble/apps/system/settings/display.c:700
+#: pebble/apps/system/settings/display.c:480
+#: pebble/apps/system/settings/display.c:730
+#: pebble/apps/system/settings/display.c:734
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:206
 #: pebble/apps/system/settings/health.c:211
@@ -1091,16 +1091,16 @@ msgstr "スマホのBluetooth設定でもPebbleの登録を解除してくださ
 #: pebble/apps/system/settings/quiet_time.c:611
 #: pebble/apps/system/settings/quiet_time.c:616
 #: pebble/apps/system/settings/quiet_time.c:636
-#: pebble/apps/system/settings/system.c:1359
+#: pebble/apps/system/settings/system.c:1383
 #: pebble/apps/system/settings/timeline.c:193
-#: pebble/apps/system/settings/vibe_patterns.c:91
+#: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "Off"
 msgstr "オフ"
 
 #: pebble/apps/system/settings/dark_mode_menu.c:19
-#: pebble/apps/system/settings/display.c:463
-#: pebble/apps/system/settings/display.c:696
-#: pebble/apps/system/settings/display.c:700
+#: pebble/apps/system/settings/display.c:480
+#: pebble/apps/system/settings/display.c:730
+#: pebble/apps/system/settings/display.c:734
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:205
 #: pebble/apps/system/settings/health.c:211
@@ -1111,9 +1111,9 @@ msgstr "オフ"
 #: pebble/apps/system/settings/quiet_time.c:610
 #: pebble/apps/system/settings/quiet_time.c:615
 #: pebble/apps/system/settings/quiet_time.c:635
-#: pebble/apps/system/settings/system.c:1359
+#: pebble/apps/system/settings/system.c:1383
 #: pebble/apps/system/settings/timeline.c:190
-#: pebble/apps/system/settings/vibe_patterns.c:91
+#: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "On"
 msgstr "オン"
 
@@ -1132,24 +1132,24 @@ msgstr "ダークモード"
 msgid "Dark Mode"
 msgstr "ダークモード"
 
-#: pebble/apps/system/settings/display.c:88
-#: pebble/apps/system/settings/display.c:718
-#: pebble/apps/system/settings/system.c:216
+#: pebble/apps/system/settings/display.c:96
+#: pebble/apps/system/settings/display.c:752
+#: pebble/apps/system/settings/system.c:222
 msgid "Language"
 msgstr "言語"
 
-#: pebble/apps/system/settings/display.c:97
+#: pebble/apps/system/settings/display.c:105
 #: pebble/apps/system/settings/notifications.c:108
 msgid "Smaller"
 msgstr "小さめ"
 
-#: pebble/apps/system/settings/display.c:98
+#: pebble/apps/system/settings/display.c:106
 #: pebble/apps/system/settings/notifications.c:109
 msgctxt "TextSize"
 msgid "Default"
 msgstr "標準"
 
-#: pebble/apps/system/settings/display.c:99
+#: pebble/apps/system/settings/display.c:107
 #: pebble/apps/system/settings/notifications.c:110
 msgid "Larger"
 msgstr "大きめ"
@@ -1158,229 +1158,229 @@ msgstr "大きめ"
 #. / String within Settings->Display that describes the text font size
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
-#: pebble/apps/system/settings/display.c:112
-#: pebble/apps/system/settings/display.c:711
+#: pebble/apps/system/settings/display.c:120
+#: pebble/apps/system/settings/display.c:745
 #: pebble/apps/system/settings/notifications.c:134
 #: pebble/apps/system/settings/notifications.c:355
 msgid "Text Size"
 msgstr "文字サイズ"
 
-#: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:447
+#: pebble/apps/system/settings/display.c:135
+#: pebble/apps/system/settings/system.c:455
 msgid "Low"
 msgstr "低"
 
-#: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:448
+#: pebble/apps/system/settings/display.c:135
+#: pebble/apps/system/settings/system.c:456
 msgid "Medium"
 msgstr "中"
 
-#: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:448
+#: pebble/apps/system/settings/display.c:135
+#: pebble/apps/system/settings/system.c:456
 msgid "High"
 msgstr "高"
 
-#: pebble/apps/system/settings/display.c:126
+#: pebble/apps/system/settings/display.c:135
 msgid "Blinding"
 msgstr "最大"
 
-#: pebble/apps/system/settings/display.c:157
+#: pebble/apps/system/settings/display.c:166
 msgid "INTENSITY"
 msgstr "明るさ"
 
-#: pebble/apps/system/settings/display.c:157
-#: pebble/apps/system/settings/display.c:492
-#: pebble/apps/system/settings/display.c:494
+#: pebble/apps/system/settings/display.c:166
+#: pebble/apps/system/settings/display.c:511
+#: pebble/apps/system/settings/display.c:513
 msgid "Intensity"
 msgstr "明るさ"
 
-#: pebble/apps/system/settings/display.c:167
+#: pebble/apps/system/settings/display.c:177
 msgctxt "Orientation"
 msgid "Default"
 msgstr "標準"
 
-#: pebble/apps/system/settings/display.c:168
+#: pebble/apps/system/settings/display.c:178
 msgid "Left-Handed"
 msgstr "左利き用"
 
-#: pebble/apps/system/settings/display.c:193
-#: pebble/apps/system/settings/display.c:705
+#: pebble/apps/system/settings/display.c:203
+#: pebble/apps/system/settings/display.c:739
 msgid "Orientation"
 msgstr "画面の向き"
 
-#: pebble/apps/system/settings/display.c:206
+#: pebble/apps/system/settings/display.c:217
 msgid "3 Seconds"
 msgstr "3秒"
 
-#: pebble/apps/system/settings/display.c:206
+#: pebble/apps/system/settings/display.c:217
 msgid "5 Seconds"
 msgstr "5秒"
 
-#: pebble/apps/system/settings/display.c:206
+#: pebble/apps/system/settings/display.c:217
 msgid "8 Seconds"
 msgstr "8秒"
 
-#: pebble/apps/system/settings/display.c:229
+#: pebble/apps/system/settings/display.c:240
 msgid "TIMEOUT"
 msgstr "表示時間"
 
 #. / Status bar title for the Notification Window Timeout settings screen
 #. / String within Settings->Notifications that describes the window timeout setting
-#: pebble/apps/system/settings/display.c:229
-#: pebble/apps/system/settings/display.c:499
+#: pebble/apps/system/settings/display.c:240
+#: pebble/apps/system/settings/display.c:518
 #: pebble/apps/system/settings/notifications.c:193
 #: pebble/apps/system/settings/notifications.c:360
 msgid "Timeout"
 msgstr "表示時間"
 
-#: pebble/apps/system/settings/display.c:239
+#: pebble/apps/system/settings/display.c:250
 #: pebble/include/pebble/services/vibes/vibes.def:19
 #: pebble/services/vibes/vibes.def:19
 msgid "Double Tap"
 msgstr "2回タップ"
 
-#: pebble/apps/system/settings/display.c:240
+#: pebble/apps/system/settings/display.c:251
 msgid "Tap"
 msgstr "1回タップ"
 
-#: pebble/apps/system/settings/display.c:241
+#: pebble/apps/system/settings/display.c:252
 msgctxt "TouchWake"
 msgid "Off"
 msgstr "オフ"
 
-#: pebble/apps/system/settings/display.c:255
+#: pebble/apps/system/settings/display.c:266
 msgid "WAKE ON TOUCH"
 msgstr "タッチ点灯"
 
-#: pebble/apps/system/settings/display.c:255
-#: pebble/apps/system/settings/display.c:468
+#: pebble/apps/system/settings/display.c:266
+#: pebble/apps/system/settings/display.c:485
 msgid "Wake on touch"
 msgstr "タッチ点灯"
 
-#: pebble/apps/system/settings/display.c:266
+#: pebble/apps/system/settings/display.c:277
 msgctxt "DynBacklight"
 msgid "Off"
 msgstr "オフ"
 
-#: pebble/apps/system/settings/display.c:267
+#: pebble/apps/system/settings/display.c:278
 msgid "Bright"
 msgstr "明るめ"
 
-#: pebble/apps/system/settings/display.c:268
-#: pebble/apps/system/settings/display.c:294
+#: pebble/apps/system/settings/display.c:279
+#: pebble/apps/system/settings/display.c:305
 #: pebble/apps/system/settings/health.c:30
 msgid "Standard"
 msgstr "標準"
 
-#: pebble/apps/system/settings/display.c:269
+#: pebble/apps/system/settings/display.c:280
 msgid "Dim"
 msgstr "暗め"
 
-#: pebble/apps/system/settings/display.c:283
+#: pebble/apps/system/settings/display.c:294
 msgid "DYNAMIC BACKLIGHT"
 msgstr "自動調光"
 
-#: pebble/apps/system/settings/display.c:283
-#: pebble/apps/system/settings/display.c:485
+#: pebble/apps/system/settings/display.c:294
+#: pebble/apps/system/settings/display.c:504
 msgid "Dynamic Backlight"
 msgstr "自動調光"
 
-#: pebble/apps/system/settings/display.c:293
+#: pebble/apps/system/settings/display.c:304
 msgid "Max Brightness"
 msgstr "最大輝度"
 
-#: pebble/apps/system/settings/display.c:295
+#: pebble/apps/system/settings/display.c:306
 msgid "Battery Saver"
 msgstr "省電力"
 
-#: pebble/apps/system/settings/display.c:296
+#: pebble/apps/system/settings/display.c:307
 msgid "Advanced"
 msgstr "詳細設定"
 
-#: pebble/apps/system/settings/display.c:316
+#: pebble/apps/system/settings/display.c:327
 msgid "BACKLIGHT"
 msgstr "バックライト"
 
 #. / String within Settings->Notifications that describes backlight setting
-#: pebble/apps/system/settings/display.c:316
-#: pebble/apps/system/settings/display.c:442
-#: pebble/apps/system/settings/display.c:686
+#: pebble/apps/system/settings/display.c:327
+#: pebble/apps/system/settings/display.c:459
+#: pebble/apps/system/settings/display.c:719
 #: pebble/apps/system/settings/notifications.c:380
 #: pebble/apps/system/settings/quiet_time.c:587
 #: pebble/apps/system/settings/quiet_time.c:630
 msgid "Backlight"
 msgstr "バックライト"
 
-#: pebble/apps/system/settings/display.c:326
+#: pebble/apps/system/settings/display.c:338
 msgid "Centered"
 msgstr "中央表示"
 
-#: pebble/apps/system/settings/display.c:326
+#: pebble/apps/system/settings/display.c:338
 msgid "Scaled (Nearest)"
 msgstr "ドット拡大"
 
-#: pebble/apps/system/settings/display.c:326
+#: pebble/apps/system/settings/display.c:338
 msgid "Scaled (Bilinear)"
 msgstr "滑らか拡大"
 
-#: pebble/apps/system/settings/display.c:339
+#: pebble/apps/system/settings/display.c:351
 msgid "Legacy App Display"
 msgstr "旧アプリ表示"
 
-#: pebble/apps/system/settings/display.c:448
+#: pebble/apps/system/settings/display.c:465
 #, c-format
 msgid "On - %d%%"
 msgstr "オン - %d%%"
 
-#: pebble/apps/system/settings/display.c:451
-#: pebble/apps/system/settings/display.c:454
+#: pebble/apps/system/settings/display.c:468
+#: pebble/apps/system/settings/display.c:471
 msgctxt "DeviceState"
 msgid "On"
 msgstr "オン"
 
-#: pebble/apps/system/settings/display.c:457
-#: pebble/apps/system/settings/display.c:480
-#: pebble/apps/system/settings/display.c:688
+#: pebble/apps/system/settings/display.c:474
+#: pebble/apps/system/settings/display.c:498
+#: pebble/apps/system/settings/display.c:721
 msgctxt "DeviceState"
 msgid "Off"
 msgstr "オフ"
 
-#: pebble/apps/system/settings/display.c:462
+#: pebble/apps/system/settings/display.c:479
 msgid "Wake on motion"
 msgstr "動きで点灯"
 
-#: pebble/apps/system/settings/display.c:473
+#: pebble/apps/system/settings/display.c:491
 msgid "Ambient Sensor"
 msgstr "環境光センサー"
 
-#: pebble/apps/system/settings/display.c:477
+#: pebble/apps/system/settings/display.c:495
 #, c-format
 msgid "On (%d)"
 msgstr "オン (%d)"
 
-#: pebble/apps/system/settings/display.c:491
+#: pebble/apps/system/settings/display.c:510
 msgid "Max Intensity"
 msgstr "明るさ上限"
 
-#: pebble/apps/system/settings/display.c:581
-#: pebble/apps/system/settings/display.c:691
+#: pebble/apps/system/settings/display.c:606
+#: pebble/apps/system/settings/display.c:724
 msgid "Backlight Settings"
 msgstr "バックライト設定"
 
-#: pebble/apps/system/settings/display.c:695
+#: pebble/apps/system/settings/display.c:729
 #: pebble/apps/system/settings/quiet_time.c:535
 msgid "Touch"
 msgstr "タッチ"
 
-#: pebble/apps/system/settings/display.c:699
+#: pebble/apps/system/settings/display.c:733
 msgid "Touch Navigation"
 msgstr "タッチ操作"
 
-#: pebble/apps/system/settings/display.c:723
+#: pebble/apps/system/settings/display.c:757
 msgid "Legacy Apps"
 msgstr "旧アプリ"
 
-#: pebble/apps/system/settings/display.c:766
+#: pebble/apps/system/settings/display.c:800
 msgid "Display"
 msgstr "表示"
 
@@ -1423,9 +1423,9 @@ msgstr "1時間"
 
 #: pebble/apps/system/settings/health.c:43
 #: pebble/apps/system/settings/health.c:66
-#: pebble/apps/system/settings/system.c:560
-#: pebble/apps/system/settings/system.c:577
-#: pebble/apps/system/settings/system.c:582
+#: pebble/apps/system/settings/system.c:574
+#: pebble/apps/system/settings/system.c:594
+#: pebble/apps/system/settings/system.c:600
 msgid "Disabled"
 msgstr "無効"
 
@@ -1694,7 +1694,7 @@ msgid "Interruptions"
 msgstr "割り込み"
 
 #: pebble/apps/system/settings/quiet_time.c:634
-#: pebble/apps/system/settings/vibe_patterns.c:89
+#: pebble/apps/system/settings/vibe_patterns.c:93
 msgid "Mute Speaker"
 msgstr "消音"
 
@@ -1710,213 +1710,213 @@ msgstr "完了"
 msgid "Forget"
 msgstr "登録を削除"
 
-#: pebble/apps/system/settings/settings.c:225
+#: pebble/apps/system/settings/settings.c:227
 msgid "Settings"
 msgstr "設定"
 
 #: pebble/apps/system/settings/speaker_volume_window.c:56
-#: pebble/apps/system/settings/vibe_patterns.c:97
+#: pebble/apps/system/settings/vibe_patterns.c:101
 msgid "Volume"
 msgstr "音量"
 
-#: pebble/apps/system/settings/system.c:168
-#: pebble/apps/system/settings/system.c:263
+#: pebble/apps/system/settings/system.c:174
+#: pebble/apps/system/settings/system.c:269
 msgid "Information"
 msgstr "端末情報"
 
-#: pebble/apps/system/settings/system.c:169
-#: pebble/apps/system/settings/system.c:1011
+#: pebble/apps/system/settings/system.c:175
+#: pebble/apps/system/settings/system.c:1035
 msgid "Certification"
 msgstr "認証情報"
 
-#: pebble/apps/system/settings/system.c:170
+#: pebble/apps/system/settings/system.c:176
 msgid "Stand-By Mode"
 msgstr "待機モード"
 
-#: pebble/apps/system/settings/system.c:171
-#: pebble/apps/system/settings/system.c:653
+#: pebble/apps/system/settings/system.c:177
+#: pebble/apps/system/settings/system.c:677
 msgid "Debugging"
 msgstr "デバッグ"
 
-#: pebble/apps/system/settings/system.c:172
+#: pebble/apps/system/settings/system.c:178
 msgid "Shut Down"
 msgstr "電源オフ"
 
-#: pebble/apps/system/settings/system.c:173
+#: pebble/apps/system/settings/system.c:179
 msgid "Factory Reset"
 msgstr "初期化"
 
-#: pebble/apps/system/settings/system.c:214
+#: pebble/apps/system/settings/system.c:220
 msgid "BT Address"
 msgstr "BTアドレス"
 
-#: pebble/apps/system/settings/system.c:215
+#: pebble/apps/system/settings/system.c:221
 msgid "Firmware"
 msgstr "ファームウェア"
 
-#: pebble/apps/system/settings/system.c:217
+#: pebble/apps/system/settings/system.c:223
 msgid "Recovery"
 msgstr "復旧ソフト"
 
-#: pebble/apps/system/settings/system.c:218
+#: pebble/apps/system/settings/system.c:224
 msgid "Bootloader"
 msgstr "起動ソフト"
 
-#: pebble/apps/system/settings/system.c:219
+#: pebble/apps/system/settings/system.c:225
 msgid "Hardware"
 msgstr "ハード情報"
 
-#: pebble/apps/system/settings/system.c:220
+#: pebble/apps/system/settings/system.c:226
 msgid "Serial"
 msgstr "製造番号"
 
-#: pebble/apps/system/settings/system.c:221
+#: pebble/apps/system/settings/system.c:227
 msgid "Uptime"
 msgstr "稼働時間"
 
-#: pebble/apps/system/settings/system.c:222
+#: pebble/apps/system/settings/system.c:228
 msgid "Legal"
 msgstr "法的情報"
 
-#: pebble/apps/system/settings/system.c:359
+#: pebble/apps/system/settings/system.c:365
 msgid "Core dump and reboot?"
 msgstr "コアダンプを保存して再起動しますか？"
 
-#: pebble/apps/system/settings/system.c:447
+#: pebble/apps/system/settings/system.c:455
 msgid "Very Low"
 msgstr "最低"
 
-#: pebble/apps/system/settings/system.c:447
+#: pebble/apps/system/settings/system.c:455
 msgid "Medium-Low"
 msgstr "やや低"
 
-#: pebble/apps/system/settings/system.c:448
+#: pebble/apps/system/settings/system.c:456
 msgid "Medium-High"
 msgstr "やや高"
 
-#: pebble/apps/system/settings/system.c:449
+#: pebble/apps/system/settings/system.c:457
 msgid "Very High"
 msgstr "最高"
 
-#: pebble/apps/system/settings/system.c:475
-#: pebble/apps/system/settings/system.c:529
+#: pebble/apps/system/settings/system.c:483
+#: pebble/apps/system/settings/system.c:539
 msgid "Motion Sensitivity"
 msgstr "動きの感度"
 
-#: pebble/apps/system/settings/system.c:487
+#: pebble/apps/system/settings/system.c:495
 msgid "Kraepelin"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:488
+#: pebble/apps/system/settings/system.c:496
 msgid "van Hees"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:503
-#: pebble/apps/system/settings/system.c:535
+#: pebble/apps/system/settings/system.c:511
+#: pebble/apps/system/settings/system.c:547
 msgid "Sleep Algorithm"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:525
+#: pebble/apps/system/settings/system.c:533
 msgid "CoreDump now"
 msgstr "ダンプ保存"
 
-#: pebble/apps/system/settings/system.c:526
+#: pebble/apps/system/settings/system.c:534
 msgid "CoreDump shortcut"
 msgstr "ダンプ操作"
 
-#: pebble/apps/system/settings/system.c:527
+#: pebble/apps/system/settings/system.c:536
 msgid "ALS Threshold"
 msgstr "照度閾値"
 
-#: pebble/apps/system/settings/system.c:532
+#: pebble/apps/system/settings/system.c:542
 msgid "Shake Log Info"
 msgstr "揺れログ"
 
-#: pebble/apps/system/settings/system.c:534
+#: pebble/apps/system/settings/system.c:545
 msgid "Vibe Log Info"
 msgstr "振動ログ"
 
-#: pebble/apps/system/settings/system.c:536
+#: pebble/apps/system/settings/system.c:548
 msgid "Compact Settings DBs"
 msgstr "設定DB整理"
 
-#: pebble/apps/system/settings/system.c:538
+#: pebble/apps/system/settings/system.c:550
 msgid "HRM Test"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:559
+#: pebble/apps/system/settings/system.c:573
 msgid "10 back-button presses"
 msgstr "戻るを10回押す"
 
-#: pebble/apps/system/settings/system.c:576
-#: pebble/apps/system/settings/system.c:581
+#: pebble/apps/system/settings/system.c:593
+#: pebble/apps/system/settings/system.c:599
 msgid "Enabled"
 msgstr "有効"
 
-#: pebble/apps/system/settings/system.c:728
+#: pebble/apps/system/settings/system.c:752
 msgid "PebbleOS developers only!"
 msgstr "PebbleOS開発者専用！"
 
-#: pebble/apps/system/settings/system.c:975
+#: pebble/apps/system/settings/system.c:999
 msgid "See details..."
 msgstr "詳細を見る…"
 
-#: pebble/apps/system/settings/system.c:1033
+#: pebble/apps/system/settings/system.c:1057
 msgid "Company"
 msgstr "会社名"
 
-#: pebble/apps/system/settings/system.c:1041
+#: pebble/apps/system/settings/system.c:1065
 msgid "Product Model"
 msgstr "製品モデル"
 
-#: pebble/apps/system/settings/system.c:1048
+#: pebble/apps/system/settings/system.c:1072
 msgid "Product Type"
 msgstr "製品区分"
 
-#: pebble/apps/system/settings/system.c:1055
+#: pebble/apps/system/settings/system.c:1079
 msgid "Trademark"
 msgstr "商標"
 
-#: pebble/apps/system/settings/system.c:1062
+#: pebble/apps/system/settings/system.c:1086
 msgid "Place of Origin"
 msgstr "原産地"
 
-#: pebble/apps/system/settings/system.c:1069
+#: pebble/apps/system/settings/system.c:1093
 msgid "DC Input"
 msgstr "直流入力"
 
-#: pebble/apps/system/settings/system.c:1076
+#: pebble/apps/system/settings/system.c:1100
 msgid "Rated Voltage"
 msgstr "定格電圧"
 
-#: pebble/apps/system/settings/system.c:1083
+#: pebble/apps/system/settings/system.c:1107
 msgid "Milliampere-hour"
 msgstr "容量(mAh)"
 
-#: pebble/apps/system/settings/system.c:1090
+#: pebble/apps/system/settings/system.c:1114
 msgid "Watt-hour"
 msgstr "電力量(Wh)"
 
-#: pebble/apps/system/settings/system.c:1104
+#: pebble/apps/system/settings/system.c:1128
 msgid "Canada IC"
 msgstr "カナダIC"
 
-#: pebble/apps/system/settings/system.c:1111
+#: pebble/apps/system/settings/system.c:1135
 msgid "Canada ISED"
 msgstr "カナダISED"
 
-#: pebble/apps/system/settings/system.c:1125
-#: pebble/apps/system/settings/system.c:1233
+#: pebble/apps/system/settings/system.c:1149
+#: pebble/apps/system/settings/system.c:1257
 msgid "South Korea KCC"
 msgstr "韓国KCC"
 
-#: pebble/apps/system/settings/system.c:1339
+#: pebble/apps/system/settings/system.c:1363
 msgid "Do you want to shut down?"
 msgstr "電源を切りますか？"
 
 #. / Refers to the class of all non-score vibes, e.g. 3rd party app vibes
-#: pebble/apps/system/settings/system.c:1426
-#: pebble/apps/system/settings/vibe_patterns.c:72
+#: pebble/apps/system/settings/system.c:1450
+#: pebble/apps/system/settings/vibe_patterns.c:73
 msgid "System"
 msgstr "システム"
 
@@ -2051,23 +2051,29 @@ msgstr "予定の開始が近づくと文字盤に表示します。"
 msgid "Timeline"
 msgstr "タイムライン"
 
-#: pebble/apps/system/settings/vibe_patterns.c:63
+#: pebble/apps/system/settings/vibe_patterns.c:64
 msgid "Incoming Calls"
 msgstr "電話の着信"
 
-#: pebble/apps/system/settings/vibe_patterns.c:67
+#: pebble/apps/system/settings/vibe_patterns.c:68
 msgid "Hourly Notice"
 msgstr "毎時の通知"
 
-#: pebble/apps/system/settings/vibe_patterns.c:69
+#: pebble/apps/system/settings/vibe_patterns.c:70
 msgid "On Disconnect"
 msgstr "切断時"
 
-#: pebble/apps/system/settings/vibe_patterns.c:406
+#: pebble/apps/system/settings/vibe_patterns.c:424
 msgid "Sounds & Haptics"
 msgstr "音と振動"
 
-#: pebble/apps/system/settings/vibe_patterns.c:408
+#: pebble/apps/system/settings/vibe_patterns.c:426
+#, fuzzy
+#| msgid "Sound"
+msgid "Sounds"
+msgstr "アラーム音"
+
+#: pebble/apps/system/settings/vibe_patterns.c:428
 msgid "Vibrations"
 msgstr "振動"
 

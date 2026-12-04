@@ -695,7 +695,7 @@ msgstr ""
 "eingestellten Zeit."
 
 #: pebble/apps/system/alarms/alarms.c:480
-#: pebble/apps/system/settings/vibe_patterns.c:65
+#: pebble/apps/system/settings/vibe_patterns.c:66
 #: pebble/services/timeline/timeline.c:939
 msgid "Alarms"
 msgstr "Wecker"
@@ -936,7 +936,7 @@ msgstr "Keine Mitteilungen"
 #: pebble/apps/system/settings/notifications.c:495
 #: pebble/apps/system/settings/quiet_time.c:541
 #: pebble/apps/system/settings/quiet_time.c:626
-#: pebble/apps/system/settings/vibe_patterns.c:61
+#: pebble/apps/system/settings/vibe_patterns.c:62
 #: pebble/services/timeline/timeline.c:923
 msgid "Notifications"
 msgstr "Mitteilungen"
@@ -1074,9 +1074,9 @@ msgstr ""
 
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
 #: pebble/apps/system/settings/dark_mode_menu.c:18
-#: pebble/apps/system/settings/display.c:463
-#: pebble/apps/system/settings/display.c:696
-#: pebble/apps/system/settings/display.c:700
+#: pebble/apps/system/settings/display.c:480
+#: pebble/apps/system/settings/display.c:730
+#: pebble/apps/system/settings/display.c:734
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:206
 #: pebble/apps/system/settings/health.c:211
@@ -1088,16 +1088,16 @@ msgstr ""
 #: pebble/apps/system/settings/quiet_time.c:611
 #: pebble/apps/system/settings/quiet_time.c:616
 #: pebble/apps/system/settings/quiet_time.c:636
-#: pebble/apps/system/settings/system.c:1359
+#: pebble/apps/system/settings/system.c:1383
 #: pebble/apps/system/settings/timeline.c:193
-#: pebble/apps/system/settings/vibe_patterns.c:91
+#: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "Off"
 msgstr "Aus"
 
 #: pebble/apps/system/settings/dark_mode_menu.c:19
-#: pebble/apps/system/settings/display.c:463
-#: pebble/apps/system/settings/display.c:696
-#: pebble/apps/system/settings/display.c:700
+#: pebble/apps/system/settings/display.c:480
+#: pebble/apps/system/settings/display.c:730
+#: pebble/apps/system/settings/display.c:734
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:205
 #: pebble/apps/system/settings/health.c:211
@@ -1108,9 +1108,9 @@ msgstr "Aus"
 #: pebble/apps/system/settings/quiet_time.c:610
 #: pebble/apps/system/settings/quiet_time.c:615
 #: pebble/apps/system/settings/quiet_time.c:635
-#: pebble/apps/system/settings/system.c:1359
+#: pebble/apps/system/settings/system.c:1383
 #: pebble/apps/system/settings/timeline.c:190
-#: pebble/apps/system/settings/vibe_patterns.c:91
+#: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "On"
 msgstr "An"
 
@@ -1129,24 +1129,24 @@ msgstr "DUNKELMODUS"
 msgid "Dark Mode"
 msgstr "Dunkelmodus"
 
-#: pebble/apps/system/settings/display.c:88
-#: pebble/apps/system/settings/display.c:718
-#: pebble/apps/system/settings/system.c:216
+#: pebble/apps/system/settings/display.c:96
+#: pebble/apps/system/settings/display.c:752
+#: pebble/apps/system/settings/system.c:222
 msgid "Language"
 msgstr "Sprache"
 
-#: pebble/apps/system/settings/display.c:97
+#: pebble/apps/system/settings/display.c:105
 #: pebble/apps/system/settings/notifications.c:108
 msgid "Smaller"
 msgstr "Kleiner"
 
-#: pebble/apps/system/settings/display.c:98
+#: pebble/apps/system/settings/display.c:106
 #: pebble/apps/system/settings/notifications.c:109
 msgctxt "TextSize"
 msgid "Default"
 msgstr "Standard"
 
-#: pebble/apps/system/settings/display.c:99
+#: pebble/apps/system/settings/display.c:107
 #: pebble/apps/system/settings/notifications.c:110
 msgid "Larger"
 msgstr "Größer"
@@ -1155,229 +1155,229 @@ msgstr "Größer"
 #. / String within Settings->Display that describes the text font size
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
-#: pebble/apps/system/settings/display.c:112
-#: pebble/apps/system/settings/display.c:711
+#: pebble/apps/system/settings/display.c:120
+#: pebble/apps/system/settings/display.c:745
 #: pebble/apps/system/settings/notifications.c:134
 #: pebble/apps/system/settings/notifications.c:355
 msgid "Text Size"
 msgstr "Textgröße"
 
-#: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:447
+#: pebble/apps/system/settings/display.c:135
+#: pebble/apps/system/settings/system.c:455
 msgid "Low"
 msgstr "Niedrig"
 
-#: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:448
+#: pebble/apps/system/settings/display.c:135
+#: pebble/apps/system/settings/system.c:456
 msgid "Medium"
 msgstr "Mittel"
 
-#: pebble/apps/system/settings/display.c:126
-#: pebble/apps/system/settings/system.c:448
+#: pebble/apps/system/settings/display.c:135
+#: pebble/apps/system/settings/system.c:456
 msgid "High"
 msgstr "Hoch"
 
-#: pebble/apps/system/settings/display.c:126
+#: pebble/apps/system/settings/display.c:135
 msgid "Blinding"
 msgstr "Grell"
 
-#: pebble/apps/system/settings/display.c:157
+#: pebble/apps/system/settings/display.c:166
 msgid "INTENSITY"
 msgstr "INTENSITÄT"
 
-#: pebble/apps/system/settings/display.c:157
-#: pebble/apps/system/settings/display.c:492
-#: pebble/apps/system/settings/display.c:494
+#: pebble/apps/system/settings/display.c:166
+#: pebble/apps/system/settings/display.c:511
+#: pebble/apps/system/settings/display.c:513
 msgid "Intensity"
 msgstr "Intensität"
 
-#: pebble/apps/system/settings/display.c:167
+#: pebble/apps/system/settings/display.c:177
 msgctxt "Orientation"
 msgid "Default"
 msgstr "Standard"
 
-#: pebble/apps/system/settings/display.c:168
+#: pebble/apps/system/settings/display.c:178
 msgid "Left-Handed"
 msgstr "Linkshändig"
 
-#: pebble/apps/system/settings/display.c:193
-#: pebble/apps/system/settings/display.c:705
+#: pebble/apps/system/settings/display.c:203
+#: pebble/apps/system/settings/display.c:739
 msgid "Orientation"
 msgstr "Ausrichtung"
 
-#: pebble/apps/system/settings/display.c:206
+#: pebble/apps/system/settings/display.c:217
 msgid "3 Seconds"
 msgstr "3 Sekunden"
 
-#: pebble/apps/system/settings/display.c:206
+#: pebble/apps/system/settings/display.c:217
 msgid "5 Seconds"
 msgstr "5 Sekunden"
 
-#: pebble/apps/system/settings/display.c:206
+#: pebble/apps/system/settings/display.c:217
 msgid "8 Seconds"
 msgstr "8 Sekunden"
 
-#: pebble/apps/system/settings/display.c:229
+#: pebble/apps/system/settings/display.c:240
 msgid "TIMEOUT"
 msgstr "VERZÖGERUNG"
 
 #. / Status bar title for the Notification Window Timeout settings screen
 #. / String within Settings->Notifications that describes the window timeout setting
-#: pebble/apps/system/settings/display.c:229
-#: pebble/apps/system/settings/display.c:499
+#: pebble/apps/system/settings/display.c:240
+#: pebble/apps/system/settings/display.c:518
 #: pebble/apps/system/settings/notifications.c:193
 #: pebble/apps/system/settings/notifications.c:360
 msgid "Timeout"
 msgstr "Verzögerung"
 
-#: pebble/apps/system/settings/display.c:239
+#: pebble/apps/system/settings/display.c:250
 #: pebble/include/pebble/services/vibes/vibes.def:19
 #: pebble/services/vibes/vibes.def:19
 msgid "Double Tap"
 msgstr "Doppeltippen"
 
-#: pebble/apps/system/settings/display.c:240
+#: pebble/apps/system/settings/display.c:251
 msgid "Tap"
 msgstr "Tippen"
 
-#: pebble/apps/system/settings/display.c:241
+#: pebble/apps/system/settings/display.c:252
 msgctxt "TouchWake"
 msgid "Off"
 msgstr "Aus"
 
-#: pebble/apps/system/settings/display.c:255
+#: pebble/apps/system/settings/display.c:266
 msgid "WAKE ON TOUCH"
 msgstr "BEI BERÜHRUNG WECKEN"
 
-#: pebble/apps/system/settings/display.c:255
-#: pebble/apps/system/settings/display.c:468
+#: pebble/apps/system/settings/display.c:266
+#: pebble/apps/system/settings/display.c:485
 msgid "Wake on touch"
 msgstr "Bei Berührung wecken"
 
-#: pebble/apps/system/settings/display.c:266
+#: pebble/apps/system/settings/display.c:277
 msgctxt "DynBacklight"
 msgid "Off"
 msgstr "Aus"
 
-#: pebble/apps/system/settings/display.c:267
+#: pebble/apps/system/settings/display.c:278
 msgid "Bright"
 msgstr "Hell"
 
-#: pebble/apps/system/settings/display.c:268
-#: pebble/apps/system/settings/display.c:294
+#: pebble/apps/system/settings/display.c:279
+#: pebble/apps/system/settings/display.c:305
 #: pebble/apps/system/settings/health.c:30
 msgid "Standard"
 msgstr "Standard"
 
-#: pebble/apps/system/settings/display.c:269
+#: pebble/apps/system/settings/display.c:280
 msgid "Dim"
 msgstr "Dunkel"
 
-#: pebble/apps/system/settings/display.c:283
+#: pebble/apps/system/settings/display.c:294
 msgid "DYNAMIC BACKLIGHT"
 msgstr "DYNAMISCHE BELEUCHTUNG"
 
-#: pebble/apps/system/settings/display.c:283
-#: pebble/apps/system/settings/display.c:485
+#: pebble/apps/system/settings/display.c:294
+#: pebble/apps/system/settings/display.c:504
 msgid "Dynamic Backlight"
 msgstr "Dynamische Beleuchtung"
 
-#: pebble/apps/system/settings/display.c:293
+#: pebble/apps/system/settings/display.c:304
 msgid "Max Brightness"
 msgstr "Max. Helligkeit"
 
-#: pebble/apps/system/settings/display.c:295
+#: pebble/apps/system/settings/display.c:306
 msgid "Battery Saver"
 msgstr "Energiesparen"
 
-#: pebble/apps/system/settings/display.c:296
+#: pebble/apps/system/settings/display.c:307
 msgid "Advanced"
 msgstr "Erweitert"
 
-#: pebble/apps/system/settings/display.c:316
+#: pebble/apps/system/settings/display.c:327
 msgid "BACKLIGHT"
 msgstr "BELEUCHTUNG"
 
 #. / String within Settings->Notifications that describes backlight setting
-#: pebble/apps/system/settings/display.c:316
-#: pebble/apps/system/settings/display.c:442
-#: pebble/apps/system/settings/display.c:686
+#: pebble/apps/system/settings/display.c:327
+#: pebble/apps/system/settings/display.c:459
+#: pebble/apps/system/settings/display.c:719
 #: pebble/apps/system/settings/notifications.c:380
 #: pebble/apps/system/settings/quiet_time.c:587
 #: pebble/apps/system/settings/quiet_time.c:630
 msgid "Backlight"
 msgstr "Licht"
 
-#: pebble/apps/system/settings/display.c:326
+#: pebble/apps/system/settings/display.c:338
 msgid "Centered"
 msgstr "Zentriert"
 
-#: pebble/apps/system/settings/display.c:326
+#: pebble/apps/system/settings/display.c:338
 msgid "Scaled (Nearest)"
 msgstr "Skaliert (nächster)"
 
-#: pebble/apps/system/settings/display.c:326
+#: pebble/apps/system/settings/display.c:338
 msgid "Scaled (Bilinear)"
 msgstr "Skaliert (bilinear)"
 
-#: pebble/apps/system/settings/display.c:339
+#: pebble/apps/system/settings/display.c:351
 msgid "Legacy App Display"
 msgstr "Anzeige alter Apps"
 
-#: pebble/apps/system/settings/display.c:448
+#: pebble/apps/system/settings/display.c:465
 #, c-format
 msgid "On - %d%%"
 msgstr "An - %d%%"
 
-#: pebble/apps/system/settings/display.c:451
-#: pebble/apps/system/settings/display.c:454
+#: pebble/apps/system/settings/display.c:468
+#: pebble/apps/system/settings/display.c:471
 msgctxt "DeviceState"
 msgid "On"
 msgstr "An"
 
-#: pebble/apps/system/settings/display.c:457
-#: pebble/apps/system/settings/display.c:480
-#: pebble/apps/system/settings/display.c:688
+#: pebble/apps/system/settings/display.c:474
+#: pebble/apps/system/settings/display.c:498
+#: pebble/apps/system/settings/display.c:721
 msgctxt "DeviceState"
 msgid "Off"
 msgstr "Aus"
 
-#: pebble/apps/system/settings/display.c:462
+#: pebble/apps/system/settings/display.c:479
 msgid "Wake on motion"
 msgstr "Bei Bewegung wecken"
 
-#: pebble/apps/system/settings/display.c:473
+#: pebble/apps/system/settings/display.c:491
 msgid "Ambient Sensor"
 msgstr "Lichtabhängig"
 
-#: pebble/apps/system/settings/display.c:477
+#: pebble/apps/system/settings/display.c:495
 #, c-format
 msgid "On (%d)"
 msgstr "An (%d)"
 
-#: pebble/apps/system/settings/display.c:491
+#: pebble/apps/system/settings/display.c:510
 msgid "Max Intensity"
 msgstr "Max. Intensität"
 
-#: pebble/apps/system/settings/display.c:581
-#: pebble/apps/system/settings/display.c:691
+#: pebble/apps/system/settings/display.c:606
+#: pebble/apps/system/settings/display.c:724
 msgid "Backlight Settings"
 msgstr "Beleuchtungseinstellungen"
 
-#: pebble/apps/system/settings/display.c:695
+#: pebble/apps/system/settings/display.c:729
 #: pebble/apps/system/settings/quiet_time.c:535
 msgid "Touch"
 msgstr "Berührung"
 
-#: pebble/apps/system/settings/display.c:699
+#: pebble/apps/system/settings/display.c:733
 msgid "Touch Navigation"
 msgstr "Touch-Navigation"
 
-#: pebble/apps/system/settings/display.c:723
+#: pebble/apps/system/settings/display.c:757
 msgid "Legacy Apps"
 msgstr "Alte Apps"
 
-#: pebble/apps/system/settings/display.c:766
+#: pebble/apps/system/settings/display.c:800
 msgid "Display"
 msgstr "Anzeige"
 
@@ -1422,9 +1422,9 @@ msgstr "1 Stunde"
 
 #: pebble/apps/system/settings/health.c:43
 #: pebble/apps/system/settings/health.c:66
-#: pebble/apps/system/settings/system.c:560
-#: pebble/apps/system/settings/system.c:577
-#: pebble/apps/system/settings/system.c:582
+#: pebble/apps/system/settings/system.c:574
+#: pebble/apps/system/settings/system.c:594
+#: pebble/apps/system/settings/system.c:600
 msgid "Disabled"
 msgstr "Deaktiviert"
 
@@ -1695,7 +1695,7 @@ msgid "Interruptions"
 msgstr "Unterbrechungen"
 
 #: pebble/apps/system/settings/quiet_time.c:634
-#: pebble/apps/system/settings/vibe_patterns.c:89
+#: pebble/apps/system/settings/vibe_patterns.c:93
 msgid "Mute Speaker"
 msgstr "Lautsprecher stummschalten"
 
@@ -1711,213 +1711,213 @@ msgstr "Fertig"
 msgid "Forget"
 msgstr "Trennen"
 
-#: pebble/apps/system/settings/settings.c:225
+#: pebble/apps/system/settings/settings.c:227
 msgid "Settings"
 msgstr "Einstellungen"
 
 #: pebble/apps/system/settings/speaker_volume_window.c:56
-#: pebble/apps/system/settings/vibe_patterns.c:97
+#: pebble/apps/system/settings/vibe_patterns.c:101
 msgid "Volume"
 msgstr "Lautstärke"
 
-#: pebble/apps/system/settings/system.c:168
-#: pebble/apps/system/settings/system.c:263
+#: pebble/apps/system/settings/system.c:174
+#: pebble/apps/system/settings/system.c:269
 msgid "Information"
 msgstr "Information"
 
-#: pebble/apps/system/settings/system.c:169
-#: pebble/apps/system/settings/system.c:1011
+#: pebble/apps/system/settings/system.c:175
+#: pebble/apps/system/settings/system.c:1035
 msgid "Certification"
 msgstr "Zertifizierung"
 
-#: pebble/apps/system/settings/system.c:170
+#: pebble/apps/system/settings/system.c:176
 msgid "Stand-By Mode"
 msgstr "Energiesparmodus"
 
-#: pebble/apps/system/settings/system.c:171
-#: pebble/apps/system/settings/system.c:653
+#: pebble/apps/system/settings/system.c:177
+#: pebble/apps/system/settings/system.c:677
 msgid "Debugging"
 msgstr "Debugging"
 
-#: pebble/apps/system/settings/system.c:172
+#: pebble/apps/system/settings/system.c:178
 msgid "Shut Down"
 msgstr "Ausschalten"
 
-#: pebble/apps/system/settings/system.c:173
+#: pebble/apps/system/settings/system.c:179
 msgid "Factory Reset"
 msgstr "Werkseinstellung"
 
-#: pebble/apps/system/settings/system.c:214
+#: pebble/apps/system/settings/system.c:220
 msgid "BT Address"
 msgstr "BT-Adresse"
 
-#: pebble/apps/system/settings/system.c:215
+#: pebble/apps/system/settings/system.c:221
 msgid "Firmware"
 msgstr "Firmware"
 
-#: pebble/apps/system/settings/system.c:217
+#: pebble/apps/system/settings/system.c:223
 msgid "Recovery"
 msgstr "Wiederherstellen"
 
-#: pebble/apps/system/settings/system.c:218
+#: pebble/apps/system/settings/system.c:224
 msgid "Bootloader"
 msgstr "Bootloader"
 
-#: pebble/apps/system/settings/system.c:219
+#: pebble/apps/system/settings/system.c:225
 msgid "Hardware"
 msgstr "Hardware"
 
-#: pebble/apps/system/settings/system.c:220
+#: pebble/apps/system/settings/system.c:226
 msgid "Serial"
 msgstr "Seriennr."
 
-#: pebble/apps/system/settings/system.c:221
+#: pebble/apps/system/settings/system.c:227
 msgid "Uptime"
 msgstr "Betriebszeit"
 
-#: pebble/apps/system/settings/system.c:222
+#: pebble/apps/system/settings/system.c:228
 msgid "Legal"
 msgstr "Rechtliches"
 
-#: pebble/apps/system/settings/system.c:359
+#: pebble/apps/system/settings/system.c:365
 msgid "Core dump and reboot?"
 msgstr "Speicherabbild & Neustart?"
 
-#: pebble/apps/system/settings/system.c:447
+#: pebble/apps/system/settings/system.c:455
 msgid "Very Low"
 msgstr "Sehr niedrig"
 
-#: pebble/apps/system/settings/system.c:447
+#: pebble/apps/system/settings/system.c:455
 msgid "Medium-Low"
 msgstr "Mittel-niedrig"
 
-#: pebble/apps/system/settings/system.c:448
+#: pebble/apps/system/settings/system.c:456
 msgid "Medium-High"
 msgstr "Mittel-hoch"
 
-#: pebble/apps/system/settings/system.c:449
+#: pebble/apps/system/settings/system.c:457
 msgid "Very High"
 msgstr "Sehr hoch"
 
-#: pebble/apps/system/settings/system.c:475
-#: pebble/apps/system/settings/system.c:529
+#: pebble/apps/system/settings/system.c:483
+#: pebble/apps/system/settings/system.c:539
 msgid "Motion Sensitivity"
 msgstr "Bewegungsempfindlichkeit"
 
-#: pebble/apps/system/settings/system.c:487
+#: pebble/apps/system/settings/system.c:495
 msgid "Kraepelin"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:488
+#: pebble/apps/system/settings/system.c:496
 msgid "van Hees"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:503
-#: pebble/apps/system/settings/system.c:535
+#: pebble/apps/system/settings/system.c:511
+#: pebble/apps/system/settings/system.c:547
 msgid "Sleep Algorithm"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:525
+#: pebble/apps/system/settings/system.c:533
 msgid "CoreDump now"
 msgstr "CoreDump jetzt"
 
-#: pebble/apps/system/settings/system.c:526
+#: pebble/apps/system/settings/system.c:534
 msgid "CoreDump shortcut"
 msgstr "CoreDump-Kürzel"
 
-#: pebble/apps/system/settings/system.c:527
+#: pebble/apps/system/settings/system.c:536
 msgid "ALS Threshold"
 msgstr "ALS-Schwelle"
 
-#: pebble/apps/system/settings/system.c:532
+#: pebble/apps/system/settings/system.c:542
 msgid "Shake Log Info"
 msgstr "Shake-Log-Info"
 
-#: pebble/apps/system/settings/system.c:534
+#: pebble/apps/system/settings/system.c:545
 msgid "Vibe Log Info"
 msgstr "Vibe-Log-Info"
 
-#: pebble/apps/system/settings/system.c:536
+#: pebble/apps/system/settings/system.c:548
 msgid "Compact Settings DBs"
 msgstr "Einstellungs-DBs komprimieren"
 
-#: pebble/apps/system/settings/system.c:538
+#: pebble/apps/system/settings/system.c:550
 msgid "HRM Test"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:559
+#: pebble/apps/system/settings/system.c:573
 msgid "10 back-button presses"
 msgstr "10 Zurück-Tastendrücke"
 
-#: pebble/apps/system/settings/system.c:576
-#: pebble/apps/system/settings/system.c:581
+#: pebble/apps/system/settings/system.c:593
+#: pebble/apps/system/settings/system.c:599
 msgid "Enabled"
 msgstr "Aktiviert"
 
-#: pebble/apps/system/settings/system.c:728
+#: pebble/apps/system/settings/system.c:752
 msgid "PebbleOS developers only!"
 msgstr "Nur für PebbleOS-Entwickler!"
 
-#: pebble/apps/system/settings/system.c:975
+#: pebble/apps/system/settings/system.c:999
 msgid "See details..."
 msgstr "Details ansehen..."
 
-#: pebble/apps/system/settings/system.c:1033
+#: pebble/apps/system/settings/system.c:1057
 msgid "Company"
 msgstr "Firma"
 
-#: pebble/apps/system/settings/system.c:1041
+#: pebble/apps/system/settings/system.c:1065
 msgid "Product Model"
 msgstr "Produktmodell"
 
-#: pebble/apps/system/settings/system.c:1048
+#: pebble/apps/system/settings/system.c:1072
 msgid "Product Type"
 msgstr "Produkttyp"
 
-#: pebble/apps/system/settings/system.c:1055
+#: pebble/apps/system/settings/system.c:1079
 msgid "Trademark"
 msgstr "Marke"
 
-#: pebble/apps/system/settings/system.c:1062
+#: pebble/apps/system/settings/system.c:1086
 msgid "Place of Origin"
 msgstr "Herkunftsort"
 
-#: pebble/apps/system/settings/system.c:1069
+#: pebble/apps/system/settings/system.c:1093
 msgid "DC Input"
 msgstr "DC-Eingang"
 
-#: pebble/apps/system/settings/system.c:1076
+#: pebble/apps/system/settings/system.c:1100
 msgid "Rated Voltage"
 msgstr "Nennspannung"
 
-#: pebble/apps/system/settings/system.c:1083
+#: pebble/apps/system/settings/system.c:1107
 msgid "Milliampere-hour"
 msgstr "Milliamperestunde"
 
-#: pebble/apps/system/settings/system.c:1090
+#: pebble/apps/system/settings/system.c:1114
 msgid "Watt-hour"
 msgstr "Wattstunde"
 
-#: pebble/apps/system/settings/system.c:1104
+#: pebble/apps/system/settings/system.c:1128
 msgid "Canada IC"
 msgstr "IC Kanada"
 
-#: pebble/apps/system/settings/system.c:1111
+#: pebble/apps/system/settings/system.c:1135
 msgid "Canada ISED"
 msgstr "ISED Kanada"
 
-#: pebble/apps/system/settings/system.c:1125
-#: pebble/apps/system/settings/system.c:1233
+#: pebble/apps/system/settings/system.c:1149
+#: pebble/apps/system/settings/system.c:1257
 msgid "South Korea KCC"
 msgstr "KCC Südkorea"
 
-#: pebble/apps/system/settings/system.c:1339
+#: pebble/apps/system/settings/system.c:1363
 msgid "Do you want to shut down?"
 msgstr "Ausschalten?"
 
 #. / Refers to the class of all non-score vibes, e.g. 3rd party app vibes
-#: pebble/apps/system/settings/system.c:1426
-#: pebble/apps/system/settings/vibe_patterns.c:72
+#: pebble/apps/system/settings/system.c:1450
+#: pebble/apps/system/settings/vibe_patterns.c:73
 msgid "System"
 msgstr "System"
 
@@ -2052,23 +2052,29 @@ msgstr "Erscheint auf deinem Zifferblatt, wenn ein Ereignis bevorsteht."
 msgid "Timeline"
 msgstr "Timeline"
 
-#: pebble/apps/system/settings/vibe_patterns.c:63
+#: pebble/apps/system/settings/vibe_patterns.c:64
 msgid "Incoming Calls"
 msgstr "Eingehende Anrufe"
 
-#: pebble/apps/system/settings/vibe_patterns.c:67
+#: pebble/apps/system/settings/vibe_patterns.c:68
 msgid "Hourly Notice"
 msgstr "Stündlicher Hinweis"
 
-#: pebble/apps/system/settings/vibe_patterns.c:69
+#: pebble/apps/system/settings/vibe_patterns.c:70
 msgid "On Disconnect"
 msgstr "Bei Trennung"
 
-#: pebble/apps/system/settings/vibe_patterns.c:406
+#: pebble/apps/system/settings/vibe_patterns.c:424
 msgid "Sounds & Haptics"
 msgstr "Töne & Haptik"
 
-#: pebble/apps/system/settings/vibe_patterns.c:408
+#: pebble/apps/system/settings/vibe_patterns.c:426
+#, fuzzy
+#| msgid "Sound"
+msgid "Sounds"
+msgstr "Ton"
+
+#: pebble/apps/system/settings/vibe_patterns.c:428
 msgid "Vibrations"
 msgstr "Vibrationen"
 
