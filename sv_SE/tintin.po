@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-30 16:58+0000\n"
+"PO-Revision-Date: 2026-12-05 10:26+0000\n"
 "Last-Translator: Martin <martin@norlin.at>\n"
 "Language-Team: Swedish <https://translate.repebble.com/projects/pebbleos/"
 "watch/sv/>\n"
@@ -1542,14 +1542,12 @@ msgid "Big & Bold"
 msgstr "Stor & fet"
 
 #: pebble/apps/system/settings/notifications.c:270
-#, fuzzy
-#| msgid "Big & Bold"
 msgid "Bigger & Bolder"
-msgstr "Stor & fet"
+msgstr "Större & fetare"
 
 #: pebble/apps/system/settings/notifications.c:271
 msgid "Huge"
-msgstr ""
+msgstr "Enorm"
 
 #. / Status bar title for the Notification Status Bar Style settings screen
 #: pebble/apps/system/settings/notifications.c:293
@@ -1838,7 +1836,7 @@ msgstr "Compact Settings DBs"
 
 #: pebble/apps/system/settings/system.c:550
 msgid "HRM Test"
-msgstr ""
+msgstr "HRM Test"
 
 #: pebble/apps/system/settings/system.c:573
 msgid "10 back-button presses"
@@ -2064,8 +2062,6 @@ msgid "Sounds & Haptics"
 msgstr "Ljud & haptik"
 
 #: pebble/apps/system/settings/vibe_patterns.c:426
-#, fuzzy
-#| msgid "Sound"
 msgid "Sounds"
 msgstr "Ljud"
 
@@ -2902,6 +2898,8 @@ msgid ""
 "To pause a workout, double-press the pause button. This stops accidental "
 "pauses."
 msgstr ""
+"För att pausa ett träningspass, dubbeltryck på pausknappen. Detta förhindrar "
+"paus av misstag."
 
 #: pebble/apps/system/workout/workout.c:219
 msgid ""
@@ -3283,7 +3281,7 @@ msgstr "%ut %um sömn"
 
 #: pebble/services/activity/activity_insights.c:911
 msgid "New day, new you! An early night gets you back on track 💪"
-msgstr ""
+msgstr "Ny dag, nya tag! En tidig sänggång får dig tillbaka i rutinerna 💪"
 
 #: pebble/services/activity/activity_insights.c:912
 msgid "Short night! Try going to bed a little earlier tonight."
@@ -3291,17 +3289,15 @@ msgstr "Det blev en kort natt! Försök komma i säng lite tidigare."
 
 #: pebble/services/activity/activity_insights.c:916
 msgid "So close! A few more zzz's tonight and you're golden 😃"
-msgstr ""
+msgstr "Så nära! Bara liiite till och sömnen blir alldeles lagom 😃"
 
 #: pebble/services/activity/activity_insights.c:917
 msgid "Almost there! A little more sleep tonight would help."
 msgstr "Nästan där! Lite mer sömn så är du i hamn."
 
 #: pebble/services/activity/activity_insights.c:923
-#, fuzzy
-#| msgid "A long night! Great for catching up; a steady routine helps most."
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
-msgstr "En ordentligt natts sömn! Perfekt för att återhämta."
+msgstr "En ordentligt natts sömn! Perfekt för återhämtning."
 
 #: pebble/services/activity/activity_insights.c:925
 msgid "A long night! Great for catching up; a steady routine helps most."
@@ -3559,18 +3555,17 @@ msgid ""
 "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
 "go get 'em 💪"
 msgstr ""
+"Ny dag, nya tag! Du sov i %dt %dm. Inatt har du ett nytt försök att nå 7+ "
+"timmars sömn; kör hårt 💪"
 
 #: pebble/services/activity/activity_insights.c:1523
-#, fuzzy, c-format
-#| msgid ""
-#| "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
-#| "try heading to bed earlier tonight."
+#, c-format
 msgid ""
 "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
 "early night tonight and you'll be unstoppable 👊"
 msgstr ""
-"Det blev en kort natt. Du sov i %dt %dm, majoriteten av vuxna behöver minst "
-"7 timmars sömn, så försök komma i säng lite tidigare ikväll."
+"God morgon!. Du sov i %dt %dm. Majoriteten av vuxna behöver minst 7 timmars "
+"sömn, så försök komma i säng lite tidigare ikväll, du fixar det 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
@@ -3578,7 +3573,7 @@ msgstr ""
 msgid ""
 "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
 "tonight 😴"
-msgstr ""
+msgstr "Nästan fulladdad! Du sov i %dt %dm. Bara lite till 😴"
 
 #: pebble/services/activity/activity_insights.c:1533
 #, c-format
@@ -3586,56 +3581,44 @@ msgid ""
 "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
 "you'll be golden 😃"
 msgstr ""
+"Så nära! Du sov i %dt %dm. Kläm in liiite mer sömn så blir det perfekt 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
-#, fuzzy, c-format
-#| msgid ""
-#| "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above "
-#| "your typical. Keep it up."
+#, c-format
 msgid ""
 "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
 "keep that routine steady."
 msgstr ""
-"Du sov som en stock! Du sov i %dt %dm, vilket är %d%% mer än du brukar. "
-"Fortsätt så."
+"Du sov som en stock! Du sov i %dt %dm, perfekt för återhämtning, fortsätt så."
 
 #: pebble/services/activity/activity_insights.c:1543
-#, fuzzy, c-format
-#| msgid ""
-#| "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but "
-#| "most adults do best with 7 to 9 hours."
+#, c-format
 msgid ""
 "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, "
 "but most adults do best with 7 to 9 hours."
 msgstr ""
-"Har du sovit gott? Du sov i %dt %dm. Lite extra sömn kan behövas ibland, men "
-"de flesta vuxna mår bäst av 7 till 9 timmars sömn."
+"Mmmm... vilken natt. Du sov i %dt %dm. Lite extra sömn kan behövas ibland, "
+"men de flesta vuxna mår bäst av 7 till 9 timmars sömn."
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
 #: pebble/services/activity/activity_insights.c:1551
-#, fuzzy, c-format
-#| msgid ""
-#| "You slept for %dH %dM. That's a long night! Great for recovering, but a "
-#| "regular bedtime and wake time will help you feel your best."
+#, c-format
 msgid ""
 "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
 "bedtime and wake time keep you at your best."
 msgstr ""
-"Du sov i %dt %dm. Det var en lååång natt. Bra för återhämtning, men en "
-"regelbunden dygnsrytm kan hjälpa dig att må bättre."
+"Ojoj, vilken episk sömn! Du sov i %dt %dm. Bra för återhämtning; en "
+"regelbunden dygnsrytm hjälper dig att må bättre."
 
 #: pebble/services/activity/activity_insights.c:1553
-#, fuzzy, c-format
-#| msgid ""
-#| "You slept for %dH %dM, more than most adults need. Catching up now and "
-#| "then is fine; try to keep a steady routine."
+#, c-format
 msgid ""
 "That's a lot of sheep you just counted! You slept for %dH %dM, more than "
 "most adults need. Catching up is fine; try to keep a steady routine."
 msgstr ""
-"Du sov i %dt %dm, vilket är mer än de flesta vuxna behöver. Att sova länge "
-"då och då kan vara bra för återhämtning, men försök hålla en bra dygnsrytm."
+"Många får du räknade i natt! Du sov i %dt %dm, vilket är mer än de flesta "
+"vuxna behöver. Att sova länge är bra, försök hålla en bra dygnsrytm."
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1564
