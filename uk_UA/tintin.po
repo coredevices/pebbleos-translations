@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-03 23:21+0000\n"
+"PO-Revision-Date: 2026-12-05 00:09+0000\n"
 "Last-Translator: Denys Vasylenko <dinja.ostrovskiy@gmail.com>\n"
 "Language-Team: Ukrainian <https://translate.repebble.com/projects/pebbleos/"
 "watch/uk/>\n"
@@ -1841,7 +1841,7 @@ msgstr "Стиснути бази параметрів"
 
 #: pebble/apps/system/settings/system.c:550
 msgid "HRM Test"
-msgstr ""
+msgstr "Тест датчика ЧСС"
 
 #: pebble/apps/system/settings/system.c:573
 msgid "10 back-button presses"
@@ -2067,10 +2067,8 @@ msgid "Sounds & Haptics"
 msgstr "Звук та вібрація"
 
 #: pebble/apps/system/settings/vibe_patterns.c:426
-#, fuzzy
-#| msgid "Sound"
 msgid "Sounds"
-msgstr "Звук"
+msgstr "Звуки"
 
 #: pebble/apps/system/settings/vibe_patterns.c:428
 msgid "Vibrations"
