@@ -5,7 +5,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
 "PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: jrakhorst+github <jrakhorst+github@trupo.nl>\n"
+"Last-Translator: Ramon <raboonstra@gmail.com>\n"
 "Language-Team: Dutch <https://translate.repebble.com/projects/pebbleos/watch/"
 "nl/>\n"
 "Language: nl_NL\n"
@@ -535,11 +535,11 @@ msgstr "Missed that. Try again."
 
 #: pebble/applib/voice/voice_window.c:683
 msgid "Retrying"
-msgstr ""
+msgstr "Opnieuw proberen"
 
 #: pebble/applib/voice/voice_window.c:686
 msgid "Retrying offline"
-msgstr ""
+msgstr "Opnieuw proberen offline"
 
 #: pebble/applib/voice/voice_window.c:1135
 msgid "Listening"
@@ -1129,7 +1129,7 @@ msgstr ""
 #: pebble/apps/system/settings/dark_mode_menu.c:77
 #: pebble/apps/system/settings/themes.c:158
 msgid "Dark Mode"
-msgstr ""
+msgstr "Donkere modus"
 
 #: pebble/apps/system/settings/display.c:96
 #: pebble/apps/system/settings/display.c:752
@@ -1400,10 +1400,8 @@ msgid "Playful"
 msgstr ""
 
 #: pebble/apps/system/settings/health.c:42
-#, fuzzy
-#| msgid "3 Minutes"
 msgid "5 Minutes"
-msgstr "3 Minutes"
+msgstr "5 minuten"
 
 #. / 10 Minute Notification Window Timeout
 #: pebble/apps/system/settings/health.c:42
