@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: Dominik Kozmáli <dominik.kozmali@gmail.com>\n"
+"Last-Translator: Joshua Jun <jp@repebble.com>\n"
 "Language-Team: Slovak <https://translate.repebble.com/projects/pebbleos/"
 "watch/sk/>\n"
 "Language: sk_SK\n"
@@ -300,12 +300,12 @@ msgstr " sekunda"
 #: pebble/applib/template_string.c:310
 msgctxt "TmplStringPlur"
 msgid " seconds"
-msgstr " sekúnd"
+msgstr " sekundy"
 
 #: pebble/applib/template_string.c:311
 msgctxt "TmplStringMany"
 msgid " seconds"
-msgstr " sekundy"
+msgstr " sekúnd"
 
 #. / Suffixes for minutes with abbreviated units
 #: pebble/applib/template_string.c:319
@@ -460,7 +460,7 @@ msgstr " rok"
 #: pebble/applib/template_string.c:373
 msgctxt "TmplStringPlur"
 msgid " years"
-msgstr " rokov"
+msgstr " roky"
 
 #: pebble/applib/template_string.c:374
 msgctxt "TmplStringMany"
@@ -575,7 +575,7 @@ msgstr "Zmazať"
 #: pebble/apps/system/alarms/alarm_detail.c:280
 #: pebble/apps/system/settings/quiet_time.c:314
 msgid "Disable"
-msgstr "Vypnuté"
+msgstr "Vypnúť"
 
 #: pebble/apps/system/alarms/alarm_detail.c:280
 #: pebble/apps/system/settings/quiet_time.c:318
@@ -598,7 +598,7 @@ msgstr "Zmeniť na základný budík"
 
 #: pebble/apps/system/alarms/alarm_detail.c:296
 msgid "Convert to Smart Alarm"
-msgstr "Zmeniť meniť na inteligentný budík"
+msgstr "Zmeniť na inteligentný budík"
 
 #: pebble/apps/system/alarms/alarm_detail.c:302
 msgid "Sound"
@@ -987,7 +987,7 @@ msgstr "Neznáme"
 #: pebble/apps/system/send_text/send_text.c:256
 #: pebble/apps/system/send_text/send_text.c:340
 msgid "Select Contact"
-msgstr "Vyber Kontakt"
+msgstr "Vyber kontakt"
 
 #: pebble/apps/system/send_text/send_text.c:354
 msgid ""
@@ -999,7 +999,7 @@ msgstr ""
 
 #: pebble/apps/system/send_text/send_text.c:388
 msgid "Send Text"
-msgstr "Poslať Správu"
+msgstr "Poslať správu"
 
 #: pebble/apps/system/settings/activity_tracker.c:156
 msgid "No background apps"
@@ -1027,12 +1027,12 @@ msgstr "Pokyny na párovanie"
 #: pebble/apps/system/settings/bluetooth.c:164
 #, c-format
 msgid "%u Paired Phones"
-msgstr "%u Spárovaných Telefónov"
+msgstr "%u spárovaných telefónov"
 
 #: pebble/apps/system/settings/bluetooth.c:165
 #, c-format
 msgid "%u Paired Phone"
-msgstr "%u Spárovaný telefón"
+msgstr "%u spárovaný telefón"
 
 #: pebble/apps/system/settings/bluetooth.c:258
 msgid "Connected"
@@ -1040,7 +1040,7 @@ msgstr "Pripojené"
 
 #: pebble/apps/system/settings/bluetooth.c:285
 msgid "Forget this device to pair a new device."
-msgstr "Ak chceš spárovať nové zariadenie, daj zabudnúť toto zariadenie."
+msgstr "Ak chceš spárovať nové zariadenie, zabudni toto zariadenie."
 
 #: pebble/apps/system/settings/bluetooth.c:288
 msgid "Disable Airplane Mode to connect."
@@ -1056,7 +1056,7 @@ msgstr "Pripojenie"
 
 #: pebble/apps/system/settings/bluetooth.c:369
 msgid "Airplane Mode"
-msgstr "Letecký Režim"
+msgstr "Letecký režim"
 
 #: pebble/apps/system/settings/bluetooth.c:379
 msgid "Disabling..."
@@ -1163,7 +1163,7 @@ msgstr "Väčšie"
 #: pebble/apps/system/settings/notifications.c:134
 #: pebble/apps/system/settings/notifications.c:355
 msgid "Text Size"
-msgstr "Veľkosť Textu"
+msgstr "Veľkosť textu"
 
 #: pebble/apps/system/settings/display.c:135
 #: pebble/apps/system/settings/system.c:457
@@ -1210,15 +1210,15 @@ msgstr "Orientácia"
 
 #: pebble/apps/system/settings/display.c:217
 msgid "3 Seconds"
-msgstr "3 Sekundy"
+msgstr "3 sekundy"
 
 #: pebble/apps/system/settings/display.c:217
 msgid "5 Seconds"
-msgstr "5 Sekúnd"
+msgstr "5 sekúnd"
 
 #: pebble/apps/system/settings/display.c:217
 msgid "8 Seconds"
-msgstr "8 Sekúnd"
+msgstr "8 sekúnd"
 
 #: pebble/apps/system/settings/display.c:240
 msgid "TIMEOUT"
@@ -1237,7 +1237,7 @@ msgstr "Doba podsvietenia"
 #: pebble/include/pebble/services/vibes/vibes.def:19
 #: pebble/services/vibes/vibes.def:19
 msgid "Double Tap"
-msgstr "Dvojité Ťuknutie"
+msgstr "Dvojité ťuknutie"
 
 #: pebble/apps/system/settings/display.c:251
 msgid "Tap"
@@ -1270,7 +1270,7 @@ msgstr "Jasné"
 #: pebble/apps/system/settings/display.c:305
 #: pebble/apps/system/settings/health.c:30
 msgid "Standard"
-msgstr "Štandartné"
+msgstr "Štandardné"
 
 #: pebble/apps/system/settings/display.c:280
 msgid "Dim"
@@ -1283,15 +1283,15 @@ msgstr "DYNAMICKÉ PODSVIETENIE"
 #: pebble/apps/system/settings/display.c:294
 #: pebble/apps/system/settings/display.c:504
 msgid "Dynamic Backlight"
-msgstr "Dynamické Podsvietenie"
+msgstr "Dynamické podsvietenie"
 
 #: pebble/apps/system/settings/display.c:304
 msgid "Max Brightness"
-msgstr "Maximálny Jas"
+msgstr "Maximálny jas"
 
 #: pebble/apps/system/settings/display.c:306
 msgid "Battery Saver"
-msgstr "Šetrič Batérie"
+msgstr "Šetrič batérie"
 
 #: pebble/apps/system/settings/display.c:307
 msgid "Advanced"
@@ -1360,12 +1360,12 @@ msgstr "Zapnuté (%d)"
 
 #: pebble/apps/system/settings/display.c:510
 msgid "Max Intensity"
-msgstr "Maximálna Intenzita"
+msgstr "Maximálna intenzita"
 
 #: pebble/apps/system/settings/display.c:606
 #: pebble/apps/system/settings/display.c:724
 msgid "Backlight Settings"
-msgstr "Nastavenia Podsvietenia"
+msgstr "Nastavenia podsvietenia"
 
 #: pebble/apps/system/settings/display.c:729
 #: pebble/apps/system/settings/quiet_time.c:535
@@ -1374,11 +1374,11 @@ msgstr "Dotyk"
 
 #: pebble/apps/system/settings/display.c:733
 msgid "Touch Navigation"
-msgstr "Dotyková Navigácia"
+msgstr "Dotyková navigácia"
 
 #: pebble/apps/system/settings/display.c:757
 msgid "Legacy Apps"
-msgstr "Staršie Aplikácie"
+msgstr "Staršie aplikácie"
 
 #: pebble/apps/system/settings/display.c:800
 msgid "Display"
@@ -1450,11 +1450,11 @@ msgstr "Sledovanie zdravia"
 
 #: pebble/apps/system/settings/health.c:181
 msgid "Distance Unit"
-msgstr "Jednotka Vzdialenosti"
+msgstr "Jednotka vzdialenosti"
 
 #: pebble/apps/system/settings/health.c:204
 msgid "HR During Activity"
-msgstr "Pulz Počas Aktivity"
+msgstr "Pulz počas aktivity"
 
 #: pebble/apps/system/settings/health.c:210
 msgid "SpO2"
@@ -1486,22 +1486,22 @@ msgstr "Rovnaké ako systém"
 #. / 15 Second Notification Window Timeout
 #: pebble/apps/system/settings/notifications.c:151
 msgid "15 Seconds"
-msgstr "15 Sekúnd"
+msgstr "15 sekúnd"
 
 #. / 30 Second Notification Window Timeout
 #: pebble/apps/system/settings/notifications.c:153
 msgid "30 Seconds"
-msgstr "30 Sekúnd"
+msgstr "30 sekúnd"
 
 #. / 1 Minute Notification Window Timeout
 #: pebble/apps/system/settings/notifications.c:155
 msgid "1 Minute"
-msgstr "1 Minúta"
+msgstr "1 minúta"
 
 #. / 3 Minute Notification Window Timeout
 #: pebble/apps/system/settings/notifications.c:157
 msgid "3 Minutes"
-msgstr "3 Minúty"
+msgstr "3 minúty"
 
 #. / Standard notification design option (default)
 #: pebble/apps/system/settings/notifications.c:205
@@ -1518,7 +1518,7 @@ msgstr "Matná čierna"
 #: pebble/apps/system/settings/notifications.c:225
 #: pebble/apps/system/settings/notifications.c:367
 msgid "Banner Style"
-msgstr "Štýl Banneru"
+msgstr "Štýl banneru"
 
 #. / Vibrate at the beginning of notification animation (immediate)
 #: pebble/apps/system/settings/notifications.c:237
@@ -1543,11 +1543,11 @@ msgstr "Tučné"
 
 #: pebble/apps/system/settings/notifications.c:269
 msgid "Big & Bold"
-msgstr "Veľké a Tučné"
+msgstr "Veľké a tučné"
 
 #: pebble/apps/system/settings/notifications.c:270
 msgid "Bigger & Bolder"
-msgstr "Väčšie a Tučnejsie"
+msgstr "Väčšie a tučnejšie"
 
 #: pebble/apps/system/settings/notifications.c:271
 msgid "Huge"
@@ -1556,7 +1556,7 @@ msgstr "Obrovské"
 #. / Status bar title for the Notification Status Bar Style settings screen
 #: pebble/apps/system/settings/notifications.c:293
 msgid "Clock Style"
-msgstr "Štýl Hodin"
+msgstr "Štýl hodín"
 
 #. / Disable notification grouping
 #: pebble/apps/system/settings/notifications.c:304
@@ -1566,12 +1566,12 @@ msgstr "Nikdy"
 #. / Group notifications received within one day
 #: pebble/apps/system/settings/notifications.c:306
 msgid "1 Day"
-msgstr "1 Deň"
+msgstr "1 deň"
 
 #. / Group notifications received within one week
 #: pebble/apps/system/settings/notifications.c:308
 msgid "1 Week"
-msgstr "1 Týžden"
+msgstr "1 týždeň"
 
 #. / Group all notifications
 #: pebble/apps/system/settings/notifications.c:310
@@ -1583,42 +1583,42 @@ msgstr "Všetky"
 #: pebble/apps/system/settings/notifications.c:328
 #: pebble/apps/system/settings/notifications.c:387
 msgid "Group by Sender"
-msgstr "Zoskupuj podľa Odosielateľa"
+msgstr "Zoskupuj podľa odosielateľa"
 
 #. / String within Settings->Notifications that selects the notification status bar style
 #: pebble/apps/system/settings/notifications.c:394
 msgid "Status Bar"
-msgstr "Stavový Riadok"
+msgstr "Stavový riadok"
 
 #. / Shown in Quick Launch Settings as the title of the tap up button option.
 #: pebble/apps/system/settings/quick_launch.c:58
 msgid "Tap Up"
-msgstr "Stlač Horné Tlačidlo"
+msgstr "Stlač horné tlačidlo"
 
 #. / Shown in Quick Launch Settings as the title of the tap down button option.
 #: pebble/apps/system/settings/quick_launch.c:60
 msgid "Tap Down"
-msgstr "Stlač Spodné Tlačidlo"
+msgstr "Stlač spodné tlačidlo"
 
 #. / Shown in Quick Launch Settings as the title of the hold up button quick launch option.
 #: pebble/apps/system/settings/quick_launch.c:62
 msgid "Hold Up"
-msgstr "Podrž Horné Tlačidlo"
+msgstr "Podrž horné tlačidlo"
 
 #. / Shown in Quick Launch Settings as the title of the hold center button quick launch option.
 #: pebble/apps/system/settings/quick_launch.c:64
 msgid "Hold Center"
-msgstr "Podrž v Stredné Tlačidlo"
+msgstr "Podrž stredné tlačidlo"
 
 #. / Shown in Quick Launch Settings as the title of the hold down button quick launch option.
 #: pebble/apps/system/settings/quick_launch.c:66
 msgid "Hold Down"
-msgstr "Podrž v Spodné Tlačidlo"
+msgstr "Podrž spodné tlačidlo"
 
 #. / Shown in Quick Launch Settings as the title of the hold back button quick launch option.
 #: pebble/apps/system/settings/quick_launch.c:68
 msgid "Hold Back"
-msgstr "Podrž Ľavé Tlačidlo"
+msgstr "Podrž ľavé tlačidlo"
 
 #. / Shown in Quick Launch Settings as the title of the list of actions.
 #. / Title of the Quick Launch menu listing the available actions.
@@ -1841,7 +1841,7 @@ msgstr "Zmenšenie databáz nastavení"
 
 #: pebble/apps/system/settings/system.c:552
 msgid "HRM Test"
-msgstr "Srdcový tep"
+msgstr "Test HRM"
 
 #: pebble/apps/system/settings/system.c:575
 msgid "10 back-button presses"
@@ -2102,20 +2102,20 @@ msgid ""
 "On"
 msgstr ""
 "Letecký režim\n"
-"Zapnutý"
+"zapnutý"
 
 #: pebble/apps/system/toggle/airplane_mode.c:30
 msgid ""
 "Airplane Mode\n"
 "Off"
 msgstr ""
-"Letecký režim,\n"
-"Vypnutý"
+"Letecký režim\n"
+"vypnutý"
 
 #. / The Quick Launch action that toggles Airplane Mode.
 #: pebble/apps/system/toggle/airplane_mode.c:54
 msgid "Toggle Airplane Mode"
-msgstr "Zapnúť letecký režim"
+msgstr "Prepnúť letecký režim"
 
 #: pebble/apps/system/toggle/backlight_state.c:27
 msgid "Turn On Backlight?"
@@ -2488,7 +2488,7 @@ msgstr "S"
 
 #: pebble/apps/system/weather/weather_app_layout.c:559
 msgid "NE"
-msgstr "NE"
+msgstr "SV"
 
 #: pebble/apps/system/weather/weather_app_layout.c:559
 msgid "E"
@@ -2564,7 +2564,7 @@ msgstr "Zrážky %d%%"
 #: pebble/apps/system/weather/weather_app_layout.c:647
 #, c-format
 msgid "Precipitation %d%%"
-msgstr "Dážď %d%%"
+msgstr "Zrážky %d%%"
 
 #: pebble/apps/system/weather/weather_app_layout.c:706
 #, c-format
@@ -2778,7 +2778,7 @@ msgstr "PRIEMERNÉ BPM"
 
 #: pebble/apps/system/workout/active.c:1251
 msgid "TIME IN ZONE"
-msgstr "ČASOVÁ ZÓNA"
+msgstr "ČAS V ZÓNE"
 
 #: pebble/apps/system/workout/active.c:1399
 msgid "LAST MINUTE"
@@ -3201,7 +3201,7 @@ msgstr ""
 
 #: pebble/services/activity/activity_insights.c:257
 msgid "GREAT DAY TODAY"
-msgstr "Dnes JE SKVELÝ DEŇ"
+msgstr "DNES JE SKVELÝ DEŇ"
 
 #: pebble/services/activity/activity_insights.c:261
 msgid "You're being consistent and that's important, keep at it!"
@@ -3336,7 +3336,7 @@ msgstr "Potrebujem viac"
 #: pebble/services/activity/activity_insights.c:1032
 #, c-format
 msgid "Aren't naps great? You knocked out for %dH %dM!"
-msgstr "Nie sú zdriemnutia skvelé? Tvoj šlofík trval %dH%dM!"
+msgstr "Nie sú zdriemnutia skvelé? Tvoj šlofík trval %dH %dM!"
 
 #: pebble/services/activity/activity_insights.c:1048
 msgid "I didn't nap!?"
@@ -3352,7 +3352,7 @@ msgid ""
 "Killer job! You've walked %d steps today which is %d%% above your typical. "
 "Do it again tomorrow and you'll be on top of the world!"
 msgstr ""
-"Parádny výkon! Dnes sa ti podarilo prejsť %d krokov, čo je o%d%% viac než "
+"Parádny výkon! Dnes sa ti podarilo prejsť %d krokov, čo je o %d%% viac než "
 "zvyčajne. Zopakuj to aj zajtra a budeš na vrchole sveta!"
 
 #: pebble/services/activity/activity_insights.c:1378
@@ -3361,7 +3361,7 @@ msgid ""
 "Nice moves! You've walked %d steps today which is %d%% above your typical. "
 "Crush it again tomorrow 😀"
 msgstr ""
-"Skvelý výkon! Dnes sa ti podarilo prejsť %d krokov, čo je o%d%% viac než "
+"Skvelý výkon! Dnes sa ti podarilo prejsť %d krokov, čo je o %d%% viac než "
 "zvyčajne. Zajtra to znova roztoč! 😀"
 
 #: pebble/services/activity/activity_insights.c:1380
@@ -3370,7 +3370,7 @@ msgid ""
 "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your "
 "typical. Nothing can stop you!"
 msgstr ""
-"Ahoj, rocková hviezda! 🎤 Dnes sa ti podarilo prejsť %d krokov, čo je o%d%% "
+"Ahoj, rocková hviezda! 🎤 Dnes sa ti podarilo prejsť %d krokov, čo je o %d%% "
 "viac než zvyčajne. Nič ťa nezastaví!"
 
 #: pebble/services/activity/activity_insights.c:1382
@@ -3437,7 +3437,7 @@ msgid ""
 "feel amaaaazing–try to get back on track tomorrow."
 msgstr ""
 "Podarilo sa ti prejsť %d krokov, čo je o %d%% menej, ako je u teba bežné. "
-"Vďaka pohybu sa cítitš úžasne :) Skús sa zajtra vrátiť do správneho tempa."
+"Vďaka pohybu sa cítiš úžasne :) Skús sa zajtra vrátiť do správneho tempa."
 
 #: pebble/services/activity/activity_insights.c:1415
 #, c-format
@@ -3454,7 +3454,7 @@ msgid ""
 "You walked %d steps which is %d%% below your typical, but don't stress. "
 "You'll crush it tomorrow 😉"
 msgstr ""
-"Podarilo sa ti prejsť %d krokov, čo je %d%% pod tvojim bežným tempom, ale "
+"Podarilo sa ti prejsť %d krokov, čo je %d%% pod tvojím bežným tempom, ale "
 "nestresuj sa. Zajtra to dáš ľavou zadnou 😉"
 
 #: pebble/services/activity/activity_insights.c:1424
@@ -3524,7 +3524,7 @@ msgid ""
 "You slept for %dH %dM. A long night can help you catch up after short ones; "
 "a steady routine is what counts."
 msgstr ""
-"Spánok tvral %dH %dM. Dlhá noc ti môže pomôcť dobehnúť zameškané po kratších "
+"Spánok trval %dH %dM. Dlhá noc ti môže pomôcť dobehnúť zameškané po kratších "
 "nociach - dôležitá je však pravidelnosť."
 
 #: pebble/services/activity/activity_insights.c:1500
@@ -3569,8 +3569,8 @@ msgid ""
 "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
 "early night tonight and you'll be unstoppable 👊"
 msgstr ""
-"Dobré ráno! Tvoj spánok trval %dH %dM. Väčšina dospelých potrebuje aspoň 6,5 "
-"hodiny - ak dnes večer skoro zaľahneš, budeš mať nezastaviteľné ráno 👊"
+"Dobré ráno! Tvoj spánok trval %dH %dM. Väčšina dospelých potrebuje aspoň 7 "
+"hodín - ak dnes večer skoro zaľahneš, budeš mať nezastaviteľné ráno 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
@@ -3596,7 +3596,7 @@ msgid ""
 "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
 "keep that routine steady."
 msgstr ""
-"Parádny spánok! Poradilo sa ti spať %dH %dM. Skvelé dobehnutie zmeškaného "
+"Parádny spánok! Podarilo sa ti spať %dH %dM. Skvelé dobehnutie zmeškaného "
 "času spánku; udržuj si tento režim stabilný."
 
 #: pebble/services/activity/activity_insights.c:1543
@@ -3615,8 +3615,8 @@ msgid ""
 "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
 "bedtime and wake time keep you at your best."
 msgstr ""
-"Wau toto bol epický spánok! Podarilo sa to spať %dH %dM. Doháňanie "
-"zameškaného je super; pravidelný čas líhania si postele a vstávania ťa udrží "
+"Wau toto bol epický spánok! Podarilo sa ti spať %dH %dM. Doháňanie "
+"zameškaného je super; pravidelný čas líhania do postele a vstávania ťa udrží "
 "v najlepšej forme."
 
 #: pebble/services/activity/activity_insights.c:1553
@@ -3626,7 +3626,7 @@ msgid ""
 "most adults need. Catching up is fine; try to keep a steady routine."
 msgstr ""
 "To je ale veľa oviec, ktoré bolo treba spočítať! 😀 Tvoj spánok trval %dH "
-"%dM, čo viac, ako väčšina dospelých zvyčajne potrebuje. Doháňanie "
+"%dM, čo je viac, ako väčšina dospelých zvyčajne potrebuje. Doháňanie "
 "zameškaného je však v poriadku - snaž sa udržiavať pravidelný režim."
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
@@ -3714,7 +3714,7 @@ msgid ""
 "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try "
 "to get more tonight!"
 msgstr ""
-"Hmm asi sa cítiť trošku ospalo, že? Tvoj spánok trval %dH %dM, čo je %d%% "
+"Hmm asi sa cítiš trošku ospalo, že? Tvoj spánok trval %dH %dM, čo je %d%% "
 "pod tvojím typickým časom. Skús sa dnes v noci viac vyspať!"
 
 #: pebble/services/activity/activity_insights.c:1606
@@ -3733,8 +3733,8 @@ msgid ""
 "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's "
 "not your best, but there's always tonight."
 msgstr ""
-"Je tu nový deň! Podarilo sa ti spať %dH %dM, čo je o %d%% menej, než je teba "
-"bežné. Nie je to žiadna sláva, ale vždy je tu ešte dnešná noc."
+"Je tu nový deň! Podarilo sa ti spať %dH %dM, čo je o %d%% menej, než je u "
+"teba bežné. Nie je to žiadna sláva, ale vždy je tu ešte dnešná noc."
 
 #: pebble/services/activity/activity_insights.c:1612
 #, c-format
@@ -3742,8 +3742,8 @@ msgid ""
 "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go "
 "crush your day and then get back in bed 😉"
 msgstr ""
-"Dobreéé ráno! Spánok tvrval %dH %dM, čo je o %d%% menej ako tvoj typický "
-"čas. Dnes to poriadne roztoč a potom šup späť do postele 😉"
+"Dobreéé ráno! Spánok trval %dH %dM, čo je o %d%% menej ako tvoj typický čas. "
+"Dnes to poriadne roztoč a potom šup späť do postele 😉"
 
 #: pebble/services/activity/activity_insights.c:1619
 #, c-format
@@ -3761,7 +3761,7 @@ msgid ""
 "You only slept for %dH %dM which is %d%% below your typical. We know you're "
 "busy, but try getting more tonight. We believe in you 😉"
 msgstr ""
-"Spánok tvral %dH %dM, čo je o %d%% menej než zvyčajne. Vieme, že máš veľa "
+"Spánok trval %dH %dM, čo je o %d%% menej než zvyčajne. Vieme, že máš veľa "
 "práce, ale skús si dnes v noci dopriať viac spánku. Veríme ti 😉"
 
 #: pebble/services/activity/activity_insights.c:1623
@@ -3776,7 +3776,7 @@ msgstr ""
 #: pebble/services/activity/activity_insights.c:1710
 #, c-format
 msgid "%u Steps"
-msgstr "%u Krokov"
+msgstr "%u krokov"
 
 #: pebble/services/activity/activity_insights.c:1789
 msgid "Didn’t that walk feel good?"
@@ -3816,7 +3816,7 @@ msgstr "Takto sa ukazuje, čo v tebe je 👊"
 
 #: pebble/services/activity/activity_insights.c:1816
 msgid "Workin' up a sweat?"
-msgstr "Ešte si dávaš si do tela?"
+msgstr "Ešte si dávaš do tela?"
 
 #: pebble/services/activity/activity_insights.c:1817
 msgid "Well done 💪"
@@ -3840,7 +3840,7 @@ msgstr "Udržiavaš zdravé srdce! ❤"
 #: pebble/services/activity/activity_insights.c:1955
 #, c-format
 msgid "%d Min"
-msgstr "%d Min"
+msgstr "%d min"
 
 #: pebble/services/activity/activity_insights.c:1878
 msgid "Avg Pace"
@@ -3860,7 +3860,7 @@ msgstr "Aktívne kalórie"
 
 #: pebble/services/activity/activity_insights.c:1933
 msgid "Avg HR"
-msgstr "Priem. Tep"
+msgstr "Priem. tep"
 
 #: pebble/services/activity/health_util.c:30
 #, c-format
@@ -4135,11 +4135,11 @@ msgstr "%e"
 
 #: pebble/services/clock/service.c:1069
 msgid "this morning"
-msgstr "toto ráno"
+msgstr "dnes ráno"
 
 #: pebble/services/clock/service.c:1070
 msgid "this afternoon"
-msgstr "toto popoludnie"
+msgstr "dnes popoludní"
 
 #: pebble/services/clock/service.c:1071
 msgid "this evening"
@@ -4198,7 +4198,7 @@ msgstr ""
 #: pebble/services/notifications/do_not_disturb.c:113
 msgid "Calendar Aware enables Quiet Time automatically during calendar events."
 msgstr ""
-"Funkcia V kalendári automaticky aktivuje režim Tichý režim počas udalostí v "
+"Funkcia V kalendári automaticky aktivuje tichý režim počas udalostí v "
 "kalendári."
 
 #: pebble/services/notifications/do_not_disturb.c:121
