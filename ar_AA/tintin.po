@@ -508,7 +508,7 @@ msgstr ""
 
 #. / Vibrate at the end of notification animation (delayed)
 #: pebble/applib/ui/time_range_selection_window.c:184
-#: pebble/apps/system/settings/notifications.c:239
+#: pebble/apps/system/settings/notifications.c:240
 msgid "End"
 msgstr ""
 
@@ -921,7 +921,7 @@ msgid "No notifications"
 msgstr ""
 
 #: pebble/apps/system/notifications.c:1117
-#: pebble/apps/system/settings/notifications.c:495
+#: pebble/apps/system/settings/notifications.c:496
 #: pebble/apps/system/settings/quiet_time.c:541
 #: pebble/apps/system/settings/quiet_time.c:626
 #: pebble/apps/system/settings/vibe_patterns.c:62
@@ -989,7 +989,7 @@ msgstr ""
 
 #. / No Notification Window Timeout
 #: pebble/apps/system/settings/activity_tracker.c:164
-#: pebble/apps/system/settings/notifications.c:161
+#: pebble/apps/system/settings/notifications.c:162
 msgid "None"
 msgstr ""
 
@@ -1065,7 +1065,7 @@ msgstr ""
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:206
 #: pebble/apps/system/settings/health.c:211
-#: pebble/apps/system/settings/notifications.c:382
+#: pebble/apps/system/settings/notifications.c:383
 #: pebble/apps/system/settings/quiet_time.c:492
 #: pebble/apps/system/settings/quiet_time.c:531
 #: pebble/apps/system/settings/quiet_time.c:537
@@ -1086,7 +1086,7 @@ msgstr ""
 #: pebble/apps/system/settings/health.c:177
 #: pebble/apps/system/settings/health.c:205
 #: pebble/apps/system/settings/health.c:211
-#: pebble/apps/system/settings/notifications.c:381
+#: pebble/apps/system/settings/notifications.c:382
 #: pebble/apps/system/settings/quiet_time.c:530
 #: pebble/apps/system/settings/quiet_time.c:537
 #: pebble/apps/system/settings/quiet_time.c:542
@@ -1121,18 +1121,18 @@ msgid "Language"
 msgstr ""
 
 #: pebble/apps/system/settings/display.c:105
-#: pebble/apps/system/settings/notifications.c:108
+#: pebble/apps/system/settings/notifications.c:109
 msgid "Smaller"
 msgstr ""
 
 #: pebble/apps/system/settings/display.c:106
-#: pebble/apps/system/settings/notifications.c:109
+#: pebble/apps/system/settings/notifications.c:110
 msgctxt "TextSize"
 msgid "Default"
 msgstr ""
 
 #: pebble/apps/system/settings/display.c:107
-#: pebble/apps/system/settings/notifications.c:110
+#: pebble/apps/system/settings/notifications.c:111
 msgid "Larger"
 msgstr ""
 
@@ -1142,8 +1142,8 @@ msgstr ""
 #. / String within Settings->Notifications that describes the text font size
 #: pebble/apps/system/settings/display.c:120
 #: pebble/apps/system/settings/display.c:745
-#: pebble/apps/system/settings/notifications.c:134
-#: pebble/apps/system/settings/notifications.c:355
+#: pebble/apps/system/settings/notifications.c:135
+#: pebble/apps/system/settings/notifications.c:356
 msgid "Text Size"
 msgstr ""
 
@@ -1210,8 +1210,8 @@ msgstr ""
 #. / String within Settings->Notifications that describes the window timeout setting
 #: pebble/apps/system/settings/display.c:240
 #: pebble/apps/system/settings/display.c:518
-#: pebble/apps/system/settings/notifications.c:193
-#: pebble/apps/system/settings/notifications.c:360
+#: pebble/apps/system/settings/notifications.c:194
+#: pebble/apps/system/settings/notifications.c:361
 msgid "Timeout"
 msgstr ""
 
@@ -1287,7 +1287,7 @@ msgstr ""
 #: pebble/apps/system/settings/display.c:327
 #: pebble/apps/system/settings/display.c:459
 #: pebble/apps/system/settings/display.c:719
-#: pebble/apps/system/settings/notifications.c:380
+#: pebble/apps/system/settings/notifications.c:381
 #: pebble/apps/system/settings/quiet_time.c:587
 #: pebble/apps/system/settings/quiet_time.c:630
 msgid "Backlight"
@@ -1389,7 +1389,7 @@ msgstr ""
 #. / 10 Minute Notification Window Timeout
 #: pebble/apps/system/settings/health.c:42
 #: pebble/apps/system/settings/health.c:63
-#: pebble/apps/system/settings/notifications.c:159
+#: pebble/apps/system/settings/notifications.c:160
 msgid "10 Minutes"
 msgstr ""
 
@@ -1442,133 +1442,133 @@ msgstr ""
 msgid "SpO2"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:61
+#: pebble/apps/system/settings/notifications.c:62
 msgid "Allow All Notifications"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:62
+#: pebble/apps/system/settings/notifications.c:63
 msgid "Allow Phone Calls Only"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:63
+#: pebble/apps/system/settings/notifications.c:64
 msgid "Mute All Notifications"
 msgstr ""
 
 #. / The option in the Settings app for filtering notifications by type.
-#: pebble/apps/system/settings/notifications.c:94
-#: pebble/apps/system/settings/notifications.c:350
+#: pebble/apps/system/settings/notifications.c:95
+#: pebble/apps/system/settings/notifications.c:351
 msgid "Filter"
 msgstr ""
 
 #. / Notification text size option that follows the system Text Size setting
-#: pebble/apps/system/settings/notifications.c:112
+#: pebble/apps/system/settings/notifications.c:113
 msgid "Same as System"
 msgstr ""
 
 #. / 15 Second Notification Window Timeout
-#: pebble/apps/system/settings/notifications.c:151
+#: pebble/apps/system/settings/notifications.c:152
 msgid "15 Seconds"
 msgstr ""
 
 #. / 30 Second Notification Window Timeout
-#: pebble/apps/system/settings/notifications.c:153
+#: pebble/apps/system/settings/notifications.c:154
 msgid "30 Seconds"
 msgstr ""
 
 #. / 1 Minute Notification Window Timeout
-#: pebble/apps/system/settings/notifications.c:155
+#: pebble/apps/system/settings/notifications.c:156
 msgid "1 Minute"
 msgstr ""
 
 #. / 3 Minute Notification Window Timeout
-#: pebble/apps/system/settings/notifications.c:157
+#: pebble/apps/system/settings/notifications.c:158
 msgid "3 Minutes"
 msgstr ""
 
 #. / Standard notification design option (default)
-#: pebble/apps/system/settings/notifications.c:205
+#: pebble/apps/system/settings/notifications.c:206
 msgid "Classic"
 msgstr ""
 
 #. / Alternative notification design option
-#: pebble/apps/system/settings/notifications.c:207
+#: pebble/apps/system/settings/notifications.c:208
 msgid "Flat Black"
 msgstr ""
 
 #. / Status bar title for the Notification Design Style settings screen
 #. / String within Settings->Notifications that describes the notification design style
-#: pebble/apps/system/settings/notifications.c:225
-#: pebble/apps/system/settings/notifications.c:367
+#: pebble/apps/system/settings/notifications.c:226
+#: pebble/apps/system/settings/notifications.c:368
 msgid "Banner Style"
 msgstr ""
 
 #. / Vibrate at the beginning of notification animation (immediate)
-#: pebble/apps/system/settings/notifications.c:237
+#: pebble/apps/system/settings/notifications.c:238
 msgid "Beginning"
 msgstr ""
 
 #. / Status bar title for the Notification Vibe Timing settings screen
 #. / String within Settings->Notifications that describes when vibration happens
-#: pebble/apps/system/settings/notifications.c:257
-#: pebble/apps/system/settings/notifications.c:374
+#: pebble/apps/system/settings/notifications.c:258
+#: pebble/apps/system/settings/notifications.c:375
 msgid "Vibe Timing"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:267
+#: pebble/apps/system/settings/notifications.c:268
 msgctxt "StatusBar"
 msgid "Default"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:268
+#: pebble/apps/system/settings/notifications.c:269
 msgid "Bold"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:269
+#: pebble/apps/system/settings/notifications.c:270
 msgid "Big & Bold"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:270
+#: pebble/apps/system/settings/notifications.c:271
 msgid "Bigger & Bolder"
 msgstr ""
 
-#: pebble/apps/system/settings/notifications.c:271
+#: pebble/apps/system/settings/notifications.c:272
 msgid "Huge"
 msgstr ""
 
 #. / Status bar title for the Notification Status Bar Style settings screen
-#: pebble/apps/system/settings/notifications.c:293
+#: pebble/apps/system/settings/notifications.c:294
 msgid "Clock Style"
 msgstr ""
 
 #. / Disable notification grouping
-#: pebble/apps/system/settings/notifications.c:304
+#: pebble/apps/system/settings/notifications.c:305
 msgid "Never"
 msgstr ""
 
 #. / Group notifications received within one day
-#: pebble/apps/system/settings/notifications.c:306
+#: pebble/apps/system/settings/notifications.c:307
 msgid "1 Day"
 msgstr ""
 
 #. / Group notifications received within one week
-#: pebble/apps/system/settings/notifications.c:308
+#: pebble/apps/system/settings/notifications.c:309
 msgid "1 Week"
 msgstr ""
 
 #. / Group all notifications
-#: pebble/apps/system/settings/notifications.c:310
+#: pebble/apps/system/settings/notifications.c:311
 msgid "All"
 msgstr ""
 
 #. / Title for the notification sender grouping settings screen
 #. / Notification settings item for grouping notifications by sender
-#: pebble/apps/system/settings/notifications.c:328
-#: pebble/apps/system/settings/notifications.c:387
+#: pebble/apps/system/settings/notifications.c:329
+#: pebble/apps/system/settings/notifications.c:388
 msgid "Group by Sender"
 msgstr ""
 
 #. / String within Settings->Notifications that selects the notification status bar style
-#: pebble/apps/system/settings/notifications.c:394
+#: pebble/apps/system/settings/notifications.c:395
 msgid "Status Bar"
 msgstr ""
 
