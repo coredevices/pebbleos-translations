@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-09 01:32+0000\n"
+"PO-Revision-Date: 2026-12-09 10:26+0000\n"
 "Last-Translator: Dominik Kozmáli <dominik.kozmali@gmail.com>\n"
 "Language-Team: Slovak <https://translate.repebble.com/projects/pebbleos/"
 "watch/sk/>\n"
@@ -725,7 +725,7 @@ msgstr "Zlyhalo"
 
 #: pebble/apps/system/health/activity_detail_card.c:37
 msgid "kcal"
-msgstr "kcal"
+msgstr "Kcal"
 
 #: pebble/apps/system/health/activity_detail_card.c:48
 #: pebble/services/activity/activity_insights.c:1836
@@ -855,17 +855,15 @@ msgstr "V mobilnej aplikácii povoľ monitorovanie srdcovej frekvencie"
 
 #: pebble/apps/system/health/sleep_detail_card.c:191
 msgid "Awake"
-msgstr ""
+msgstr "Bdelosť"
 
 #: pebble/apps/system/health/sleep_detail_card.c:192
-#, fuzzy
-#| msgid "Bright"
 msgid "Light"
-msgstr "Jasné"
+msgstr "Ľahký"
 
 #: pebble/apps/system/health/sleep_detail_card.c:193
 msgid "Deep"
-msgstr ""
+msgstr "Hlboký"
 
 #: pebble/apps/system/health/sleep_detail_card.c:289
 msgid "SLEEP SESSION"
@@ -1005,7 +1003,7 @@ msgstr ""
 
 #: pebble/apps/system/send_text/send_text.c:388
 msgid "Chat"
-msgstr ""
+msgstr "Čet"
 
 #: pebble/apps/system/settings/activity_tracker.c:156
 msgid "No background apps"
@@ -1464,7 +1462,7 @@ msgstr "Pulz počas aktivity"
 
 #: pebble/apps/system/settings/health.c:210
 msgid "SpO2"
-msgstr "SpO2"
+msgstr "Nasýtenie kyslíkom"
 
 #: pebble/apps/system/settings/notifications.c:62
 msgid "Allow All Notifications"
@@ -1761,7 +1759,7 @@ msgstr "Firmvér"
 
 #: pebble/apps/system/settings/system.c:223
 msgid "Recovery"
-msgstr "Recovery"
+msgstr "Obnova"
 
 #: pebble/apps/system/settings/system.c:224
 msgid "Bootloader"
@@ -2568,7 +2566,7 @@ msgstr "Vietor %d%s."
 #: pebble/apps/system/weather/weather_app_layout.c:644
 #, c-format
 msgid "Precip. %d%%"
-msgstr "Zrážky %d%%"
+msgstr "Zrážky. %d%%"
 
 #. / Chance of precipitation. It ends the description, so no full stop.
 #: pebble/apps/system/weather/weather_app_layout.c:647
@@ -3749,8 +3747,8 @@ msgid ""
 "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's "
 "not your best, but there's always tonight."
 msgstr ""
-"Je tu nový deň! Podarilo sa ti spať %dH %dM, čo je o %d%% menej, než je u "
-"teba bežné. Nie je to žiadna sláva, ale vždy je tu ešte dnešná noc."
+"Je tu nový deň! Podarilo sa ti spať %dH %dM, čo je o %d%% menej, ako je u "
+"teba bežné. Nie je to zlé, ale vždy tu je ešte dnešná noc."
 
 #: pebble/services/activity/activity_insights.c:1612
 #, c-format
