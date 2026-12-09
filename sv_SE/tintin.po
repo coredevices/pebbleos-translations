@@ -1091,7 +1091,7 @@ msgstr "Kom ihåg att också radera Pebbles Bluetooth-anslutning på din telefon
 #: pebble/apps/system/settings/quiet_time.c:611
 #: pebble/apps/system/settings/quiet_time.c:616
 #: pebble/apps/system/settings/quiet_time.c:636
-#: pebble/apps/system/settings/system.c:1385
+#: pebble/apps/system/settings/system.c:1403
 #: pebble/apps/system/settings/timeline.c:193
 #: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "Off"
@@ -1111,7 +1111,7 @@ msgstr "Av"
 #: pebble/apps/system/settings/quiet_time.c:610
 #: pebble/apps/system/settings/quiet_time.c:615
 #: pebble/apps/system/settings/quiet_time.c:635
-#: pebble/apps/system/settings/system.c:1385
+#: pebble/apps/system/settings/system.c:1403
 #: pebble/apps/system/settings/timeline.c:190
 #: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "On"
@@ -1134,7 +1134,7 @@ msgstr "Mörkt läge"
 
 #: pebble/apps/system/settings/display.c:96
 #: pebble/apps/system/settings/display.c:752
-#: pebble/apps/system/settings/system.c:222
+#: pebble/apps/system/settings/system.c:226
 msgid "Language"
 msgstr "Språk"
 
@@ -1166,17 +1166,17 @@ msgid "Text Size"
 msgstr "Textstorlek"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Low"
 msgstr "Låg"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "Medium"
 msgstr "Mellan"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "High"
 msgstr "Hög"
 
@@ -1423,9 +1423,10 @@ msgstr "1 timme"
 
 #: pebble/apps/system/settings/health.c:43
 #: pebble/apps/system/settings/health.c:66
-#: pebble/apps/system/settings/system.c:576
-#: pebble/apps/system/settings/system.c:596
-#: pebble/apps/system/settings/system.c:602
+#: pebble/apps/system/settings/system.c:583
+#: pebble/apps/system/settings/system.c:603
+#: pebble/apps/system/settings/system.c:609
+#: pebble/apps/system/settings/system.c:619
 msgid "Disabled"
 msgstr "Inaktiverad"
 
@@ -1717,203 +1718,208 @@ msgstr "Inställningar"
 msgid "Volume"
 msgstr "Volym"
 
-#: pebble/apps/system/settings/system.c:174
-#: pebble/apps/system/settings/system.c:269
+#: pebble/apps/system/settings/system.c:178
+#: pebble/apps/system/settings/system.c:273
 msgid "Information"
 msgstr "Information"
 
-#: pebble/apps/system/settings/system.c:175
-#: pebble/apps/system/settings/system.c:1037
+#: pebble/apps/system/settings/system.c:179
+#: pebble/apps/system/settings/system.c:1055
 msgid "Certification"
 msgstr "Certifiering"
 
-#: pebble/apps/system/settings/system.c:176
+#: pebble/apps/system/settings/system.c:180
 msgid "Stand-By Mode"
 msgstr "Reservläge"
 
-#: pebble/apps/system/settings/system.c:177
-#: pebble/apps/system/settings/system.c:679
+#: pebble/apps/system/settings/system.c:181
+#: pebble/apps/system/settings/system.c:697
 msgid "Debugging"
 msgstr "Felsökning"
 
-#: pebble/apps/system/settings/system.c:178
+#: pebble/apps/system/settings/system.c:182
 msgid "Shut Down"
 msgstr "Stäng av"
 
-#: pebble/apps/system/settings/system.c:179
+#: pebble/apps/system/settings/system.c:183
 msgid "Factory Reset"
 msgstr "Fabriksåterställning"
 
-#: pebble/apps/system/settings/system.c:220
+#: pebble/apps/system/settings/system.c:224
 msgid "BT Address"
 msgstr "BT-adress"
 
-#: pebble/apps/system/settings/system.c:221
+#: pebble/apps/system/settings/system.c:225
 msgid "Firmware"
 msgstr "Inbyggd programvara"
 
-#: pebble/apps/system/settings/system.c:223
+#: pebble/apps/system/settings/system.c:227
 msgid "Recovery"
 msgstr "Återställning"
 
-#: pebble/apps/system/settings/system.c:224
+#: pebble/apps/system/settings/system.c:228
 msgid "Bootloader"
 msgstr "Bootloader"
 
-#: pebble/apps/system/settings/system.c:225
+#: pebble/apps/system/settings/system.c:229
 msgid "Hardware"
 msgstr "Hårdvara"
 
-#: pebble/apps/system/settings/system.c:226
+#: pebble/apps/system/settings/system.c:230
 msgid "Serial"
 msgstr "Serienummer"
 
-#: pebble/apps/system/settings/system.c:227
+#: pebble/apps/system/settings/system.c:231
 msgid "Uptime"
 msgstr "Drifttid"
 
-#: pebble/apps/system/settings/system.c:228
+#: pebble/apps/system/settings/system.c:232
 msgid "Legal"
 msgstr "Juridiskt"
 
-#: pebble/apps/system/settings/system.c:367
+#: pebble/apps/system/settings/system.c:371
 msgid "Core dump and reboot?"
 msgstr "Core dump and reboot?"
 
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Very Low"
 msgstr "Very Low"
 
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Medium-Low"
 msgstr "Medium-Low"
 
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "Medium-High"
 msgstr "Medium-High"
 
-#: pebble/apps/system/settings/system.c:459
+#: pebble/apps/system/settings/system.c:463
 msgid "Very High"
 msgstr "Very High"
 
-#: pebble/apps/system/settings/system.c:485
-#: pebble/apps/system/settings/system.c:541
+#: pebble/apps/system/settings/system.c:489
+#: pebble/apps/system/settings/system.c:545
 msgid "Motion Sensitivity"
 msgstr "Motion Sensitivity"
 
-#: pebble/apps/system/settings/system.c:497
+#: pebble/apps/system/settings/system.c:501
 msgid "Kraepelin"
 msgstr "Kraepelin"
 
-#: pebble/apps/system/settings/system.c:498
+#: pebble/apps/system/settings/system.c:502
 msgid "van Hees"
 msgstr "van Hees"
 
-#: pebble/apps/system/settings/system.c:513
-#: pebble/apps/system/settings/system.c:549
+#: pebble/apps/system/settings/system.c:517
+#: pebble/apps/system/settings/system.c:553
 msgid "Sleep Algorithm"
 msgstr "Sömnalgoritm"
 
-#: pebble/apps/system/settings/system.c:535
+#: pebble/apps/system/settings/system.c:539
 msgid "CoreDump now"
 msgstr "CoreDump now"
 
-#: pebble/apps/system/settings/system.c:536
+#: pebble/apps/system/settings/system.c:540
 msgid "CoreDump shortcut"
 msgstr "CoreDump shortcut"
 
-#: pebble/apps/system/settings/system.c:538
+#: pebble/apps/system/settings/system.c:542
 msgid "ALS Threshold"
 msgstr "ALS Threshold"
 
-#: pebble/apps/system/settings/system.c:544
+#: pebble/apps/system/settings/system.c:548
 msgid "Shake Log Info"
 msgstr "Shake Log Info"
 
-#: pebble/apps/system/settings/system.c:547
+#: pebble/apps/system/settings/system.c:551
 msgid "Vibe Log Info"
 msgstr "Vibe Log Info"
 
-#: pebble/apps/system/settings/system.c:550
+#: pebble/apps/system/settings/system.c:554
 msgid "Compact Settings DBs"
 msgstr "Compact Settings DBs"
 
-#: pebble/apps/system/settings/system.c:552
+#: pebble/apps/system/settings/system.c:556
 msgid "HRM Test"
 msgstr "HRM Test"
 
-#: pebble/apps/system/settings/system.c:575
+#: pebble/apps/system/settings/system.c:559
+msgid "Hands-free Calls"
+msgstr ""
+
+#: pebble/apps/system/settings/system.c:582
 msgid "10 back-button presses"
 msgstr "10 bakåt-knapp tryck"
 
-#: pebble/apps/system/settings/system.c:595
-#: pebble/apps/system/settings/system.c:601
+#: pebble/apps/system/settings/system.c:602
+#: pebble/apps/system/settings/system.c:608
+#: pebble/apps/system/settings/system.c:619
 msgid "Enabled"
 msgstr "Aktiverad"
 
-#: pebble/apps/system/settings/system.c:754
+#: pebble/apps/system/settings/system.c:772
 msgid "PebbleOS developers only!"
 msgstr "Endast för PebbleOS utvecklare!"
 
-#: pebble/apps/system/settings/system.c:1001
+#: pebble/apps/system/settings/system.c:1019
 msgid "See details..."
 msgstr "Se detaljer..."
 
-#: pebble/apps/system/settings/system.c:1059
+#: pebble/apps/system/settings/system.c:1077
 msgid "Company"
 msgstr "Företag"
 
-#: pebble/apps/system/settings/system.c:1067
+#: pebble/apps/system/settings/system.c:1085
 msgid "Product Model"
 msgstr "Produktmodell"
 
-#: pebble/apps/system/settings/system.c:1074
+#: pebble/apps/system/settings/system.c:1092
 msgid "Product Type"
 msgstr "Produkttyp"
 
-#: pebble/apps/system/settings/system.c:1081
+#: pebble/apps/system/settings/system.c:1099
 msgid "Trademark"
 msgstr "Varumärke"
 
-#: pebble/apps/system/settings/system.c:1088
+#: pebble/apps/system/settings/system.c:1106
 msgid "Place of Origin"
 msgstr "Ursprungsort"
 
-#: pebble/apps/system/settings/system.c:1095
+#: pebble/apps/system/settings/system.c:1113
 msgid "DC Input"
 msgstr "DC-ingång"
 
-#: pebble/apps/system/settings/system.c:1102
+#: pebble/apps/system/settings/system.c:1120
 msgid "Rated Voltage"
 msgstr "Märkspänning"
 
-#: pebble/apps/system/settings/system.c:1109
+#: pebble/apps/system/settings/system.c:1127
 msgid "Milliampere-hour"
 msgstr "Milliamperetimme"
 
-#: pebble/apps/system/settings/system.c:1116
+#: pebble/apps/system/settings/system.c:1134
 msgid "Watt-hour"
 msgstr "Wattimme"
 
-#: pebble/apps/system/settings/system.c:1130
+#: pebble/apps/system/settings/system.c:1148
 msgid "Canada IC"
 msgstr "Canada IC"
 
-#: pebble/apps/system/settings/system.c:1137
+#: pebble/apps/system/settings/system.c:1155
 msgid "Canada ISED"
 msgstr "Kanada ISED"
 
-#: pebble/apps/system/settings/system.c:1151
-#: pebble/apps/system/settings/system.c:1259
+#: pebble/apps/system/settings/system.c:1169
+#: pebble/apps/system/settings/system.c:1277
 msgid "South Korea KCC"
 msgstr "Sydkorea KCC"
 
-#: pebble/apps/system/settings/system.c:1365
+#: pebble/apps/system/settings/system.c:1383
 msgid "Do you want to shut down?"
 msgstr "Vill du stänga av?"
 
 #. / Refers to the class of all non-score vibes, e.g. 3rd party app vibes
-#: pebble/apps/system/settings/system.c:1452
+#: pebble/apps/system/settings/system.c:1470
 #: pebble/apps/system/settings/vibe_patterns.c:73
 msgid "System"
 msgstr "System"

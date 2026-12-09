@@ -1094,7 +1094,7 @@ msgstr ""
 #: pebble/apps/system/settings/quiet_time.c:611
 #: pebble/apps/system/settings/quiet_time.c:616
 #: pebble/apps/system/settings/quiet_time.c:636
-#: pebble/apps/system/settings/system.c:1385
+#: pebble/apps/system/settings/system.c:1403
 #: pebble/apps/system/settings/timeline.c:193
 #: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "Off"
@@ -1114,7 +1114,7 @@ msgstr "Вимкнено"
 #: pebble/apps/system/settings/quiet_time.c:610
 #: pebble/apps/system/settings/quiet_time.c:615
 #: pebble/apps/system/settings/quiet_time.c:635
-#: pebble/apps/system/settings/system.c:1385
+#: pebble/apps/system/settings/system.c:1403
 #: pebble/apps/system/settings/timeline.c:190
 #: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "On"
@@ -1137,7 +1137,7 @@ msgstr "Темний режим"
 
 #: pebble/apps/system/settings/display.c:96
 #: pebble/apps/system/settings/display.c:752
-#: pebble/apps/system/settings/system.c:222
+#: pebble/apps/system/settings/system.c:226
 msgid "Language"
 msgstr "Мова"
 
@@ -1169,17 +1169,17 @@ msgid "Text Size"
 msgstr "Розмір тексту"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Low"
 msgstr "Низька"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "Medium"
 msgstr "Середня"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "High"
 msgstr "Висока"
 
@@ -1426,9 +1426,10 @@ msgstr "1 година"
 
 #: pebble/apps/system/settings/health.c:43
 #: pebble/apps/system/settings/health.c:66
-#: pebble/apps/system/settings/system.c:576
-#: pebble/apps/system/settings/system.c:596
-#: pebble/apps/system/settings/system.c:602
+#: pebble/apps/system/settings/system.c:583
+#: pebble/apps/system/settings/system.c:603
+#: pebble/apps/system/settings/system.c:609
+#: pebble/apps/system/settings/system.c:619
 msgid "Disabled"
 msgstr "Припинено"
 
@@ -1722,203 +1723,208 @@ msgstr "Параметри"
 msgid "Volume"
 msgstr "Гучність"
 
-#: pebble/apps/system/settings/system.c:174
-#: pebble/apps/system/settings/system.c:269
+#: pebble/apps/system/settings/system.c:178
+#: pebble/apps/system/settings/system.c:273
 msgid "Information"
 msgstr "Інформація"
 
-#: pebble/apps/system/settings/system.c:175
-#: pebble/apps/system/settings/system.c:1037
+#: pebble/apps/system/settings/system.c:179
+#: pebble/apps/system/settings/system.c:1055
 msgid "Certification"
 msgstr "Сертифікація"
 
-#: pebble/apps/system/settings/system.c:176
+#: pebble/apps/system/settings/system.c:180
 msgid "Stand-By Mode"
 msgstr "Режим очікування"
 
-#: pebble/apps/system/settings/system.c:177
-#: pebble/apps/system/settings/system.c:679
+#: pebble/apps/system/settings/system.c:181
+#: pebble/apps/system/settings/system.c:697
 msgid "Debugging"
 msgstr "Діагностика"
 
-#: pebble/apps/system/settings/system.c:178
+#: pebble/apps/system/settings/system.c:182
 msgid "Shut Down"
 msgstr "Вимкнути"
 
-#: pebble/apps/system/settings/system.c:179
+#: pebble/apps/system/settings/system.c:183
 msgid "Factory Reset"
 msgstr "Скидання параметрів"
 
-#: pebble/apps/system/settings/system.c:220
+#: pebble/apps/system/settings/system.c:224
 msgid "BT Address"
 msgstr "Адреса BT"
 
-#: pebble/apps/system/settings/system.c:221
+#: pebble/apps/system/settings/system.c:225
 msgid "Firmware"
 msgstr "Прошивка"
 
-#: pebble/apps/system/settings/system.c:223
+#: pebble/apps/system/settings/system.c:227
 msgid "Recovery"
 msgstr "Відновлення"
 
-#: pebble/apps/system/settings/system.c:224
+#: pebble/apps/system/settings/system.c:228
 msgid "Bootloader"
 msgstr "Завантажувач"
 
-#: pebble/apps/system/settings/system.c:225
+#: pebble/apps/system/settings/system.c:229
 msgid "Hardware"
 msgstr "Апаратне забезпечення"
 
-#: pebble/apps/system/settings/system.c:226
+#: pebble/apps/system/settings/system.c:230
 msgid "Serial"
 msgstr "Серійний номер"
 
-#: pebble/apps/system/settings/system.c:227
+#: pebble/apps/system/settings/system.c:231
 msgid "Uptime"
 msgstr "Час роботи"
 
-#: pebble/apps/system/settings/system.c:228
+#: pebble/apps/system/settings/system.c:232
 msgid "Legal"
 msgstr "Правова інформація"
 
-#: pebble/apps/system/settings/system.c:367
+#: pebble/apps/system/settings/system.c:371
 msgid "Core dump and reboot?"
 msgstr "Дамп ядра та перезапуск?"
 
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Very Low"
 msgstr "Дуже низька"
 
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Medium-Low"
 msgstr "Помірно низька"
 
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "Medium-High"
 msgstr "Помірно висока"
 
-#: pebble/apps/system/settings/system.c:459
+#: pebble/apps/system/settings/system.c:463
 msgid "Very High"
 msgstr "Дуже висока"
 
-#: pebble/apps/system/settings/system.c:485
-#: pebble/apps/system/settings/system.c:541
+#: pebble/apps/system/settings/system.c:489
+#: pebble/apps/system/settings/system.c:545
 msgid "Motion Sensitivity"
 msgstr "Чутливість до руху"
 
-#: pebble/apps/system/settings/system.c:497
+#: pebble/apps/system/settings/system.c:501
 msgid "Kraepelin"
 msgstr "Крепелін"
 
-#: pebble/apps/system/settings/system.c:498
+#: pebble/apps/system/settings/system.c:502
 msgid "van Hees"
 msgstr "ван Гіс"
 
-#: pebble/apps/system/settings/system.c:513
-#: pebble/apps/system/settings/system.c:549
+#: pebble/apps/system/settings/system.c:517
+#: pebble/apps/system/settings/system.c:553
 msgid "Sleep Algorithm"
 msgstr "Алгоритм сну"
 
-#: pebble/apps/system/settings/system.c:535
+#: pebble/apps/system/settings/system.c:539
 msgid "CoreDump now"
 msgstr "Створити дамп ядра"
 
-#: pebble/apps/system/settings/system.c:536
+#: pebble/apps/system/settings/system.c:540
 msgid "CoreDump shortcut"
 msgstr "Швидкий дамп ядра"
 
-#: pebble/apps/system/settings/system.c:538
+#: pebble/apps/system/settings/system.c:542
 msgid "ALS Threshold"
 msgstr "Поріг ALS"
 
-#: pebble/apps/system/settings/system.c:544
+#: pebble/apps/system/settings/system.c:548
 msgid "Shake Log Info"
 msgstr "Дані журналу струшуваннь"
 
-#: pebble/apps/system/settings/system.c:547
+#: pebble/apps/system/settings/system.c:551
 msgid "Vibe Log Info"
 msgstr "Дані журналу вібрацій"
 
-#: pebble/apps/system/settings/system.c:550
+#: pebble/apps/system/settings/system.c:554
 msgid "Compact Settings DBs"
 msgstr "Стиснути бази параметрів"
 
-#: pebble/apps/system/settings/system.c:552
+#: pebble/apps/system/settings/system.c:556
 msgid "HRM Test"
 msgstr "Тест датчика ЧСС"
 
-#: pebble/apps/system/settings/system.c:575
+#: pebble/apps/system/settings/system.c:559
+msgid "Hands-free Calls"
+msgstr ""
+
+#: pebble/apps/system/settings/system.c:582
 msgid "10 back-button presses"
 msgstr "10 натискань кнопки Назад"
 
-#: pebble/apps/system/settings/system.c:595
-#: pebble/apps/system/settings/system.c:601
+#: pebble/apps/system/settings/system.c:602
+#: pebble/apps/system/settings/system.c:608
+#: pebble/apps/system/settings/system.c:619
 msgid "Enabled"
 msgstr "Активовано"
 
-#: pebble/apps/system/settings/system.c:754
+#: pebble/apps/system/settings/system.c:772
 msgid "PebbleOS developers only!"
 msgstr "Лише для розробників PebbleOS!"
 
-#: pebble/apps/system/settings/system.c:1001
+#: pebble/apps/system/settings/system.c:1019
 msgid "See details..."
 msgstr "Докладніше..."
 
-#: pebble/apps/system/settings/system.c:1059
+#: pebble/apps/system/settings/system.c:1077
 msgid "Company"
 msgstr "Компанія"
 
-#: pebble/apps/system/settings/system.c:1067
+#: pebble/apps/system/settings/system.c:1085
 msgid "Product Model"
 msgstr "Модель виробу"
 
-#: pebble/apps/system/settings/system.c:1074
+#: pebble/apps/system/settings/system.c:1092
 msgid "Product Type"
 msgstr "Тип виробу"
 
-#: pebble/apps/system/settings/system.c:1081
+#: pebble/apps/system/settings/system.c:1099
 msgid "Trademark"
 msgstr "Торговельна марка"
 
-#: pebble/apps/system/settings/system.c:1088
+#: pebble/apps/system/settings/system.c:1106
 msgid "Place of Origin"
 msgstr "Місце походження"
 
-#: pebble/apps/system/settings/system.c:1095
+#: pebble/apps/system/settings/system.c:1113
 msgid "DC Input"
 msgstr "Вхід постійного струму"
 
-#: pebble/apps/system/settings/system.c:1102
+#: pebble/apps/system/settings/system.c:1120
 msgid "Rated Voltage"
 msgstr "Номінальна напруга"
 
-#: pebble/apps/system/settings/system.c:1109
+#: pebble/apps/system/settings/system.c:1127
 msgid "Milliampere-hour"
 msgstr "Міліампер-годин"
 
-#: pebble/apps/system/settings/system.c:1116
+#: pebble/apps/system/settings/system.c:1134
 msgid "Watt-hour"
 msgstr "Ват-годин"
 
-#: pebble/apps/system/settings/system.c:1130
+#: pebble/apps/system/settings/system.c:1148
 msgid "Canada IC"
 msgstr "Canada IC"
 
-#: pebble/apps/system/settings/system.c:1137
+#: pebble/apps/system/settings/system.c:1155
 msgid "Canada ISED"
 msgstr "ISED Канади"
 
-#: pebble/apps/system/settings/system.c:1151
-#: pebble/apps/system/settings/system.c:1259
+#: pebble/apps/system/settings/system.c:1169
+#: pebble/apps/system/settings/system.c:1277
 msgid "South Korea KCC"
 msgstr "KCC Кореї"
 
-#: pebble/apps/system/settings/system.c:1365
+#: pebble/apps/system/settings/system.c:1383
 msgid "Do you want to shut down?"
 msgstr "Бажаєте вимкнути годинник?"
 
 #. / Refers to the class of all non-score vibes, e.g. 3rd party app vibes
-#: pebble/apps/system/settings/system.c:1452
+#: pebble/apps/system/settings/system.c:1470
 #: pebble/apps/system/settings/vibe_patterns.c:73
 msgid "System"
 msgstr "Система"

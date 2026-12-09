@@ -1090,7 +1090,7 @@ msgstr "請記得也到手機上取消 Pebble 的藍牙配對"
 #: pebble/apps/system/settings/quiet_time.c:611
 #: pebble/apps/system/settings/quiet_time.c:616
 #: pebble/apps/system/settings/quiet_time.c:636
-#: pebble/apps/system/settings/system.c:1385
+#: pebble/apps/system/settings/system.c:1403
 #: pebble/apps/system/settings/timeline.c:193
 #: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "Off"
@@ -1110,7 +1110,7 @@ msgstr "關閉"
 #: pebble/apps/system/settings/quiet_time.c:610
 #: pebble/apps/system/settings/quiet_time.c:615
 #: pebble/apps/system/settings/quiet_time.c:635
-#: pebble/apps/system/settings/system.c:1385
+#: pebble/apps/system/settings/system.c:1403
 #: pebble/apps/system/settings/timeline.c:190
 #: pebble/apps/system/settings/vibe_patterns.c:95
 msgid "On"
@@ -1133,7 +1133,7 @@ msgstr "深色模式"
 
 #: pebble/apps/system/settings/display.c:96
 #: pebble/apps/system/settings/display.c:752
-#: pebble/apps/system/settings/system.c:222
+#: pebble/apps/system/settings/system.c:226
 msgid "Language"
 msgstr "語言"
 
@@ -1165,17 +1165,17 @@ msgid "Text Size"
 msgstr "文字大小"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Low"
 msgstr "低"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "Medium"
 msgstr "中"
 
 #: pebble/apps/system/settings/display.c:135
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "High"
 msgstr "高"
 
@@ -1422,9 +1422,10 @@ msgstr "1 小時"
 
 #: pebble/apps/system/settings/health.c:43
 #: pebble/apps/system/settings/health.c:66
-#: pebble/apps/system/settings/system.c:576
-#: pebble/apps/system/settings/system.c:596
-#: pebble/apps/system/settings/system.c:602
+#: pebble/apps/system/settings/system.c:583
+#: pebble/apps/system/settings/system.c:603
+#: pebble/apps/system/settings/system.c:609
+#: pebble/apps/system/settings/system.c:619
 msgid "Disabled"
 msgstr "已停用"
 
@@ -1716,203 +1717,208 @@ msgstr "設定"
 msgid "Volume"
 msgstr "音量"
 
-#: pebble/apps/system/settings/system.c:174
-#: pebble/apps/system/settings/system.c:269
+#: pebble/apps/system/settings/system.c:178
+#: pebble/apps/system/settings/system.c:273
 msgid "Information"
 msgstr "硬體資訊"
 
-#: pebble/apps/system/settings/system.c:175
-#: pebble/apps/system/settings/system.c:1037
+#: pebble/apps/system/settings/system.c:179
+#: pebble/apps/system/settings/system.c:1055
 msgid "Certification"
 msgstr "官方認證"
 
-#: pebble/apps/system/settings/system.c:176
+#: pebble/apps/system/settings/system.c:180
 msgid "Stand-By Mode"
 msgstr "自動休眠"
 
-#: pebble/apps/system/settings/system.c:177
-#: pebble/apps/system/settings/system.c:679
+#: pebble/apps/system/settings/system.c:181
+#: pebble/apps/system/settings/system.c:697
 msgid "Debugging"
 msgstr "除錯"
 
-#: pebble/apps/system/settings/system.c:178
+#: pebble/apps/system/settings/system.c:182
 msgid "Shut Down"
 msgstr "關閉電源"
 
-#: pebble/apps/system/settings/system.c:179
+#: pebble/apps/system/settings/system.c:183
 msgid "Factory Reset"
 msgstr "恢復出廠設定"
 
-#: pebble/apps/system/settings/system.c:220
+#: pebble/apps/system/settings/system.c:224
 msgid "BT Address"
 msgstr "藍牙位址"
 
-#: pebble/apps/system/settings/system.c:221
+#: pebble/apps/system/settings/system.c:225
 msgid "Firmware"
 msgstr "韌體"
 
-#: pebble/apps/system/settings/system.c:223
+#: pebble/apps/system/settings/system.c:227
 msgid "Recovery"
 msgstr "還原修復"
 
-#: pebble/apps/system/settings/system.c:224
+#: pebble/apps/system/settings/system.c:228
 msgid "Bootloader"
 msgstr "啟動程序"
 
-#: pebble/apps/system/settings/system.c:225
+#: pebble/apps/system/settings/system.c:229
 msgid "Hardware"
 msgstr "硬體"
 
-#: pebble/apps/system/settings/system.c:226
+#: pebble/apps/system/settings/system.c:230
 msgid "Serial"
 msgstr "序號"
 
-#: pebble/apps/system/settings/system.c:227
+#: pebble/apps/system/settings/system.c:231
 msgid "Uptime"
 msgstr "運作時間"
 
-#: pebble/apps/system/settings/system.c:228
+#: pebble/apps/system/settings/system.c:232
 msgid "Legal"
 msgstr "法律事務"
 
-#: pebble/apps/system/settings/system.c:367
+#: pebble/apps/system/settings/system.c:371
 msgid "Core dump and reboot?"
 msgstr "產生 Core dump 並重啟？"
 
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Very Low"
 msgstr "最低"
 
-#: pebble/apps/system/settings/system.c:457
+#: pebble/apps/system/settings/system.c:461
 msgid "Medium-Low"
 msgstr "中低"
 
-#: pebble/apps/system/settings/system.c:458
+#: pebble/apps/system/settings/system.c:462
 msgid "Medium-High"
 msgstr "中高"
 
-#: pebble/apps/system/settings/system.c:459
+#: pebble/apps/system/settings/system.c:463
 msgid "Very High"
 msgstr "最高"
 
-#: pebble/apps/system/settings/system.c:485
-#: pebble/apps/system/settings/system.c:541
+#: pebble/apps/system/settings/system.c:489
+#: pebble/apps/system/settings/system.c:545
 msgid "Motion Sensitivity"
 msgstr "動作感應靈敏度"
 
-#: pebble/apps/system/settings/system.c:497
+#: pebble/apps/system/settings/system.c:501
 msgid "Kraepelin"
 msgstr "Kraepelin"
 
-#: pebble/apps/system/settings/system.c:498
+#: pebble/apps/system/settings/system.c:502
 msgid "van Hees"
 msgstr "van Hees"
 
-#: pebble/apps/system/settings/system.c:513
-#: pebble/apps/system/settings/system.c:549
+#: pebble/apps/system/settings/system.c:517
+#: pebble/apps/system/settings/system.c:553
 msgid "Sleep Algorithm"
 msgstr "睡眠演算法"
 
-#: pebble/apps/system/settings/system.c:535
+#: pebble/apps/system/settings/system.c:539
 msgid "CoreDump now"
 msgstr "立即產生 CoreDump"
 
-#: pebble/apps/system/settings/system.c:536
+#: pebble/apps/system/settings/system.c:540
 msgid "CoreDump shortcut"
 msgstr "CoreDump 快速鍵"
 
-#: pebble/apps/system/settings/system.c:538
+#: pebble/apps/system/settings/system.c:542
 msgid "ALS Threshold"
 msgstr "ALS 觸發閾值"
 
-#: pebble/apps/system/settings/system.c:544
+#: pebble/apps/system/settings/system.c:548
 msgid "Shake Log Info"
 msgstr "搖晃記錄資訊"
 
-#: pebble/apps/system/settings/system.c:547
+#: pebble/apps/system/settings/system.c:551
 msgid "Vibe Log Info"
 msgstr "震動記錄資訊"
 
-#: pebble/apps/system/settings/system.c:550
+#: pebble/apps/system/settings/system.c:554
 msgid "Compact Settings DBs"
 msgstr "壓縮設定資料庫"
 
-#: pebble/apps/system/settings/system.c:552
+#: pebble/apps/system/settings/system.c:556
 msgid "HRM Test"
 msgstr ""
 
-#: pebble/apps/system/settings/system.c:575
+#: pebble/apps/system/settings/system.c:559
+msgid "Hands-free Calls"
+msgstr ""
+
+#: pebble/apps/system/settings/system.c:582
 msgid "10 back-button presses"
 msgstr "按下返回鍵 10 次"
 
-#: pebble/apps/system/settings/system.c:595
-#: pebble/apps/system/settings/system.c:601
+#: pebble/apps/system/settings/system.c:602
+#: pebble/apps/system/settings/system.c:608
+#: pebble/apps/system/settings/system.c:619
 msgid "Enabled"
 msgstr "啟用"
 
-#: pebble/apps/system/settings/system.c:754
+#: pebble/apps/system/settings/system.c:772
 msgid "PebbleOS developers only!"
 msgstr "僅供 PebbleOS 開發者使用！"
 
-#: pebble/apps/system/settings/system.c:1001
+#: pebble/apps/system/settings/system.c:1019
 msgid "See details..."
 msgstr "查看內容..."
 
-#: pebble/apps/system/settings/system.c:1059
+#: pebble/apps/system/settings/system.c:1077
 msgid "Company"
 msgstr "公司名稱"
 
-#: pebble/apps/system/settings/system.c:1067
+#: pebble/apps/system/settings/system.c:1085
 msgid "Product Model"
 msgstr "產品型號"
 
-#: pebble/apps/system/settings/system.c:1074
+#: pebble/apps/system/settings/system.c:1092
 msgid "Product Type"
 msgstr "產品類型"
 
-#: pebble/apps/system/settings/system.c:1081
+#: pebble/apps/system/settings/system.c:1099
 msgid "Trademark"
 msgstr "註冊商標"
 
-#: pebble/apps/system/settings/system.c:1088
+#: pebble/apps/system/settings/system.c:1106
 msgid "Place of Origin"
 msgstr "原產地"
 
-#: pebble/apps/system/settings/system.c:1095
+#: pebble/apps/system/settings/system.c:1113
 msgid "DC Input"
 msgstr "DC 輸入"
 
-#: pebble/apps/system/settings/system.c:1102
+#: pebble/apps/system/settings/system.c:1120
 msgid "Rated Voltage"
 msgstr "額定電壓"
 
-#: pebble/apps/system/settings/system.c:1109
+#: pebble/apps/system/settings/system.c:1127
 msgid "Milliampere-hour"
 msgstr "毫安培小時 (mAh)"
 
-#: pebble/apps/system/settings/system.c:1116
+#: pebble/apps/system/settings/system.c:1134
 msgid "Watt-hour"
 msgstr "瓦特小時 (Wh)"
 
-#: pebble/apps/system/settings/system.c:1130
+#: pebble/apps/system/settings/system.c:1148
 msgid "Canada IC"
 msgstr "加拿大 IC 認證"
 
-#: pebble/apps/system/settings/system.c:1137
+#: pebble/apps/system/settings/system.c:1155
 msgid "Canada ISED"
 msgstr "加拿大 ISED 認證"
 
-#: pebble/apps/system/settings/system.c:1151
-#: pebble/apps/system/settings/system.c:1259
+#: pebble/apps/system/settings/system.c:1169
+#: pebble/apps/system/settings/system.c:1277
 msgid "South Korea KCC"
 msgstr "南韓 KCC 認證"
 
-#: pebble/apps/system/settings/system.c:1365
+#: pebble/apps/system/settings/system.c:1383
 msgid "Do you want to shut down?"
 msgstr "真的要關機嗎？"
 
 #. / Refers to the class of all non-score vibes, e.g. 3rd party app vibes
-#: pebble/apps/system/settings/system.c:1452
+#: pebble/apps/system/settings/system.c:1470
 #: pebble/apps/system/settings/vibe_patterns.c:73
 msgid "System"
 msgstr "系統"
