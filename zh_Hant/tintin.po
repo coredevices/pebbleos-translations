@@ -742,9 +742,7 @@ msgstr "30 天平均"
 msgid "CALORIES"
 msgstr "卡路里"
 
-#. / Distance Label
 #: pebble/apps/system/health/activity_detail_card.c:89
-#: pebble/apps/system/workout/active.c:198
 msgid "DISTANCE"
 msgstr "距離"
 
@@ -838,7 +836,7 @@ msgid "TIME IN ZONES"
 msgstr ""
 
 #: pebble/apps/system/health/hr_summary_card.c:137
-#: pebble/apps/system/workout/active.c:1119
+#: pebble/apps/system/workout/active.c:600
 msgid "BPM"
 msgstr "BPM"
 
@@ -2601,201 +2599,126 @@ msgid "UV INDEX"
 msgstr "紫外線指數"
 
 #. / Zone 1 HR Label
-#: pebble/apps/system/workout/active.c:141
+#: pebble/apps/system/workout/active.c:95
 msgid "FAT BURN"
 msgstr "脂肪燃燒"
 
 #. / Zone 2 HR Label
-#: pebble/apps/system/workout/active.c:144
+#: pebble/apps/system/workout/active.c:98
 msgid "ENDURANCE"
 msgstr "耐力強化"
 
 #. / Zone 3 HR Label
-#: pebble/apps/system/workout/active.c:147
+#: pebble/apps/system/workout/active.c:101
 msgid "PERFORMANCE"
 msgstr "極限訓練"
 
 #. / Default/Zone 0 HR Label
-#: pebble/apps/system/workout/active.c:150
+#: pebble/apps/system/workout/active.c:104
 msgid "HEART RATE"
 msgstr "心跳"
 
-#. / Duration Label
-#: pebble/apps/system/workout/active.c:167
-msgid "DURATION"
-msgstr "持續時間"
-
-#. / Average Pace Label
-#: pebble/apps/system/workout/active.c:171
-msgid "AVG PACE"
-msgstr "平均配速"
-
-#: pebble/apps/system/workout/active.c:175
-msgid "AVG PACE (/MI)"
-msgstr "平均配速 (/MI)"
-
-#: pebble/apps/system/workout/active.c:175
-msgid "AVG PACE (/KM)"
-msgstr "平均配速 (/KM)"
-
-#. / Pace Label
-#: pebble/apps/system/workout/active.c:180
-msgid "PACE"
-msgstr "配速"
-
-#. / Pace Label with units
-#: pebble/apps/system/workout/active.c:183
-msgid "PACE (/MI)"
-msgstr "配速 (/MI)"
-
-#: pebble/apps/system/workout/active.c:184
-msgid "PACE (/KM)"
-msgstr "配速 (/KM)"
-
-#. / Speed Label
-#: pebble/apps/system/workout/active.c:189
-msgid "SPEED"
-msgstr "速度"
-
-#. / Speed Label with units
-#: pebble/apps/system/workout/active.c:192
-msgid "SPEED (MPH)"
-msgstr "速度 (MPH)"
-
-#: pebble/apps/system/workout/active.c:193
-msgid "SPEED (KM/H)"
-msgstr "速度 (KM/H)"
-
-#. / Distance Label with units
-#: pebble/apps/system/workout/active.c:201
-msgid "DISTANCE (MI)"
-msgstr "距離 (MI)"
-
-#: pebble/apps/system/workout/active.c:202
-msgid "DISTANCE (KM)"
-msgstr "距離 (KM)"
-
-#. / Steps Label
-#: pebble/apps/system/workout/active.c:206
-#: pebble/apps/system/workout/active.c:1190
-#: pebble/apps/system/workout/active.c:1208
-#: pebble/apps/system/workout/active.c:1233
-msgid "STEPS"
-msgstr "步"
-
-#: pebble/apps/system/workout/active.c:311
-#: pebble/apps/system/workout/active.c:368
-msgid "MI"
-msgstr "MI"
-
-#: pebble/apps/system/workout/active.c:311
-#: pebble/apps/system/workout/active.c:368
-msgid "KM"
-msgstr "KM"
-
-#: pebble/apps/system/workout/active.c:387
-msgid "MPH"
-msgstr "MPH"
-
-#: pebble/apps/system/workout/active.c:387
-msgid "KM/H"
-msgstr "KM/H"
-
-#: pebble/apps/system/workout/active.c:1058
+#: pebble/apps/system/workout/active.c:539
 msgid "COMPLETE"
 msgstr "完成"
 
-#: pebble/apps/system/workout/active.c:1061
+#: pebble/apps/system/workout/active.c:542
 msgid "END WORKOUT?"
 msgstr "要結束鍛練嗎？"
 
-#: pebble/apps/system/workout/active.c:1065
+#: pebble/apps/system/workout/active.c:546
 msgid "PAUSED"
 msgstr "已暫停"
 
-#: pebble/apps/system/workout/active.c:1119
+#: pebble/apps/system/workout/active.c:600
 msgid "AVG"
 msgstr "平均"
 
-#: pebble/apps/system/workout/active.c:1122
-#: pebble/apps/system/workout/active.c:1274
+#: pebble/apps/system/workout/active.c:603
+#: pebble/apps/system/workout/active.c:755
 #, c-format
 msgid "Z%d"
 msgstr "Z%d"
 
-#: pebble/apps/system/workout/active.c:1178
-#: pebble/apps/system/workout/active.c:1224
-#: pebble/apps/system/workout/active.c:1469
+#: pebble/apps/system/workout/active.c:659
+#: pebble/apps/system/workout/active.c:705
+#: pebble/apps/system/workout/active.c:950
 msgid "TOTAL TIME"
 msgstr "總時間"
 
-#: pebble/apps/system/workout/active.c:1178
-#: pebble/apps/system/workout/active.c:1224
+#: pebble/apps/system/workout/active.c:659
+#: pebble/apps/system/workout/active.c:705
 msgid "TIMER"
 msgstr "耗時"
 
-#: pebble/apps/system/workout/active.c:1185
+#: pebble/apps/system/workout/active.c:666
 msgid "DIST MI"
 msgstr "距離 (MI)"
 
-#: pebble/apps/system/workout/active.c:1186
+#: pebble/apps/system/workout/active.c:667
 msgid "DIST KM"
 msgstr "距離 (KM)"
 
-#: pebble/apps/system/workout/active.c:1187
-#: pebble/apps/system/workout/active.c:1220
+#: pebble/apps/system/workout/active.c:668
+#: pebble/apps/system/workout/active.c:701
 msgid "PACE /MI"
 msgstr "配速 (/MI)"
 
-#: pebble/apps/system/workout/active.c:1188
-#: pebble/apps/system/workout/active.c:1221
+#: pebble/apps/system/workout/active.c:669
+#: pebble/apps/system/workout/active.c:702
 msgid "PACE /KM"
 msgstr "配速 (/KM)"
 
-#: pebble/apps/system/workout/active.c:1192
-#: pebble/apps/system/workout/active.c:1209
-#: pebble/apps/system/workout/active.c:1234
-#: pebble/apps/system/workout/active.c:1471
+#: pebble/apps/system/workout/active.c:671
+#: pebble/apps/system/workout/active.c:689
+#: pebble/apps/system/workout/active.c:714
+msgid "STEPS"
+msgstr "步"
+
+#: pebble/apps/system/workout/active.c:673
+#: pebble/apps/system/workout/active.c:690
+#: pebble/apps/system/workout/active.c:715
+#: pebble/apps/system/workout/active.c:952
 msgid "KCAL"
 msgstr "KCAL"
 
-#: pebble/apps/system/workout/active.c:1207
-#: pebble/apps/system/workout/active.c:1232
+#: pebble/apps/system/workout/active.c:688
+#: pebble/apps/system/workout/active.c:713
 msgid "CADENCE"
 msgstr "步頻"
 
-#: pebble/apps/system/workout/active.c:1218
+#: pebble/apps/system/workout/active.c:699
 msgid "SPEED MPH"
 msgstr "速度 (MPH)"
 
-#: pebble/apps/system/workout/active.c:1219
+#: pebble/apps/system/workout/active.c:700
 msgid "SPEED KM/H"
 msgstr "速度 (KM/H)"
 
-#: pebble/apps/system/workout/active.c:1227
-#: pebble/apps/system/workout/active.c:1430
-#: pebble/apps/system/workout/active.c:1470
+#: pebble/apps/system/workout/active.c:708
+#: pebble/apps/system/workout/active.c:911
+#: pebble/apps/system/workout/active.c:951
 msgid "AVG BPM"
 msgstr "平均心跳"
 
-#: pebble/apps/system/workout/active.c:1251
+#: pebble/apps/system/workout/active.c:732
 msgid "TIME IN ZONE"
 msgstr "各區間時間"
 
-#: pebble/apps/system/workout/active.c:1399
+#: pebble/apps/system/workout/active.c:880
 msgid "LAST MINUTE"
 msgstr "最近 1 分鐘"
 
-#: pebble/apps/system/workout/active.c:1402
+#: pebble/apps/system/workout/active.c:883
 msgid "WAITING FOR HR"
 msgstr "等待心跳數據"
 
-#: pebble/apps/system/workout/active.c:1427
+#: pebble/apps/system/workout/active.c:908
 #, c-format
 msgid "ZONE %d"
 msgstr "第 %d 區"
 
-#: pebble/apps/system/workout/active.c:1430
+#: pebble/apps/system/workout/active.c:911
 msgid "MEASURING"
 msgstr "測量中"
 
@@ -2807,10 +2730,6 @@ msgstr "鍛練"
 #: pebble/apps/system/workout/countdown.c:107
 msgid "GO!"
 msgstr "開始！"
-
-#: pebble/apps/system/workout/sports.c:350
-msgid "Sports"
-msgstr "運動"
 
 #: pebble/apps/system/workout/utils.c:20
 msgid ""
@@ -4293,6 +4212,57 @@ msgstr "充電中"
 #, c-format
 msgid "Powered 'til %s"
 msgstr "電量可用到 %s"
+
+#~ msgid "DURATION"
+#~ msgstr "持續時間"
+
+#~ msgid "AVG PACE"
+#~ msgstr "平均配速"
+
+#~ msgid "AVG PACE (/MI)"
+#~ msgstr "平均配速 (/MI)"
+
+#~ msgid "AVG PACE (/KM)"
+#~ msgstr "平均配速 (/KM)"
+
+#~ msgid "PACE"
+#~ msgstr "配速"
+
+#~ msgid "PACE (/MI)"
+#~ msgstr "配速 (/MI)"
+
+#~ msgid "PACE (/KM)"
+#~ msgstr "配速 (/KM)"
+
+#~ msgid "SPEED"
+#~ msgstr "速度"
+
+#~ msgid "SPEED (MPH)"
+#~ msgstr "速度 (MPH)"
+
+#~ msgid "SPEED (KM/H)"
+#~ msgstr "速度 (KM/H)"
+
+#~ msgid "DISTANCE (MI)"
+#~ msgstr "距離 (MI)"
+
+#~ msgid "DISTANCE (KM)"
+#~ msgstr "距離 (KM)"
+
+#~ msgid "MI"
+#~ msgstr "MI"
+
+#~ msgid "KM"
+#~ msgstr "KM"
+
+#~ msgid "MPH"
+#~ msgstr "MPH"
+
+#~ msgid "KM/H"
+#~ msgstr "KM/H"
+
+#~ msgid "Sports"
+#~ msgstr "運動"
 
 #~ msgid "DEEP SLEEP"
 #~ msgstr "深度睡眠"
