@@ -736,17 +736,16 @@ msgstr "mi"
 msgid "km"
 msgstr "km"
 
-#: pebble/apps/system/health/activity_detail_card.c:61
-#: pebble/apps/system/health/sleep_detail_card.c:184
+#: pebble/apps/system/health/activity_detail_card.c:60
 msgid "30 DAY AVG"
 msgstr "30 DAY AVG"
 
-#: pebble/apps/system/health/activity_detail_card.c:88
+#: pebble/apps/system/health/activity_detail_card.c:87
 msgid "CALORIES"
 msgstr "CALORIES"
 
 #. / Distance Label
-#: pebble/apps/system/health/activity_detail_card.c:90
+#: pebble/apps/system/health/activity_detail_card.c:89
 #: pebble/apps/system/workout/active.c:198
 msgid "DISTANCE"
 msgstr "DISTANCE"
@@ -755,7 +754,7 @@ msgstr "DISTANCE"
 msgid "TOTAL"
 msgstr "TOTAAL"
 
-#: pebble/apps/system/health/detail_card.c:727
+#: pebble/apps/system/health/detail_card.c:945
 #: pebble/apps/system/weather/weather.c:158 pebble/services/clock/service.c:580
 #: pebble/services/clock/service.c:783
 msgid "Today"
@@ -852,18 +851,25 @@ msgstr "BPM"
 msgid "Enable heart rate monitoring in the mobile app"
 msgstr "Enable heart rate monitoring in the mobile app"
 
-#: pebble/apps/system/health/sleep_detail_card.c:80
-#: pebble/apps/system/health/sleep_detail_card.c:236
+#: pebble/apps/system/health/sleep_detail_card.c:191
+msgid "Awake"
+msgstr ""
+
+#: pebble/apps/system/health/sleep_detail_card.c:192
+#, fuzzy
+#| msgid "Bright"
+msgid "Light"
+msgstr "Helder"
+
+#: pebble/apps/system/health/sleep_detail_card.c:193
+msgid "Deep"
+msgstr ""
+
+#: pebble/apps/system/health/sleep_detail_card.c:289
 msgid "SLEEP SESSION"
 msgstr "SLEEP SESSION"
 
-#: pebble/apps/system/health/sleep_detail_card.c:140
-#: pebble/apps/system/health/sleep_detail_card.c:249
-msgid "DEEP SLEEP"
-msgstr "DEEP SLEEP"
-
-#: pebble/apps/system/health/sleep_detail_card.c:143
-#: pebble/apps/system/health/sleep_detail_card.c:186
+#: pebble/apps/system/health/sleep_detail_card.c:316
 msgid "30 DAY"
 msgstr "30 DAY"
 
@@ -4469,6 +4475,9 @@ msgstr "Charging"
 #, c-format
 msgid "Powered 'til %s"
 msgstr "Powered 'til %s"
+
+#~ msgid "DEEP SLEEP"
+#~ msgstr "DEEP SLEEP"
 
 #~ msgid "Send Text"
 #~ msgstr "Send Text"
