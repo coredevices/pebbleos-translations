@@ -2863,7 +2863,7 @@ msgstr ""
 #: pebble/services/activity/health_util.c:93
 #: pebble/services/activity/health_util.c:110
 #: pebble/services/clock/service.c:1004
-#: pebble/tests/unit/fakes/fake_clock.c:101
+#: pebble/tests/unit/support/fakes/fake_clock.c:101
 #, c-format
 msgid "%d"
 msgstr ""
@@ -3817,15 +3817,17 @@ msgid "Chime"
 msgstr ""
 
 #: pebble/services/clock/service.c:549 pebble/services/clock/service.c:852
-#: pebble/tests/unit/fakes/fake_clock.c:46
+#: pebble/tests/unit/support/fakes/fake_clock.c:46
 msgid "%R"
 msgstr ""
 
-#: pebble/services/clock/service.c:549 pebble/tests/unit/fakes/fake_clock.c:46
+#: pebble/services/clock/service.c:549
+#: pebble/tests/unit/support/fakes/fake_clock.c:46
 msgid "%l:%M"
 msgstr ""
 
-#: pebble/services/clock/service.c:561 pebble/tests/unit/fakes/fake_clock.c:58
+#: pebble/services/clock/service.c:561
+#: pebble/tests/unit/support/fakes/fake_clock.c:58
 #, c-format
 msgid "%p"
 msgstr ""
@@ -3951,7 +3953,7 @@ msgid "In %lu hours"
 msgstr "Om %lu timer"
 
 #: pebble/services/clock/service.c:996 pebble/services/clock/service.c:1000
-#: pebble/tests/unit/fakes/fake_clock.c:97
+#: pebble/tests/unit/support/fakes/fake_clock.c:97
 #, c-format
 msgid "%m/%d"
 msgstr ""
