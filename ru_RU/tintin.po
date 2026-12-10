@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-10 04:26+0000\n"
+"PO-Revision-Date: 2026-12-10 15:47+0000\n"
 "Last-Translator: dx3756 <dx3756@gmail.com>\n"
 "Language-Team: Russian <https://translate.repebble.com/projects/pebbleos/"
 "watch/ru/>\n"
@@ -4329,17 +4329,15 @@ msgstr "Заряда до %s"
 
 #: pebble/tests/unit/services/test_language_pack.c:115
 msgid "abcd abcd abcd abcd"
-msgstr ""
+msgstr "абвг абвг абвг абвг"
 
 #: pebble/tests/unit/services/test_language_pack.c:120
 msgid "abcd abcd abcd abcdX"
-msgstr ""
+msgstr "абвг абвг абвг абвгХ"
 
 #: pebble/tests/unit/services/test_language_pack.c:141
 #: pebble/tests/unit/services/test_language_pack.c:144
 #: pebble/tests/unit/services/test_language_pack.c:180
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Notifications"
 msgid "Enabled"
 msgstr "Включено"
@@ -4347,8 +4345,6 @@ msgstr "Включено"
 #: pebble/tests/unit/services/test_language_pack.c:142
 #: pebble/tests/unit/services/test_language_pack.c:146
 #: pebble/tests/unit/services/test_language_pack.c:183
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Quiet Time"
 msgid "Enabled"
 msgstr "Включено"
