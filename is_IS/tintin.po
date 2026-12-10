@@ -895,6 +895,23 @@ msgid ""
 msgstr ""
 
 #: pebble/apps/system/music.c:1885
+#: pebble/tests/unit/services/test_language_pack.c:73
+#: pebble/tests/unit/services/test_language_pack.c:75
+#: pebble/tests/unit/services/test_language_pack.c:77
+#: pebble/tests/unit/services/test_language_pack.c:80
+#: pebble/tests/unit/services/test_language_pack.c:96
+#: pebble/tests/unit/services/test_language_pack.c:105
+#: pebble/tests/unit/services/test_language_pack.c:112
+#: pebble/tests/unit/services/test_language_pack.c:125
+#: pebble/tests/unit/services/test_language_pack.c:130
+#: pebble/tests/unit/services/test_language_pack.c:189
+#: pebble/tests/unit/services/test_language_pack.c:206
+#: pebble/tests/unit/services/test_language_pack.c:214
+#: pebble/tests/unit/services/test_language_pack.c:223
+#: pebble/tests/unit/services/test_language_pack.c:233
+#: pebble/tests/unit/services/test_language_pack.c:241
+#: pebble/tests/unit/services/test_language_pack.c:244
+#: pebble/tests/unit/services/test_language_pack.c:263
 msgid "Music"
 msgstr ""
 
@@ -2815,6 +2832,7 @@ msgstr ""
 #: pebble/services/activity/health_util.c:93
 #: pebble/services/activity/health_util.c:110
 #: pebble/services/clock/service.c:1004
+#: pebble/tests/unit/fakes/fake_clock.c:101
 #, c-format
 msgid "%d"
 msgstr ""
@@ -3768,14 +3786,15 @@ msgid "Chime"
 msgstr ""
 
 #: pebble/services/clock/service.c:549 pebble/services/clock/service.c:852
+#: pebble/tests/unit/fakes/fake_clock.c:46
 msgid "%R"
 msgstr ""
 
-#: pebble/services/clock/service.c:549
+#: pebble/services/clock/service.c:549 pebble/tests/unit/fakes/fake_clock.c:46
 msgid "%l:%M"
 msgstr ""
 
-#: pebble/services/clock/service.c:561
+#: pebble/services/clock/service.c:561 pebble/tests/unit/fakes/fake_clock.c:58
 #, c-format
 msgid "%p"
 msgstr ""
@@ -3901,6 +3920,7 @@ msgid "In %lu hours"
 msgstr ""
 
 #: pebble/services/clock/service.c:996 pebble/services/clock/service.c:1000
+#: pebble/tests/unit/fakes/fake_clock.c:97
 #, c-format
 msgid "%m/%d"
 msgstr ""
@@ -4138,4 +4158,42 @@ msgstr ""
 #: pebble/shell/normal/battery_ui.c:381
 #, c-format
 msgid "Powered 'til %s"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:115
+msgid "abcd abcd abcd abcd"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:120
+msgid "abcd abcd abcd abcdX"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:141
+#: pebble/tests/unit/services/test_language_pack.c:144
+#: pebble/tests/unit/services/test_language_pack.c:180
+msgctxt "Notifications"
+msgid "Enabled"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:142
+#: pebble/tests/unit/services/test_language_pack.c:146
+#: pebble/tests/unit/services/test_language_pack.c:183
+msgctxt "Quiet Time"
+msgid "Enabled"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:158
+#: pebble/tests/unit/services/test_language_pack.c:168
+msgctxt "badctxt"
+msgid "Disabled"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:159
+#: pebble/tests/unit/services/test_language_pack.c:170
+msgctxt "Quiet Time"
+msgid "Disabled"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:190
+msgid "abcd"
 msgstr ""

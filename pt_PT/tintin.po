@@ -936,6 +936,23 @@ msgstr ""
 "NO TELEFONE"
 
 #: pebble/apps/system/music.c:1885
+#: pebble/tests/unit/services/test_language_pack.c:73
+#: pebble/tests/unit/services/test_language_pack.c:75
+#: pebble/tests/unit/services/test_language_pack.c:77
+#: pebble/tests/unit/services/test_language_pack.c:80
+#: pebble/tests/unit/services/test_language_pack.c:96
+#: pebble/tests/unit/services/test_language_pack.c:105
+#: pebble/tests/unit/services/test_language_pack.c:112
+#: pebble/tests/unit/services/test_language_pack.c:125
+#: pebble/tests/unit/services/test_language_pack.c:130
+#: pebble/tests/unit/services/test_language_pack.c:189
+#: pebble/tests/unit/services/test_language_pack.c:206
+#: pebble/tests/unit/services/test_language_pack.c:214
+#: pebble/tests/unit/services/test_language_pack.c:223
+#: pebble/tests/unit/services/test_language_pack.c:233
+#: pebble/tests/unit/services/test_language_pack.c:241
+#: pebble/tests/unit/services/test_language_pack.c:244
+#: pebble/tests/unit/services/test_language_pack.c:263
 msgid "Music"
 msgstr "Música"
 
@@ -3020,6 +3037,7 @@ msgstr "%d.%03d"
 #: pebble/services/activity/health_util.c:93
 #: pebble/services/activity/health_util.c:110
 #: pebble/services/clock/service.c:1004
+#: pebble/tests/unit/fakes/fake_clock.c:101
 #, c-format
 msgid "%d"
 msgstr "%d"
@@ -4065,14 +4083,15 @@ msgid "Chime"
 msgstr "Carrilhão"
 
 #: pebble/services/clock/service.c:549 pebble/services/clock/service.c:852
+#: pebble/tests/unit/fakes/fake_clock.c:46
 msgid "%R"
 msgstr "%R"
 
-#: pebble/services/clock/service.c:549
+#: pebble/services/clock/service.c:549 pebble/tests/unit/fakes/fake_clock.c:46
 msgid "%l:%M"
 msgstr "%l:%M"
 
-#: pebble/services/clock/service.c:561
+#: pebble/services/clock/service.c:561 pebble/tests/unit/fakes/fake_clock.c:58
 #, c-format
 msgid "%p"
 msgstr "%p"
@@ -4198,6 +4217,7 @@ msgid "In %lu hours"
 msgstr "Em %lu horas"
 
 #: pebble/services/clock/service.c:996 pebble/services/clock/service.c:1000
+#: pebble/tests/unit/fakes/fake_clock.c:97
 #, c-format
 msgid "%m/%d"
 msgstr "%d/%m"
@@ -4450,6 +4470,52 @@ msgstr "A carregar"
 #, c-format
 msgid "Powered 'til %s"
 msgstr "Carregado até %s"
+
+#: pebble/tests/unit/services/test_language_pack.c:115
+msgid "abcd abcd abcd abcd"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:120
+msgid "abcd abcd abcd abcdX"
+msgstr ""
+
+#: pebble/tests/unit/services/test_language_pack.c:141
+#: pebble/tests/unit/services/test_language_pack.c:144
+#: pebble/tests/unit/services/test_language_pack.c:180
+#, fuzzy
+#| msgid "Enabled"
+msgctxt "Notifications"
+msgid "Enabled"
+msgstr "Ativado"
+
+#: pebble/tests/unit/services/test_language_pack.c:142
+#: pebble/tests/unit/services/test_language_pack.c:146
+#: pebble/tests/unit/services/test_language_pack.c:183
+#, fuzzy
+#| msgid "Enabled"
+msgctxt "Quiet Time"
+msgid "Enabled"
+msgstr "Ativado"
+
+#: pebble/tests/unit/services/test_language_pack.c:158
+#: pebble/tests/unit/services/test_language_pack.c:168
+#, fuzzy
+#| msgid "Disabled"
+msgctxt "badctxt"
+msgid "Disabled"
+msgstr "Desativado"
+
+#: pebble/tests/unit/services/test_language_pack.c:159
+#: pebble/tests/unit/services/test_language_pack.c:170
+#, fuzzy
+#| msgid "Disabled"
+msgctxt "Quiet Time"
+msgid "Disabled"
+msgstr "Desativado"
+
+#: pebble/tests/unit/services/test_language_pack.c:190
+msgid "abcd"
+msgstr ""
 
 #~ msgid "DURATION"
 #~ msgstr "DURAÇÃO"
