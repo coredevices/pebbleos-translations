@@ -2057,7 +2057,7 @@ msgid "Appears on your watchface when an event is about to start."
 msgstr "予定の開始が近づくと文字盤に表示します。"
 
 #: pebble/apps/system/settings/timeline.c:297
-#: pebble/apps/system/timeline/timeline.c:1315
+#: pebble/apps/system/timeline/timeline.c:1313
 msgid "Timeline"
 msgstr "タイムライン"
 
@@ -2087,17 +2087,17 @@ msgstr "アラーム音"
 msgid "Vibrations"
 msgstr "振動"
 
-#: pebble/apps/system/timeline/timeline.c:911
+#: pebble/apps/system/timeline/timeline.c:909
 msgid "No events"
 msgstr "予定なし"
 
-#: pebble/apps/system/timeline/timeline.c:1287
+#: pebble/apps/system/timeline/timeline.c:1285
 msgid "Timeline Future"
 msgstr "今後の予定"
 
 #. / The title of Timeline Past in Quick Launch. If the translation is too long, cut out
 #. / Timeline and only translate "Past".
-#: pebble/apps/system/timeline/timeline.c:1302
+#: pebble/apps/system/timeline/timeline.c:1300
 msgid "Timeline Past"
 msgstr "過去の予定"
 
