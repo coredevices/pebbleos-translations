@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-09 15:11+0000\n"
+"PO-Revision-Date: 2026-12-10 04:26+0000\n"
 "Last-Translator: dx3756 <dx3756@gmail.com>\n"
 "Language-Team: Russian <https://translate.repebble.com/projects/pebbleos/"
 "watch/ru/>\n"
@@ -964,7 +964,7 @@ msgstr "Завершено"
 
 #: pebble/apps/system/reminders/reminder.c:65
 msgid "Postpone"
-msgstr "Отложить"
+msgstr "Отсрочить"
 
 #: pebble/apps/system/reminders/reminder.c:69
 #: pebble/services/activity/activity_insights.c:469
@@ -1282,7 +1282,7 @@ msgstr "Тускло"
 
 #: pebble/apps/system/settings/display.c:294
 msgid "DYNAMIC BACKLIGHT"
-msgstr "ДИНАМИЧ. ПОДСВ."
+msgstr "ДИНАМИЧ ПОДСВ"
 
 #: pebble/apps/system/settings/display.c:294
 #: pebble/apps/system/settings/display.c:504
@@ -1463,7 +1463,7 @@ msgstr "ЧСС в активностях"
 
 #: pebble/apps/system/settings/health.c:210
 msgid "SpO2"
-msgstr "SpO2"
+msgstr "Сатурация (SpO2)"
 
 #: pebble/apps/system/settings/notifications.c:62
 msgid "Allow All Notifications"
@@ -1913,12 +1913,12 @@ msgstr "Canada IC"
 
 #: pebble/apps/system/settings/system.c:1155
 msgid "Canada ISED"
-msgstr "Canada ISED"
+msgstr "Канада ISED"
 
 #: pebble/apps/system/settings/system.c:1169
 #: pebble/apps/system/settings/system.c:1277
 msgid "South Korea KCC"
-msgstr "South Korea KCC"
+msgstr "Южная Корея KCC"
 
 #: pebble/apps/system/settings/system.c:1383
 msgid "Do you want to shut down?"
@@ -2138,11 +2138,11 @@ msgstr "Выключить подсветку?"
 
 #: pebble/apps/system/toggle/backlight_state.c:29
 msgid "Backlight On"
-msgstr "Подсветка вкл."
+msgstr "Подсветка вкл"
 
 #: pebble/apps/system/toggle/backlight_state.c:30
 msgid "Backlight Off"
-msgstr "Подсветка выкл."
+msgstr "Подсветка выкл"
 
 #. / The Quick Launch action that toggles the backlight.
 #: pebble/apps/system/toggle/backlight_state.c:54
@@ -2161,13 +2161,17 @@ msgstr "Выключить подсветку по движению?"
 msgid ""
 "Motion\n"
 "Backlight On"
-msgstr "Подсветка по движению вкл."
+msgstr ""
+"Подсветка\n"
+"по движению вкл"
 
 #: pebble/apps/system/toggle/motion_backlight.c:27
 msgid ""
 "Motion\n"
 "Backlight Off"
-msgstr "Подсветка по движению выкл."
+msgstr ""
+"Подсветка\n"
+"по движению выкл"
 
 #. / The Quick Launch action that toggles the motion backlight.
 #: pebble/apps/system/toggle/motion_backlight.c:51
@@ -2189,11 +2193,11 @@ msgstr "Выключить Касания?"
 
 #: pebble/apps/system/toggle/touch.c:26
 msgid "Touch On"
-msgstr "Касания вкл."
+msgstr "Касания вкл"
 
 #: pebble/apps/system/toggle/touch.c:27
 msgid "Touch Off"
-msgstr "Касания выкл."
+msgstr "Касания выкл"
 
 #. / The Quick Launch action that turns the touchscreen on or off.
 #: pebble/apps/system/toggle/touch.c:51
@@ -2893,42 +2897,42 @@ msgstr "Стандарт - Высокая"
 #: pebble/include/pebble/services/vibes/vibes.def:9
 #: pebble/services/vibes/vibes.def:9
 msgid "Pulse"
-msgstr "Pulse"
+msgstr "Импульс"
 
 #: pebble/include/pebble/services/vibes/vibes.def:10
 #: pebble/services/vibes/vibes.def:10
 msgid "Nudge Nudge"
-msgstr "Nudge Nudge"
+msgstr "Тук-тук"
 
 #: pebble/include/pebble/services/vibes/vibes.def:11
 #: pebble/services/vibes/vibes.def:11
 msgid "Jackhammer"
-msgstr "Jackhammer"
+msgstr "Отбойник"
 
 #: pebble/include/pebble/services/vibes/vibes.def:15
 #: pebble/services/vibes/vibes.def:15
 msgid "Gentle"
-msgstr "Gentle"
+msgstr "Мягкий"
 
 #: pebble/include/pebble/services/vibes/vibes.def:16
 #: pebble/services/vibes/vibes.def:16
 msgid "Double Pulse Medium"
-msgstr "Double Pulse Medium"
+msgstr "Средний двойной импульс"
 
 #: pebble/include/pebble/services/vibes/vibes.def:17
 #: pebble/services/vibes/vibes.def:17
 msgid "Pebble Morse"
-msgstr "Pebble Morse"
+msgstr "Pebble Морзе"
 
 #: pebble/include/pebble/services/vibes/vibes.def:18
 #: pebble/services/vibes/vibes.def:18
 msgid "Heartbeat"
-msgstr "Heartbeat"
+msgstr "Сердцебиение"
 
 #: pebble/include/pebble/services/vibes/vibes.def:20
 #: pebble/services/vibes/vibes.def:20
 msgid "Wave"
-msgstr "Wave"
+msgstr "Волна"
 
 #: pebble/popups/alarm_popup.c:60
 #, c-format
@@ -3323,7 +3327,7 @@ msgid ""
 "outstepped YOURSELF. Mic drop."
 msgstr ""
 "Сегодня вы прошли %d шагов, что на %d%% выше обычного. Вы обошли СЕБЯ. "
-"*Роняет микрофон*"
+"*Роняет микрофон*."
 
 #: pebble/services/activity/activity_insights.c:1394
 #, c-format
@@ -3572,7 +3576,7 @@ msgid ""
 "your day 😃."
 msgstr ""
 "Отдохнули? Вы спали %dч %dм, что на %d%% выше обычного. Вперёд в новый день "
-"😃"
+"😃."
 
 #: pebble/services/activity/activity_insights.c:1567
 #, c-format
@@ -3624,7 +3628,7 @@ msgid ""
 "Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
 "you're doing 😃."
 msgstr ""
-"Доброе утро! Вы спали %dч %dм. Постоянство это ключ; продолжайте так же 😃"
+"Доброе утро! Вы спали %dч %dм. Постоянство это ключ; продолжайте так же 😃."
 
 #: pebble/services/activity/activity_insights.c:1592
 #, c-format
@@ -3900,19 +3904,19 @@ msgstr "Изменить"
 
 #: pebble/services/alarms/alarm_tones.c:187
 msgid "Reveille"
-msgstr "Reveille"
+msgstr "Пробуждение"
 
 #: pebble/services/alarms/alarm_tones.c:190
 msgid "Beacon"
-msgstr "Beacon"
+msgstr "Маяк"
 
 #: pebble/services/alarms/alarm_tones.c:193
 msgid "Bell"
-msgstr "Bell"
+msgstr "Колокол"
 
 #: pebble/services/alarms/alarm_tones.c:195
 msgid "Chime"
-msgstr "Chime"
+msgstr "Звоночек"
 
 #: pebble/services/clock/service.c:554 pebble/services/clock/service.c:857
 msgid "%R"
@@ -4025,12 +4029,12 @@ msgstr "ЧЕРЕЗ %lu МИН"
 #: pebble/services/clock/service.c:974
 #, c-format
 msgid "In %lu minute"
-msgstr "Через %lu мин."
+msgstr "Через %lu минуту"
 
 #: pebble/services/clock/service.c:976
 #, c-format
 msgid "In %lu minutes"
-msgstr "Через %lu мин."
+msgstr "Через %lu минут"
 
 #: pebble/services/clock/service.c:986
 #, c-format
