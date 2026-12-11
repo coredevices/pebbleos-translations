@@ -6,8 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
 "PO-Revision-Date: 2026-09-29 16:46+0000\n"
 "Last-Translator: Joshua Jun <jp@repebble.com>\n"
-"Language-Team: Portuguese (Portugal) <https://translate.repebble.com/"
-"projects/pebbleos/watch/pt_PT/>\n"
+"Language-Team: Portuguese (Portugal) <https://translate.repebble.com/projects/pebbleos/watch/pt_PT/>\n"
 "Language: pt_PT\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -721,12 +720,8 @@ msgid "OFF"
 msgstr "OFF"
 
 #: pebble/apps/system/alarms/alarms.c:369
-msgid ""
-"Let us wake you in your lightest sleep so you're fully refreshed! Smart "
-"Alarm wakes you up to 30min before your alarm."
-msgstr ""
-"Deixe-nos acordá-lo durante o sono mais leve para que esteja totalmente "
-"recuperado! Alarme Inteligente acorda-o até 30m antes do alarme."
+msgid "Let us wake you in your lightest sleep so you're fully refreshed! Smart Alarm wakes you up to 30min before your alarm."
+msgstr "Deixe-nos acordá-lo durante o sono mais leve para que esteja totalmente recuperado! Alarme Inteligente acorda-o até 30m antes do alarme."
 
 #: pebble/apps/system/alarms/alarms.c:509
 #: pebble/apps/system/settings/vibe_patterns.c:66
@@ -805,18 +800,12 @@ msgid "SMTWTFS"
 msgstr "DSTQQSS"
 
 #: pebble/apps/system/health/health.c:78
-msgid ""
-"Psst! Want smart tips about your activity and sleep? You can enable Insights "
-"in the mobile app."
-msgstr ""
-"Psst! Queres dicas inteligentes sobre atividade e sono? Podes ativar "
-"Insights na app móvel."
+msgid "Psst! Want smart tips about your activity and sleep? You can enable Insights in the mobile app."
+msgstr "Psst! Queres dicas inteligentes sobre atividade e sono? Podes ativar Insights na app móvel."
 
 #: pebble/apps/system/health/health.c:110
-msgid ""
-"Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
-msgstr ""
-"Siga os seus passos, sono, e mais! Ative o Pebble Health na aplicação móvel."
+msgid "Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
+msgstr "Siga os seus passos, sono, e mais! Ative o Pebble Health na aplicação móvel."
 
 #: pebble/apps/system/health/health.c:119
 msgid "Health requires the time to be synced. Please connect your phone."
@@ -1123,8 +1112,7 @@ msgid "Bluetooth"
 msgstr "Bluetooth"
 
 #: pebble/apps/system/settings/bluetooth.h:32
-msgid ""
-"Remember to also forget your Pebble's Bluetooth connection from your phone."
+msgid "Remember to also forget your Pebble's Bluetooth connection from your phone."
 msgstr "Remova também a ligação Bluetooth no telefone."
 
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
@@ -1718,10 +1706,8 @@ msgid "Quick Launch"
 msgstr "Início rápido"
 
 #: pebble/apps/system/settings/quick_launch_setup_menu.c:49
-msgid ""
-"Open favorite apps quickly with a long button press from your watchface."
-msgstr ""
-"Abre as tuas apps favoritas ao manter premido um botão a partir do visor"
+msgid "Open favorite apps quickly with a long button press from your watchface."
+msgstr "Abre as tuas apps favoritas ao manter premido um botão a partir do visor"
 
 #: pebble/apps/system/settings/quiet_time.c:106
 msgid "Quiet All Notifications"
@@ -2468,12 +2454,8 @@ msgid "Tomorrow"
 msgstr "Amanhã"
 
 #: pebble/apps/system/weather/weather.c:409
-msgid ""
-"No location information available. To see weather, add locations in your "
-"Pebble mobile app."
-msgstr ""
-"Localização indisponível. Para ver o Tempo, adicione localizações na "
-"aplicação móvel Pebble."
+msgid "No location information available. To see weather, add locations in your Pebble mobile app."
+msgstr "Localização indisponível. Para ver o Tempo, adicione localizações na aplicação móvel Pebble."
 
 #: pebble/apps/system/weather/weather.c:858
 #: pebble/services/timeline/timeline.c:931
@@ -2933,9 +2915,7 @@ msgid "GO!"
 msgstr ""
 
 #: pebble/apps/system/workout/utils.c:20
-msgid ""
-"Still sweating? Your workout is active and will be ended soon. Open the "
-"workout to keep it going."
+msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
 msgstr ""
 "Ainda a suar? O teu exercício está ativo e será concluído em breve.\n"
 "Abre a app Exercício para continuar."
@@ -3017,18 +2997,12 @@ msgid "Enable Pebble Health in the mobile app to track workouts"
 msgstr "Ativa Pebble Health na app móvel para monitorar exercícios"
 
 #: pebble/apps/system/workout/workout.c:212
-msgid ""
-"To pause a workout, double-press the pause button. This stops accidental "
-"pauses."
+msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
 msgstr ""
 
 #: pebble/apps/system/workout/workout.c:219
-msgid ""
-"Wear your watch snug and 2 fingers' width above your wrist bone for best "
-"results."
-msgstr ""
-"Usa o teu Pebble justo mas confortável dois dedos acima do osso do pulso "
-"para os melhores resultados."
+msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
+msgstr "Usa o teu Pebble justo mas confortável dois dedos acima do osso do pulso para os melhores resultados."
 
 #: pebble/apps/watch/kickstart/kickstart.c:367
 #, c-format
@@ -3143,20 +3117,12 @@ msgstr ""
 "Abrir app?"
 
 #: pebble/popups/crashed_ui.c:148
-msgid ""
-"A bug report has been captured. Please finish uploading the bug report using "
-"the Pebble phone app."
-msgstr ""
-"Foi capturado um relatório de erro. Termina o envio com a app Pebble no "
-"telefone."
+msgid "A bug report has been captured. Please finish uploading the bug report using the Pebble phone app."
+msgstr "Foi capturado um relatório de erro. Termina o envio com a app Pebble no telefone."
 
 #: pebble/popups/health_tracking_ui.c:74
-msgid ""
-"This feature requires Pebble Health to work. Enable Health in the Pebble "
-"mobile app to continue."
-msgstr ""
-"Esta funcionalidade requer a Pebble Health. Ativa-a na aplicação móvel "
-"Pebble para continuar."
+msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
+msgstr "Esta funcionalidade requer a Pebble Health. Ativa-a na aplicação móvel Pebble para continuar."
 
 #: pebble/popups/mic_banner.c:117
 #, fuzzy
@@ -3256,12 +3222,8 @@ msgid "This app uses RockyJS which is no longer supported."
 msgstr "Esta app usa RockyJS, que já não é suportado."
 
 #: pebble/services/activity/activity_insights.c:195
-msgid ""
-"How are you feeling? Have you noticed extra focus, better mood or extra "
-"energy? You have been sleeping great this week! Keep it up!"
-msgstr ""
-"Como se sente? Notou que se concentra melhor, está mais bem-disposto ou com "
-"mais energia? Tem dormido esplendidamente esta semana! Continue assim!"
+msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
+msgstr "Como se sente? Notou que se concentra melhor, está mais bem-disposto ou com mais energia? Tem dormido esplendidamente esta semana! Continue assim!"
 
 #: pebble/services/activity/activity_insights.c:197
 msgid "I feel fabulous!"
@@ -3291,12 +3253,8 @@ msgid "We'll get there!"
 msgstr "Lá chegaremos!"
 
 #: pebble/services/activity/activity_insights.c:213
-msgid ""
-"Congratulations - you're having a super active day! Activity makes you more "
-"focused and creative. How do you feel?"
-msgstr ""
-"Parabéns, está a ter um dia super ativo! A atividade aumenta a concentração "
-"e a criatividade. Como se sente?"
+msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
+msgstr "Parabéns, está a ter um dia super ativo! A atividade aumenta a concentração e a criatividade. Como se sente?"
 
 #: pebble/services/activity/activity_insights.c:215
 #: pebble/services/activity/activity_insights.c:998
@@ -3317,8 +3275,7 @@ msgstr "Resumo da Atividade"
 
 #: pebble/services/activity/activity_insights.c:256
 msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
-msgstr ""
-"Sente-se mais enérgico, mais concentrado ou otimista? Estar ativo ajuda!"
+msgstr "Sente-se mais enérgico, mais concentrado ou otimista? Estar ativo ajuda!"
 
 #: pebble/services/activity/activity_insights.c:257
 msgid "GREAT DAY TODAY"
@@ -3357,9 +3314,7 @@ msgstr "É excelente conseguir manter uma rotina de sono consistente!"
 #: pebble/services/activity/activity_insights.c:297
 #: pebble/services/activity/activity_insights.c:301
 msgid "A good night's sleep goes a long way! Try to get more hours tonight."
-msgstr ""
-"Uma boa noite de sono faz muita diferença! Tenta dormir mais umas horas hoje "
-"à noite."
+msgstr "Uma boa noite de sono faz muita diferença! Tenta dormir mais umas horas hoje à noite."
 
 #: pebble/services/activity/activity_insights.c:451
 msgid "Open App"
@@ -3469,57 +3424,33 @@ msgstr "Abrir Pin"
 
 #: pebble/services/activity/activity_insights.c:1375
 #, c-format
-msgid ""
-"Killer job! You've walked %d steps today which is %d%% above your typical. "
-"Do it again tomorrow and you'll be on top of the world!"
-msgstr ""
-"Fantástico! Deste %d passos hoje o que é %d%% acima do teu normal. Fá-lo de "
-"novo amanhã e sentir-te-ás no topo do mundo!"
+msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
+msgstr "Fantástico! Deste %d passos hoje o que é %d%% acima do teu normal. Fá-lo de novo amanhã e sentir-te-ás no topo do mundo!"
 
 #: pebble/services/activity/activity_insights.c:1378
 #, c-format
-msgid ""
-"Nice moves! You've walked %d steps today which is %d%% above your typical. "
-"Crush it again tomorrow 😀"
-msgstr ""
-"Bom ritmo! Deste %d passos hoje o que é %d%% acima do teu normal. Dá-lhe "
-"forte de novo amanhã 😀"
+msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
+msgstr "Bom ritmo! Deste %d passos hoje o que é %d%% acima do teu normal. Dá-lhe forte de novo amanhã 😀"
 
 #: pebble/services/activity/activity_insights.c:1380
 #, c-format
-msgid ""
-"Hey rockstar 🎤 You've walked %d steps today which is %d%% above your "
-"typical. Nothing can stop you!"
-msgstr ""
-"Hey rockstar 🎤 Deste %d passos hoje o que é %d%% acima do teu normal. Nada "
-"te pode parar!"
+msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
+msgstr "Hey rockstar 🎤 Deste %d passos hoje o que é %d%% acima do teu normal. Nada te pode parar!"
 
 #: pebble/services/activity/activity_insights.c:1382
 #, c-format
-msgid ""
-"We can barely keep up! You walked %d steps today which is %d%% above your "
-"typical. You're on 🔥"
-msgstr ""
-"Quase não conseguimos acompanhar! Deste %d passos hoje o que é %d%% acima do "
-"teu normal! 🔥"
+msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
+msgstr "Quase não conseguimos acompanhar! Deste %d passos hoje o que é %d%% acima do teu normal! 🔥"
 
 #: pebble/services/activity/activity_insights.c:1385
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% above your typical. You just "
-"outstepped YOURSELF. Mic drop."
-msgstr ""
-"Deste %d passos hoje o que é %d%% acima do teu normal. Ultrapassaste-te a TI "
-"PRÓPRIO!"
+msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
+msgstr "Deste %d passos hoje o que é %d%% acima do teu normal. Ultrapassaste-te a TI PRÓPRIO!"
 
 #: pebble/services/activity/activity_insights.c:1394
 #, c-format
-msgid ""
-"You walked %d steps today; keep it up! Being active is the key to feeling "
-"like a million bucks. Try to beat your typical tomorrow."
-msgstr ""
-"Deste %d passos hoje; continue assim! Estar ativo é a chave para te sentires "
-"fenomenal. Tenta bater a tua média amanhã."
+msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
+msgstr "Deste %d passos hoje; continue assim! Estar ativo é a chave para te sentires fenomenal. Tenta bater a tua média amanhã."
 
 #: pebble/services/activity/activity_insights.c:1397
 #, c-format
@@ -3528,63 +3459,37 @@ msgstr "Bom trabalho! Deste %d passos hoje, fá-lo de novo amanhã."
 
 #: pebble/services/activity/activity_insights.c:1398
 #, c-format
-msgid ""
-"Someone's on the move 👊 You walked %d steps today; keep doing what you're "
-"doing!"
-msgstr ""
-"Alguém está em movimento 👊 Deste %d passos hoje; continua o que estás a "
-"fazer!"
+msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
+msgstr "Alguém está em movimento 👊 Deste %d passos hoje; continua o que estás a fazer!"
 
 #: pebble/services/activity/activity_insights.c:1401
 #, c-format
-msgid ""
-"You keep moving, we'll keep counting! You've clocked in %d steps today. Keep "
-"it rolling, hot stuff."
-msgstr ""
-"Continua em movimento, nós continuamos a contar! Deste %d passos hoje. "
-"Continua a dar-lhe!"
+msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
+msgstr "Continua em movimento, nós continuamos a contar! Deste %d passos hoje. Continua a dar-lhe!"
 
 #: pebble/services/activity/activity_insights.c:1410
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Try to be more "
-"active tomorrow–you can do it!"
-msgstr ""
-"Deste %d passos hoje o que é %d%% abaixo do teu normal. Tenta ser mais ativo "
-"amanhã–tu consegues!"
+msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
+msgstr "Deste %d passos hoje o que é %d%% abaixo do teu normal. Tenta ser mais ativo amanhã–tu consegues!"
 
 #: pebble/services/activity/activity_insights.c:1413
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical. Being active makes you "
-"feel amaaaazing–try to get back on track tomorrow."
-msgstr ""
-"Deste %d passos o que é %d%% abaixo do teu normal. Estar ativo faz-te sentir "
-"fantááástico, tenta voltar à forma amanhã."
+msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
+msgstr "Deste %d passos o que é %d%% abaixo do teu normal. Estar ativo faz-te sentir fantááástico, tenta voltar à forma amanhã."
 
 #: pebble/services/activity/activity_insights.c:1415
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Don't worry, "
-"tomorrow is just around the corner 😀"
-msgstr ""
-"Deste %d passos hoje o que é %d%% abaixo do teu normal. Não te preocupes, "
-"amanhã é já ao virar da esquina 😀"
+msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
+msgstr "Deste %d passos hoje o que é %d%% abaixo do teu normal. Não te preocupes, amanhã é já ao virar da esquina 😀"
 
 #: pebble/services/activity/activity_insights.c:1417
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical, but don't stress. "
-"You'll crush it tomorrow 😉"
-msgstr ""
-"Deste %d passos o que é %d%% abaixo do teu normal, mas não há problema. "
-"Amanhã partes tudo 😉"
+msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
+msgstr "Deste %d passos o que é %d%% abaixo do teu normal, mas não há problema. Amanhã partes tudo 😉"
 
 #: pebble/services/activity/activity_insights.c:1424
 #, c-format
-msgid ""
-"You walked %d steps today. Don't fret, you can get back on track in no time "
-"😉"
+msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
 msgstr "Deste %d passos hoje. Não te chateies, voltas à forma não tarda nada 😉"
 
 #: pebble/services/activity/activity_insights.c:1426
@@ -3594,224 +3499,141 @@ msgstr "Deste %d passos hoje. A boa notícia é que o céu é o limite!"
 
 #: pebble/services/activity/activity_insights.c:1427
 #, c-format
-msgid ""
-"You walked %d steps today. Try to take even more steps tomorrow–show us what "
-"you're made of!"
-msgstr ""
-"Deste %d passos hoje. Tenta dar ainda mais passos amanhã – mostra-nos aquilo "
-"de que és feito!"
+msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
+msgstr "Deste %d passos hoje. Tenta dar ainda mais passos amanhã – mostra-nos aquilo de que és feito!"
 
 #. / Sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1478
 #, c-format
-msgid ""
-"Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
-"try heading to bed earlier tonight."
+msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1480
 #, c-format
-msgid ""
-"You slept for %dH %dM. Sleep fuels everything you do; let's aim for more "
-"tonight 😉"
+msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
 msgstr ""
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1488
 #, c-format
-msgid ""
-"You slept for %dH %dM. You're close! A little extra tonight goes a long way."
+msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1490
 #, fuzzy, c-format
-#| msgid ""
-#| "Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
-#| "you're doing 😃."
-msgid ""
-"Good morning! You slept for %dH %dM. Just a bit more sleep would help you "
-"feel your best."
-msgstr ""
-"Bom dia! Dormiste %dh %dm. A consistência é chave; continua a fazer o que "
-"estás a fazer 😃."
+#| msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
+msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
+msgstr "Bom dia! Dormiste %dh %dm. A consistência é chave; continua a fazer o que estás a fazer 😃."
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1498
 #, c-format
-msgid ""
-"You slept for %dH %dM. A long night can help you catch up after short ones; "
-"a steady routine is what counts."
+msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1500
 #, c-format
-msgid ""
-"Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most "
-"adults do best with 7 to 9 hours."
+msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1509
 #, c-format
-msgid ""
-"You slept for %dH %dM. That's a long night! Great for recovering, but a "
-"regular bedtime and wake time will help you feel your best."
+msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1512
 #, c-format
-msgid ""
-"You slept for %dH %dM, more than most adults need. Catching up now and then "
-"is fine; try to keep a steady routine."
+msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1521
 #, c-format
-msgid ""
-"New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
-"go get 'em 💪"
+msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1523
 #, c-format
-msgid ""
-"Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
-"early night tonight and you'll be unstoppable 👊"
+msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
 #, c-format
-msgid ""
-"Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
-"tonight 😴"
+msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1533
 #, c-format
-msgid ""
-"So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
-"you'll be golden 😃"
+msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
 #, fuzzy, c-format
-#| msgid ""
-#| "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above "
-#| "your typical. Keep it up."
-msgid ""
-"You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
-"keep that routine steady."
-msgstr ""
-"Apanhaste uns zzzs do caraças! Dormiste %dh %dm o que é %d%% acima do teu "
-"normal. Continua assim."
+#| msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
+msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
+msgstr "Apanhaste uns zzzs do caraças! Dormiste %dh %dm o que é %d%% acima do teu normal. Continua assim."
 
 #: pebble/services/activity/activity_insights.c:1543
 #, fuzzy, c-format
-#| msgid ""
-#| "Mmmm...what a night. You slept for %dH %dM which is %d%% above your "
-#| "average. That's gotta feel good!"
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, "
-"but most adults do best with 7 to 9 hours."
-msgstr ""
-"Hmmm... que noite. Dormiste %dh %dm o que é %d%% acima da tua média. Deves-"
-"te sentir bem!"
+#| msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your average. That's gotta feel good!"
+msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
+msgstr "Hmmm... que noite. Dormiste %dh %dm o que é %d%% acima da tua média. Deves-te sentir bem!"
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
 #: pebble/services/activity/activity_insights.c:1551
 #, c-format
-msgid ""
-"Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
-"bedtime and wake time keep you at your best."
+msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1553
 #, fuzzy, c-format
-#| msgid ""
-#| "That's a lot of sheep you just counted! You slept for %dH %dM which is "
-#| "%d%% above your typical. Boom shakalaka."
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM, more than "
-"most adults need. Catching up is fine; try to keep a steady routine."
-msgstr ""
-"Contaste um monte de carneiros! Dormiste %dh %dm o que é %d%% acima do teu "
-"normal."
+#| msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
+msgstr "Contaste um monte de carneiros! Dormiste %dh %dm o que é %d%% acima do teu normal."
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1564
 #, c-format
-msgid ""
-"Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle "
-"your day 😃."
-msgstr ""
-"Refrescado? Dormiste %dh %dm o que é %d%% acima do teu normal. Vai atacar o "
-"teu dia 😀."
+msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
+msgstr "Refrescado? Dormiste %dh %dm o que é %d%% acima do teu normal. Vai atacar o teu dia 😀."
 
 #: pebble/services/activity/activity_insights.c:1567
 #, c-format
-msgid ""
-"You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your "
-"typical. Keep it up."
-msgstr ""
-"Apanhaste uns zzzs do caraças! Dormiste %dh %dm o que é %d%% acima do teu "
-"normal. Continua assim."
+msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
+msgstr "Apanhaste uns zzzs do caraças! Dormiste %dh %dm o que é %d%% acima do teu normal. Continua assim."
 
 #: pebble/services/activity/activity_insights.c:1570
 #, c-format
-msgid ""
-"Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do "
-"it again tonight, sleep master."
-msgstr ""
-"Bom dia! Dormiste %dh %dm o que é %d%% acima do teu normal. Fá-lo de novo "
-"amanhã, mestre do sono."
+msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
+msgstr "Bom dia! Dormiste %dh %dm o que é %d%% acima do teu normal. Fá-lo de novo amanhã, mestre do sono."
 
 #: pebble/services/activity/activity_insights.c:1573
 #, c-format
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. "
-"That's gotta feel good!"
-msgstr ""
-"Mmmm... que noite. Dormiste %dh %dm o que é %d%% acima do teu normal. Deves-"
-"te sentir bem!"
+msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
+msgstr "Mmmm... que noite. Dormiste %dh %dm o que é %d%% acima do teu normal. Deves-te sentir bem!"
 
 #: pebble/services/activity/activity_insights.c:1576
 #, c-format
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% "
-"above your typical. Boom shakalaka."
-msgstr ""
-"Contaste um monte de carneiros! Dormiste %dh %dm o que é %d%% acima do teu "
-"normal."
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
+msgstr "Contaste um monte de carneiros! Dormiste %dh %dm o que é %d%% acima do teu normal."
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1586
 #, c-format
-msgid ""
-"Good mornin’. You slept for %dH %dM. Every good day begins with a solid "
-"night’s sleep...kinda like that one 😉 Keep it up!"
-msgstr ""
-"Bom dia. Dormiste %dh %dm. Todos os bons dias começam com uma noite de sono "
-"sólida... Como esta 😉 Continua assim!"
+msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
+msgstr "Bom dia. Dormiste %dh %dm. Todos os bons dias começam com uma noite de sono sólida... Como esta 😉 Continua assim!"
 
 #: pebble/services/activity/activity_insights.c:1589
 #, c-format
-msgid ""
-"Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
-"you're doing 😃."
-msgstr ""
-"Bom dia! Dormiste %dh %dm. A consistência é chave; continua a fazer o que "
-"estás a fazer 😃."
+msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
+msgstr "Bom dia! Dormiste %dh %dm. A consistência é chave; continua a fazer o que estás a fazer 😃."
 
 #: pebble/services/activity/activity_insights.c:1592
 #, c-format
-msgid ""
-"You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly "
-"ritual. You deserve it."
-msgstr ""
-"Estás a dormir que nem um campeão! Dormiste %dh %dm. Torna isto num ritual "
-"diário. Tu mereces."
+msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
+msgstr "Estás a dormir que nem um campeão! Dormiste %dh %dm. Torna isto num ritual diário. Tu mereces."
 
 #: pebble/services/activity/activity_insights.c:1594
 #, c-format
@@ -3821,66 +3643,38 @@ msgstr "Tudo bem? Dormiste %dh %dm. Nada te pode parar agora 👊"
 #. / Sleep notification on wake up, slept below their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1603
 #, c-format
-msgid ""
-"Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try "
-"to get more tonight!"
-msgstr ""
-"Hey dorminhoco. Dormiste %dh %dm o que é %d%% abaixo do teu normal. Tenta "
-"dormir mais hoje à noite!"
+msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
+msgstr "Hey dorminhoco. Dormiste %dh %dm o que é %d%% abaixo do teu normal. Tenta dormir mais hoje à noite!"
 
 #: pebble/services/activity/activity_insights.c:1606
 #, c-format
-msgid ""
-"Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is "
-"important for everything you do-try getting more shut eye tonight!"
-msgstr ""
-"Sonolento? Dormiste %dh %dm o que é %d%% abaixo do teu normal. Dormir é "
-"importante para tudo o que fazes-tenta dormir mais hoje à noite!"
+msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
+msgstr "Sonolento? Dormiste %dh %dm o que é %d%% abaixo do teu normal. Dormir é importante para tudo o que fazes-tenta dormir mais hoje à noite!"
 
 #: pebble/services/activity/activity_insights.c:1609
 #, c-format
-msgid ""
-"It's a new day! You slept for %dH %dM which is %d%% below your typical. It's "
-"not your best, but there's always tonight."
-msgstr ""
-"É um novo dia! Dormiste %dh %dm o que é %d%% abaixo do teu normal. Não foi a "
-"tua melhor noite, mas há sempre amanhã!"
+msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
+msgstr "É um novo dia! Dormiste %dh %dm o que é %d%% abaixo do teu normal. Não foi a tua melhor noite, mas há sempre amanhã!"
 
 #: pebble/services/activity/activity_insights.c:1612
 #, c-format
-msgid ""
-"Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go "
-"crush your day and then get back in bed 😉"
-msgstr ""
-"Booooom dia! Dormiste %dh %dm o que é %d%% abaixo do teu normal. Vai demolir "
-"este dia e depois volta para a cama 😉"
+msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
+msgstr "Booooom dia! Dormiste %dh %dm o que é %d%% abaixo do teu normal. Vai demolir este dia e depois volta para a cama 😉"
 
 #: pebble/services/activity/activity_insights.c:1619
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. Sleep is vital for "
-"all your great ideas–how 'bout getting more tonight?"
-msgstr ""
-"Dormiste %dh %dm o que é %d%% abaixo do teu normal. O sono é fundamental "
-"para todas as grandes ideias–que tal dormires mais hoje à noite?"
+msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
+msgstr "Dormiste %dh %dm o que é %d%% abaixo do teu normal. O sono é fundamental para todas as grandes ideias–que tal dormires mais hoje à noite?"
 
 #: pebble/services/activity/activity_insights.c:1621
 #, c-format
-msgid ""
-"You only slept for %dH %dM which is %d%% below your typical. We know you're "
-"busy, but try getting more tonight. We believe in you 😉"
-msgstr ""
-"Dormiste só %dh %dm o que é %d%%  abaixo do teu normal. Sabemos que tens "
-"muito para fazer, mas tenta dormir mais hoje à noite. Acreditamos em ti 😉"
+msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
+msgstr "Dormiste só %dh %dm o que é %d%%  abaixo do teu normal. Sabemos que tens muito para fazer, mas tenta dormir mais hoje à noite. Acreditamos em ti 😉"
 
 #: pebble/services/activity/activity_insights.c:1623
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. We know stuff "
-"happens; take another crack at it tonight."
-msgstr ""
-"Dormiste %dh %dm o que é %d%% abaixo do teu normal. Sabemos que isto "
-"acontece; tenta de novo hoje à noite."
+msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
+msgstr "Dormiste %dh %dm o que é %d%% abaixo do teu normal. Sabemos que isto acontece; tenta de novo hoje à noite."
 
 #: pebble/services/activity/activity_insights.c:1710
 #, c-format
@@ -4302,25 +4096,16 @@ msgid "iPhone Notifications Blocked"
 msgstr "Notificações ON"
 
 #: pebble/services/notifications/ancs/ancs_notifications.c:443
-msgid ""
-"Your iPhone is not sharing notifications with this watch. On your iPhone, "
-"open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share "
-"System Notifications."
+msgid "Your iPhone is not sharing notifications with this watch. On your iPhone, open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share System Notifications."
 msgstr ""
 
 #: pebble/services/notifications/do_not_disturb.c:113
 msgid "Calendar Aware enables Quiet Time automatically during calendar events."
-msgstr ""
-"Modo Silêncio Ciente do Calendário permite o silêncio automático durante "
-"eventos no calendário"
+msgstr "Modo Silêncio Ciente do Calendário permite o silêncio automático durante eventos no calendário"
 
 #: pebble/services/notifications/do_not_disturb.c:121
-msgid ""
-"Press and hold the Back button from a notification to turn Quiet Time on or "
-"off."
-msgstr ""
-"Mantém premido o botão Trás numa notificação para ligar ou desligar o Modo "
-"Silêncio"
+msgid "Press and hold the Back button from a notification to turn Quiet Time on or off."
+msgstr "Mantém premido o botão Trás numa notificação para ligar ou desligar o Modo Silêncio"
 
 #: pebble/services/notifications/do_not_disturb_toggle.c:29
 msgid "Start Quiet Time?"
@@ -4400,12 +4185,8 @@ msgid "Intercom"
 msgstr "Intercom"
 
 #: pebble/services/timeline/timeline_actions.c:703
-msgid ""
-"Quickly dismiss all notifications by holding the Select button for 2 seconds "
-"from any incoming notification."
-msgstr ""
-"Remova rapidamente todas as notificações ao segurar o botão Select durante 2 "
-"segundos a partir de qualquer notificação."
+msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
+msgstr "Remova rapidamente todas as notificações ao segurar o botão Select durante 2 segundos a partir de qualquer notificação."
 
 #: pebble/services/timeline/timeline_actions.c:791
 msgid "Ok"
@@ -4622,12 +4403,8 @@ msgstr ""
 #~ msgid "Stop Sharing Heart Rate"
 #~ msgstr "Parar Partilha de Ritmo Cardíaco"
 
-#~ msgid ""
-#~ "Your heart rate has been shared with an app on your phone for several hours. "
-#~ "This could affect your battery. Stop sharing now?"
-#~ msgstr ""
-#~ "O teu ritmo cardíaco tem sido partilhado com uma app no teu telefone há "
-#~ "algumas horas. Isto pode afectar a bateria. Parar a partilha?"
+#~ msgid "Your heart rate has been shared with an app on your phone for several hours. This could affect your battery. Stop sharing now?"
+#~ msgstr "O teu ritmo cardíaco tem sido partilhado com uma app no teu telefone há algumas horas. Isto pode afectar a bateria. Parar a partilha?"
 
 #~ msgid "Sharing Heart Rate"
 #~ msgstr "Partilhando Ritmo Cardíaco"
@@ -4683,12 +4460,8 @@ msgstr ""
 #~ msgid "%i° / %i°"
 #~ msgstr "%i° / %i°"
 
-#~ msgid ""
-#~ "Unable to connect. Your weather data may be out of date; try checking the "
-#~ "connection on your phone."
-#~ msgstr ""
-#~ "Sem ligação. A informação de Tempo poderá estar desatualizada; verifique a "
-#~ "ligação no seu telefone."
+#~ msgid "Unable to connect. Your weather data may be out of date; try checking the connection on your phone."
+#~ msgstr "Sem ligação. A informação de Tempo poderá estar desatualizada; verifique a ligação no seu telefone."
 
 #~ msgid "Default"
 #~ msgstr "Padrão"
@@ -4705,19 +4478,11 @@ msgstr ""
 #~ msgid "Dyn BL Min Threshold"
 #~ msgstr "Limiar mín. retroil. din."
 
-#~ msgid ""
-#~ "Bluetooth on your phone is in a high power state. Please report this using "
-#~ "'Support' and reboot your phone."
-#~ msgstr ""
-#~ "O Bluetooth no telefone está em alta potência. Por favor reporte isto "
-#~ "através do link \"Suporte\" na app Pebble no telefone."
+#~ msgid "Bluetooth on your phone is in a high power state. Please report this using 'Support' and reboot your phone."
+#~ msgstr "O Bluetooth no telefone está em alta potência. Por favor reporte isto através do link \"Suporte\" na app Pebble no telefone."
 
-#~ msgid ""
-#~ "This app requires Pebble Health to work. Enable Health in the Pebble mobile "
-#~ "app to continue."
-#~ msgstr ""
-#~ "Esta aplicação requer a Pebble Health. Ative-a na aplicação móvel Pebble "
-#~ "para continuar."
+#~ msgid "This app requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
+#~ msgstr "Esta aplicação requer a Pebble Health. Ative-a na aplicação móvel Pebble para continuar."
 
 #~ msgid "Your screen may need calibration. Calibrate it now?"
 #~ msgstr "O seu ecrã pode necessitar de calibragem. Deseja calibrá-lo agora?"
@@ -4804,35 +4569,20 @@ msgstr ""
 #~ msgid "Back Button"
 #~ msgstr "Botão Traseiro"
 
-#~ msgid ""
-#~ "The core dump was created successfully. Please create a support request as "
-#~ "usual."
-#~ msgstr ""
-#~ "Relatório de memória criado com sucesso. Crie um pedido de suporte "
-#~ "normalmente."
+#~ msgid "The core dump was created successfully. Please create a support request as usual."
+#~ msgstr "Relatório de memória criado com sucesso. Crie um pedido de suporte normalmente."
 
 #~ msgid "Did your Pebble reset?"
 #~ msgstr "O seu Pebble reiniciou?"
 
-#~ msgid ""
-#~ "Wanna know more about you? Track your activity and sleep with Pebble Health."
-#~ msgstr ""
-#~ "Queres saber mais sobre ti? Monitoriza a tua atividade e sono com Pebble "
-#~ "Health."
+#~ msgid "Wanna know more about you? Track your activity and sleep with Pebble Health."
+#~ msgstr "Queres saber mais sobre ti? Monitoriza a tua atividade e sono com Pebble Health."
 
-#~ msgid ""
-#~ "You like sleep, don't you? Get fun stats on your sleep and start waking up "
-#~ "less groggy with Pebble Health."
-#~ msgstr ""
-#~ "Gostas de dormir, não gostas? Vê estatísticas giras sobre o teu sono e "
-#~ "começa a acordar menos sonolento com Pebble Health."
+#~ msgid "You like sleep, don't you? Get fun stats on your sleep and start waking up less groggy with Pebble Health."
+#~ msgstr "Gostas de dormir, não gostas? Vê estatísticas giras sobre o teu sono e começa a acordar menos sonolento com Pebble Health."
 
-#~ msgid ""
-#~ "Wish you could get daily updates on your activity and sleep progress? You "
-#~ "can! Check out your stats with Pebble Health."
-#~ msgstr ""
-#~ "Gostavas de receber atualizações diárias sobre o progresso da tua atividade "
-#~ "e sono? Então podes! Vê as tuas estatísticas com o Pebble Health."
+#~ msgid "Wish you could get daily updates on your activity and sleep progress? You can! Check out your stats with Pebble Health."
+#~ msgstr "Gostavas de receber atualizações diárias sobre o progresso da tua atividade e sono? Então podes! Vê as tuas estatísticas com o Pebble Health."
 
 #~ msgid "%a %b %e %H:%M:%S %Z %Y"
 #~ msgstr "%a %b %e %H:%M:%S %Z %A"
@@ -5181,12 +4931,8 @@ msgstr ""
 #~ msgid "Long press %s from any watchface to open %s."
 #~ msgstr "Manter premido %s do visor para abrir %s."
 
-#~ msgid ""
-#~ "The core dump was created automatically. Please create a support request as "
-#~ "usual."
-#~ msgstr ""
-#~ "Relatório de memória foi criado automaticamente. Crie um pedido de suporte "
-#~ "habitual."
+#~ msgid "The core dump was created automatically. Please create a support request as usual."
+#~ msgstr "Relatório de memória foi criado automaticamente. Crie um pedido de suporte habitual."
 
 #~ msgid "12 hour format"
 #~ msgstr "Formato 12 h."
@@ -5257,26 +5003,14 @@ msgstr ""
 #~ msgid "%b %e, %Y"
 #~ msgstr "%b %e, %Y"
 
-#~ msgid ""
-#~ "Timeline Aware Quiet Time enables automatic Quiet Times during calendar "
-#~ "events"
-#~ msgstr ""
-#~ "Modo Silêncio Ciente da Linha Temporal permite o silêncio autom. durante "
-#~ "eventos no calendário"
+#~ msgid "Timeline Aware Quiet Time enables automatic Quiet Times during calendar events"
+#~ msgstr "Modo Silêncio Ciente da Linha Temporal permite o silêncio autom. durante eventos no calendário"
 
-#~ msgid ""
-#~ "Did you know you can toggle Quiet Time by holding the Back button from a "
-#~ "notification or the watchface?"
-#~ msgstr ""
-#~ "Sabia que pode ativar o Modo Silêncio ao manter premido o botão Voltar em "
-#~ "qualquer notificação ou visor?"
+#~ msgid "Did you know you can toggle Quiet Time by holding the Back button from a notification or the watchface?"
+#~ msgstr "Sabia que pode ativar o Modo Silêncio ao manter premido o botão Voltar em qualquer notificação ou visor?"
 
-#~ msgid ""
-#~ "Press and hold the Back button from the watchface or a notification to turn "
-#~ "Quiet Time on or off."
-#~ msgstr ""
-#~ "Mantenha premido o botão Voltar de qualquer visor ou notificação para ativar/"
-#~ "desativar o Modo Silêncio."
+#~ msgid "Press and hold the Back button from the watchface or a notification to turn Quiet Time on or off."
+#~ msgstr "Mantenha premido o botão Voltar de qualquer visor ou notificação para ativar/desativar o Modo Silêncio."
 
 #~ msgid "TEXT SIZE"
 #~ msgstr "TAMANHO TEXTO"
@@ -5305,12 +5039,8 @@ msgstr ""
 #~ msgid "You had a good night, feel the energy!"
 #~ msgstr "Teve uma boa noite de sono. Sinta a energia!"
 
-#~ msgid ""
-#~ "Try to watch what you eat today, as being tired can cause added sugar "
-#~ "craving."
-#~ msgstr ""
-#~ "Preste atenção à sua alimentação hoje. O cansaço pode causar desejo "
-#~ "acrescido de açúcar."
+#~ msgid "Try to watch what you eat today, as being tired can cause added sugar craving."
+#~ msgstr "Preste atenção à sua alimentação hoje. O cansaço pode causar desejo acrescido de açúcar."
 
 #~ msgid "ON AVERAGE"
 #~ msgstr "NA MÉDIA"
@@ -5321,8 +5051,7 @@ msgstr ""
 #~ msgid "Pebble Health tracks your steps and sleep, have you checked it out?"
 #~ msgstr "A Pebble Health regista os seus passos e o seu sono. Já experimentou?"
 
-#~ msgid ""
-#~ "A good night's sleep makes for a more productive day. Have you seen progress?"
+#~ msgid "A good night's sleep makes for a more productive day. Have you seen progress?"
 #~ msgstr "Uma boa noite de sono torna o dia mais produtivo. Notou progressos?"
 
 #~ msgid "Are you enjoying Pebble Health and it's insights?"
@@ -5373,8 +5102,7 @@ msgstr ""
 #~ msgid "Pebble Health tracks your steps and sleep... check it out!"
 #~ msgstr "A Pebble Saúde monitoriza os teus passos e sono... Dá uma olhada!"
 
-#~ msgid ""
-#~ "A good night's sleep makes for a more productive day. How are you doing?"
+#~ msgid "A good night's sleep makes for a more productive day. How are you doing?"
 #~ msgstr "Uma boa noite de sono propicia um dia mais produtivo. Como te sentes?"
 
 #~ msgid "Are you enjoying Pebble Health and Insights?"
@@ -5427,9 +5155,7 @@ msgstr ""
 #~ msgstr "Bom dia! Veja como dormiu a noite passada"
 
 #~ msgid "Great %d minute walk! You're making strides towards a healthier life."
-#~ msgstr ""
-#~ "Bom passeio de %d minutos! Está a progredir em direcção a uma vida mais "
-#~ "saudável."
+#~ msgstr "Bom passeio de %d minutos! Está a progredir em direcção a uma vida mais saudável."
 
 #~ msgid "What a run! See how this measures against your week."
 #~ msgstr "Que corrida! Veja como ela se enquadra na sua semana."
@@ -5469,11 +5195,8 @@ msgstr ""
 #~ msgid "%d Min walk"
 #~ msgstr "Passeio de %d Min"
 
-#~ msgid ""
-#~ "You've walked %d steps so far today! Check out your daily activity progress."
-#~ msgstr ""
-#~ "Até agora deu %d passos hoje! Dê uma olhada ao seu progresso diário de "
-#~ "atividade."
+#~ msgid "You've walked %d steps so far today! Check out your daily activity progress."
+#~ msgstr "Até agora deu %d passos hoje! Dê uma olhada ao seu progresso diário de atividade."
 
 #~ msgid "%d.%d Miles"
 #~ msgstr "%d.%d Milhas"
@@ -5488,12 +5211,8 @@ msgstr ""
 #~ msgid "Regular Alarm"
 #~ msgstr "Alarme Normal"
 
-#~ msgid ""
-#~ "New and improved Health Graphs are now on your phone! Find them in the "
-#~ "Pebble app under the health tab."
-#~ msgstr ""
-#~ "Gráficos de saúde novos e melhorados estão agora no seu telefone! Descubra-"
-#~ "os no separador Health da aplicação móvel."
+#~ msgid "New and improved Health Graphs are now on your phone! Find them in the Pebble app under the health tab."
+#~ msgstr "Gráficos de saúde novos e melhorados estão agora no seu telefone! Descubra-os no separador Health da aplicação móvel."
 
 #~ msgid "You had a good night! Feel the energy "
 #~ msgstr "Teve uma boa noite! Sinta a energia :)"
@@ -5504,290 +5223,131 @@ msgstr ""
 #~ msgid "%d.%d km"
 #~ msgstr "%d.%d km"
 
-#~ msgid ""
-#~ "Killer job! You've walked %d steps today which is %d%% above your average. "
-#~ "Try to do it again tomorrow, champ."
-#~ msgstr ""
-#~ "Espetacular! Deste %d passos hoje o que te coloca %d%% acima da tua média. "
-#~ "Repete o feito amanhã!"
+#~ msgid "Killer job! You've walked %d steps today which is %d%% above your average. Try to do it again tomorrow, champ."
+#~ msgstr "Espetacular! Deste %d passos hoje o que te coloca %d%% acima da tua média. Repete o feito amanhã!"
 
-#~ msgid ""
-#~ "Nice moves! You've walked %d steps today which is %d%% above your average. "
-#~ "Give yourself a pat on the back and crush it again tomorrow."
-#~ msgstr ""
-#~ "Fenomenal! Deste %d passos hoje o que te coloca %d%% acima da tua média. Dá "
-#~ "uma palmada nas tuas costas e demole esta meta de novo amanhã."
+#~ msgid "Nice moves! You've walked %d steps today which is %d%% above your average. Give yourself a pat on the back and crush it again tomorrow."
+#~ msgstr "Fenomenal! Deste %d passos hoje o que te coloca %d%% acima da tua média. Dá uma palmada nas tuas costas e demole esta meta de novo amanhã."
 
-#~ msgid ""
-#~ "Good job! You're being consistent with your activity. You walked %d steps "
-#~ "today–do it again tomorrow."
-#~ msgstr ""
-#~ "Bom trabalho! Estás a ser consistente na tua atividade. Hoje deste %d "
-#~ "passos - fá-lo de novo amanhã."
+#~ msgid "Good job! You're being consistent with your activity. You walked %d steps today–do it again tomorrow."
+#~ msgstr "Bom trabalho! Estás a ser consistente na tua atividade. Hoje deste %d passos - fá-lo de novo amanhã."
 
-#~ msgid ""
-#~ "Hey you. You walked %d steps today which is %d%% below your average. Try to "
-#~ "be more active tomorrow, you can do it!"
-#~ msgstr ""
-#~ "Hey. Deste %d passos hoje o que te coloca %d%% abaixo da tua média. Tenta "
-#~ "ser mais ativo amanhã, tu consegues!"
+#~ msgid "Hey you. You walked %d steps today which is %d%% below your average. Try to be more active tomorrow, you can do it!"
+#~ msgstr "Hey. Deste %d passos hoje o que te coloca %d%% abaixo da tua média. Tenta ser mais ativo amanhã, tu consegues!"
 
-#~ msgid ""
-#~ "Today wasn't your most active day. You walked %d steps today which is %d%% "
-#~ "below your average. Being active makes you feel amaaaazing–try to get back "
-#~ "on track tomorrow."
-#~ msgstr ""
-#~ "Hoje não foi o teu dia mais ativo. Deste %d passos o que te coloca %d%% "
-#~ "abaixo da tua média. Estar ativo faz-te sentir fabuloso - tenta voltar à "
-#~ "rotina amanhã."
+#~ msgid "Today wasn't your most active day. You walked %d steps today which is %d%% below your average. Being active makes you feel amaaaazing–try to get back on track tomorrow."
+#~ msgstr "Hoje não foi o teu dia mais ativo. Deste %d passos o que te coloca %d%% abaixo da tua média. Estar ativo faz-te sentir fabuloso - tenta voltar à rotina amanhã."
 
-#~ msgid ""
-#~ "Refreshed? You slept for %dH %dM which is %+d%% compared to your average. Go "
-#~ "tackle your day "
-#~ msgstr ""
-#~ "Recuperado? Dormiste %dh %dm o que corresponde a %+d%% da tua média. Força "
-#~ "para este dia :)"
+#~ msgid "Refreshed? You slept for %dH %dM which is %+d%% compared to your average. Go tackle your day "
+#~ msgstr "Recuperado? Dormiste %dh %dm o que corresponde a %+d%% da tua média. Força para este dia :)"
 
-#~ msgid ""
-#~ "You caught some killer zzz’s! You slept for %dH %dM which is %+d%% compared "
-#~ "to your average. Keep it up!"
-#~ msgstr ""
-#~ "Contaste montes de carneiros! Dormiste %dh %dm o que corresponde a %+d%% da "
-#~ "tua média. Continua assim!"
+#~ msgid "You caught some killer zzz’s! You slept for %dH %dM which is %+d%% compared to your average. Keep it up!"
+#~ msgstr "Contaste montes de carneiros! Dormiste %dh %dm o que corresponde a %+d%% da tua média. Continua assim!"
 
-#~ msgid ""
-#~ "Good mornin’. Way to keep it consistent! You slept for %dH %dM. Every day "
-#~ "begins with sleep. Keep it strong "
-#~ msgstr ""
-#~ "Bom dia. Bela consistência! Dormiste %dh %dm. Bons dias começam com bom "
-#~ "sono. Continua forte!"
+#~ msgid "Good mornin’. Way to keep it consistent! You slept for %dH %dM. Every day begins with sleep. Keep it strong "
+#~ msgstr "Bom dia. Bela consistência! Dormiste %dh %dm. Bons dias começam com bom sono. Continua forte!"
 
 #~ msgid "Good morning’! You slept for %dH %dM. Consistency is key; keep it up "
 #~ msgstr "Bom dia! Dormiste %dh %dm. Consistência é essential; continua assim :)"
 
-#~ msgid ""
-#~ "Hey sleepy head. You got less sleep than usual. You slept for %dH %dM which "
-#~ "is %+d%% compared to your average. Try to get more tonight!"
-#~ msgstr ""
-#~ "Hey. Dormiste menos do que o costume. Dormiste %dh %dm o que corresponde a "
-#~ "%+d%% da tua média. Tenta dormir mais hoje à noite!"
+#~ msgid "Hey sleepy head. You got less sleep than usual. You slept for %dH %dM which is %+d%% compared to your average. Try to get more tonight!"
+#~ msgstr "Hey. Dormiste menos do que o costume. Dormiste %dh %dm o que corresponde a %+d%% da tua média. Tenta dormir mais hoje à noite!"
 
-#~ msgid ""
-#~ "Groggy? You slept for %dH %dM which is %+d%% compared to your average. Sleep "
-#~ "is important for everything you do, so try getting more shut eye tonight!"
-#~ msgstr ""
-#~ "Sonolento? Dormiste %dh %dm o que corresponde a %+d%% da tua média. Dormir é "
-#~ "importante para tudo o que fazes, portanto tenta dormir um pouco mais hoje!"
+#~ msgid "Groggy? You slept for %dH %dM which is %+d%% compared to your average. Sleep is important for everything you do, so try getting more shut eye tonight!"
+#~ msgstr "Sonolento? Dormiste %dh %dm o que corresponde a %+d%% da tua média. Dormir é importante para tudo o que fazes, portanto tenta dormir um pouco mais hoje!"
 
-#~ msgid ""
-#~ "Hey lighting bolt, you just a ran for %d minutes at a %d minutes per %s "
-#~ "pace. You keep this up and there'll be nothing you can’t do!"
-#~ msgstr ""
-#~ "Hey relâmpago, acabaste de correr durante %d minutos a um ritmo de %d "
-#~ "minutos por %s. Continua assim e não haverá quem te pare!"
+#~ msgid "Hey lighting bolt, you just a ran for %d minutes at a %d minutes per %s pace. You keep this up and there'll be nothing you can’t do!"
+#~ msgstr "Hey relâmpago, acabaste de correr durante %d minutos a um ritmo de %d minutos por %s. Continua assim e não haverá quem te pare!"
 
 #~ msgid "mile"
 #~ msgstr "milha"
 
-#~ msgid ""
-#~ "Didn’t that walk feel good? You walked for %d minutes and burned %d "
-#~ "calories. You’re a walking machine!"
-#~ msgstr ""
-#~ "O passeio soube bem? Caminhaste %d minutos e queimaste %d calorias. Que "
-#~ "máquina de caminhar!"
+#~ msgid "Didn’t that walk feel good? You walked for %d minutes and burned %d calories. You’re a walking machine!"
+#~ msgstr "O passeio soube bem? Caminhaste %d minutos e queimaste %d calorias. Que máquina de caminhar!"
 
-#~ msgid ""
-#~ "Stuck inside today? You walked %d steps which is %d%% below your average. "
-#~ "Being active makes you feel amaaaazing–try to get back on track tomorrow."
-#~ msgstr ""
-#~ "Preso em casa hoje? Deste %d passos o que é %d%% abaixo da tua média. Estar "
-#~ "ativo faz-te sentir fantástico, tenta regressar à rotina amanhã."
+#~ msgid "Stuck inside today? You walked %d steps which is %d%% below your average. Being active makes you feel amaaaazing–try to get back on track tomorrow."
+#~ msgstr "Preso em casa hoje? Deste %d passos o que é %d%% abaixo da tua média. Estar ativo faz-te sentir fantástico, tenta regressar à rotina amanhã."
 
-#~ msgid ""
-#~ "Refreshed? You slept for %dH %dM which is %d%% above your average. Go tackle "
-#~ "your day 😃."
-#~ msgstr ""
-#~ "Refrescado? Dormiste %dh %dm o que é %d%% acima da tua média. Vai atacar o "
-#~ "teu dia 😃."
+#~ msgid "Refreshed? You slept for %dH %dM which is %d%% above your average. Go tackle your day 😃."
+#~ msgstr "Refrescado? Dormiste %dh %dm o que é %d%% acima da tua média. Vai atacar o teu dia 😃."
 
-#~ msgid ""
-#~ "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your "
-#~ "average. Keep it up."
-#~ msgstr ""
-#~ "Contaste montes de carneiros! Dormiste %dh %dm o que é %d%% acima da tua "
-#~ "média. Continua assim!"
+#~ msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your average. Keep it up."
+#~ msgstr "Contaste montes de carneiros! Dormiste %dh %dm o que é %d%% acima da tua média. Continua assim!"
 
-#~ msgid ""
-#~ "Good mornin’. You slept for %dH %dM. Way to keep it consistent! Every day "
-#~ "begins with sleep. Keep it strong 😃."
-#~ msgstr ""
-#~ "Bom dia. Bela consistência! Dormiste %dh %dm. Bons dias começam com bom "
-#~ "sono. Continua forte 😃."
+#~ msgid "Good mornin’. You slept for %dH %dM. Way to keep it consistent! Every day begins with sleep. Keep it strong 😃."
+#~ msgstr "Bom dia. Bela consistência! Dormiste %dh %dm. Bons dias começam com bom sono. Continua forte 😃."
 
-#~ msgid ""
-#~ "Hey sleepy head. You slept for %dH %dM which is %d%% below your average. Try "
-#~ "to get more tonight!"
-#~ msgstr ""
-#~ "Hey. Dormiste %dh %dm o que é %d%% abaixo da tua média. Tenta dormir mais "
-#~ "hoje à noite!"
+#~ msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your average. Try to get more tonight!"
+#~ msgstr "Hey. Dormiste %dh %dm o que é %d%% abaixo da tua média. Tenta dormir mais hoje à noite!"
 
-#~ msgid ""
-#~ "Groggy? You slept for %dH %dM which is %d%% below your average. Sleep is "
-#~ "important for everything you do-try getting more shut eye tonight!"
-#~ msgstr ""
-#~ "Sonolento? Dormiste %dh %dm o que é %d%% abaixo da tua média. Dormir é "
-#~ "importante para tudo o que fazes, portanto tenta dormir um pouco mais hoje!"
+#~ msgid "Groggy? You slept for %dH %dM which is %d%% below your average. Sleep is important for everything you do-try getting more shut eye tonight!"
+#~ msgstr "Sonolento? Dormiste %dh %dm o que é %d%% abaixo da tua média. Dormir é importante para tudo o que fazes, portanto tenta dormir um pouco mais hoje!"
 
-#~ msgid ""
-#~ "Hey lightning bolt, you just ran for %d minutes at a %d minutes per %s pace. "
-#~ "You keep this up and there'll be nothing you can’t do!"
-#~ msgstr ""
-#~ "Hey relâmpago, correste %d minutos a um ritmo de %d minutos por %s. Continua "
-#~ "assim e não haverá nada que não consigas fazer!"
+#~ msgid "Hey lightning bolt, you just ran for %d minutes at a %d minutes per %s pace. You keep this up and there'll be nothing you can’t do!"
+#~ msgstr "Hey relâmpago, correste %d minutos a um ritmo de %d minutos por %s. Continua assim e não haverá nada que não consigas fazer!"
 
 #~ msgid "%i° %s"
 #~ msgstr "%i° %s"
 
-#~ msgid ""
-#~ "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your "
-#~ "average. Nothing can stop you!"
-#~ msgstr ""
-#~ "Olá rockstar 🎤 Deste %d passos hoje o que é %d%% acima da tua média. Nada "
-#~ "te pode parar!"
+#~ msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your average. Nothing can stop you!"
+#~ msgstr "Olá rockstar 🎤 Deste %d passos hoje o que é %d%% acima da tua média. Nada te pode parar!"
 
-#~ msgid ""
-#~ "We can barely keep up! You walked %d steps today which is %d%% above your "
-#~ "average. You're on 🔥"
-#~ msgstr ""
-#~ "Quase não conseguimos acompanhar! Deste %d passos hoje o que é %d%% acima da "
-#~ "tua média! Estás em grande!"
+#~ msgid "We can barely keep up! You walked %d steps today which is %d%% above your average. You're on 🔥"
+#~ msgstr "Quase não conseguimos acompanhar! Deste %d passos hoje o que é %d%% acima da tua média! Estás em grande!"
 
-#~ msgid ""
-#~ "In the battle of you vs. you, YOU are the winner. You walked %d steps today "
-#~ "which is %d%% above your average. Mic drop."
-#~ msgstr ""
-#~ "Na luta de tu vs tu, TU és o vencedor. Deste %d passos hoje o que é %d%% "
-#~ "acima da tua média."
+#~ msgid "In the battle of you vs. you, YOU are the winner. You walked %d steps today which is %d%% above your average. Mic drop."
+#~ msgstr "Na luta de tu vs tu, TU és o vencedor. Deste %d passos hoje o que é %d%% acima da tua média."
 
-#~ msgid ""
-#~ "You walked %d steps today which is %d%% below your average. But hey, "
-#~ "everyone deserves a break. There's always tomorrow 😃"
-#~ msgstr ""
-#~ "Deste %d passos hoje o que é %d%% abaixo da tua média. Mas pronto, todos "
-#~ "merecemos um descanso! Há sempre amanhã 😃"
+#~ msgid "You walked %d steps today which is %d%% below your average. But hey, everyone deserves a break. There's always tomorrow 😃"
+#~ msgstr "Deste %d passos hoje o que é %d%% abaixo da tua média. Mas pronto, todos merecemos um descanso! Há sempre amanhã 😃"
 
-#~ msgid ""
-#~ "You walked %d steps which is %d%% below your average, but don't stress. "
-#~ "You'll crush it tomorrow 😉"
-#~ msgstr ""
-#~ "Deste %d passos o que é %d%% abaixo da tua média, mas não te preocupes. "
-#~ "Amanhã dás cabo disto tudo 😉"
+#~ msgid "You walked %d steps which is %d%% below your average, but don't stress. You'll crush it tomorrow 😉"
+#~ msgstr "Deste %d passos o que é %d%% abaixo da tua média, mas não te preocupes. Amanhã dás cabo disto tudo 😉"
 
-#~ msgid ""
-#~ "Not having the best day? We get it. You walked %d steps today. Don't fret; "
-#~ "you can get back on track in no time 😃"
-#~ msgstr ""
-#~ "Não estás a ter o melhor dia? A gente percebe. Deste %d passos hoje. Não te "
-#~ "chateies; não tarda nada voltas à forma 😃"
+#~ msgid "Not having the best day? We get it. You walked %d steps today. Don't fret; you can get back on track in no time 😃"
+#~ msgstr "Não estás a ter o melhor dia? A gente percebe. Deste %d passos hoje. Não te chateies; não tarda nada voltas à forma 😃"
 
-#~ msgid ""
-#~ "Hey bud. You only walked %d steps today but everyone deserves a rest. Good "
-#~ "news is the sky's the limit!"
-#~ msgstr ""
-#~ "Olá. Só deste %d passos hoje, mas todos merecemos um descanso. Por outro "
-#~ "lado, o céu é o limite!"
+#~ msgid "Hey bud. You only walked %d steps today but everyone deserves a rest. Good news is the sky's the limit!"
+#~ msgstr "Olá. Só deste %d passos hoje, mas todos merecemos um descanso. Por outro lado, o céu é o limite!"
 
-#~ msgid ""
-#~ "Having a sitting day? We can tell 😃 –you only walked %d steps today. It's "
-#~ "not your most active, but get pumped to beat your average tomorrow!"
-#~ msgstr ""
-#~ "Dia de sentar? A gente sabe 😃 só deste %d passos hoje. Não é o teu dia mais "
-#~ "ativo, mas prepara-te para bater a tua média amanhã!"
+#~ msgid "Having a sitting day? We can tell 😃 –you only walked %d steps today. It's not your most active, but get pumped to beat your average tomorrow!"
+#~ msgstr "Dia de sentar? A gente sabe 😃 só deste %d passos hoje. Não é o teu dia mais ativo, mas prepara-te para bater a tua média amanhã!"
 
-#~ msgid ""
-#~ "Rise and shine! You slept for %dH %dM which is %d%% above your average. Do "
-#~ "it again tonight, sleep master."
-#~ msgstr ""
-#~ "Ora bom dia! Dormiste %dh %dm o que é %d%% acima da tua média. Fá-lo de novo "
-#~ "hoje à noite, mestre do sono."
+#~ msgid "Rise and shine! You slept for %dH %dM which is %d%% above your average. Do it again tonight, sleep master."
+#~ msgstr "Ora bom dia! Dormiste %dh %dm o que é %d%% acima da tua média. Fá-lo de novo hoje à noite, mestre do sono."
 
-#~ msgid ""
-#~ "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% "
-#~ "above your average. Boom shakalaka."
-#~ msgstr ""
-#~ "Ena, tantos carneiros! Dormiste %dh %dm o que é %d%% acima da tua média."
+#~ msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your average. Boom shakalaka."
+#~ msgstr "Ena, tantos carneiros! Dormiste %dh %dm o que é %d%% acima da tua média."
 
-#~ msgid ""
-#~ "It's a new day! You slept for %dH %dM which is %d%% below your average. It's "
-#~ "not your best, but there's always tonight."
-#~ msgstr ""
-#~ "É um novo dia! Dormiste %dh %dm o que é %d%% abaixo da tua média. Não é o "
-#~ "teu melhor, mas esta noite redimes-te."
+#~ msgid "It's a new day! You slept for %dH %dM which is %d%% below your average. It's not your best, but there's always tonight."
+#~ msgstr "É um novo dia! Dormiste %dh %dm o que é %d%% abaixo da tua média. Não é o teu melhor, mas esta noite redimes-te."
 
-#~ msgid ""
-#~ "Goooood morning! You slept for %dH %dM which is %d%% below your average. Go "
-#~ "crush your day and then get back in bed 😉"
-#~ msgstr ""
-#~ "Boooom dia! Dormiste %dh %dm o que é %d%% abaixo da tua média. Vai dominar "
-#~ "este dia e depois volta para a cama 😉"
+#~ msgid "Goooood morning! You slept for %dH %dM which is %d%% below your average. Go crush your day and then get back in bed 😉"
+#~ msgstr "Boooom dia! Dormiste %dh %dm o que é %d%% abaixo da tua média. Vai dominar este dia e depois volta para a cama 😉"
 
-#~ msgid ""
-#~ "Feeling tired? You only slept for %dH %dM which is %d%% below your average. "
-#~ "Sleep is vital for all your great ideas – how 'bout getting more tonight?"
-#~ msgstr ""
-#~ "Cansado? Só dormiste %dh %dm o que é %d%% abaixo da tua média. O sono é "
-#~ "vital para tudo o que fazes, que tal dormires um pouco mais hoje à noite?"
+#~ msgid "Feeling tired? You only slept for %dH %dM which is %d%% below your average. Sleep is vital for all your great ideas – how 'bout getting more tonight?"
+#~ msgstr "Cansado? Só dormiste %dh %dm o que é %d%% abaixo da tua média. O sono é vital para tudo o que fazes, que tal dormires um pouco mais hoje à noite?"
 
-#~ msgid ""
-#~ "You only slept for %dH %dM which is %d%% below your average. We know you're "
-#~ "busy, but try getting more tonight. We believe in you 😉"
-#~ msgstr ""
-#~ "Só dormiste %dh %dm o que é %d%% abaixo da tua média. A gente sabe que estás "
-#~ "ocupado, mas tenta dormir mais hoje. Nós acreditamos em ti 😉"
+#~ msgid "You only slept for %dH %dM which is %d%% below your average. We know you're busy, but try getting more tonight. We believe in you 😉"
+#~ msgstr "Só dormiste %dh %dm o que é %d%% abaixo da tua média. A gente sabe que estás ocupado, mas tenta dormir mais hoje. Nós acreditamos em ti 😉"
 
-#~ msgid ""
-#~ "Looks like you didn't get enough sleep, pal 😟 You only slept for %dH %dM "
-#~ "which is %d%% below your average. We know stuff happens. Take another crack "
-#~ "at it tonight."
-#~ msgstr ""
-#~ "Parece que não dormiste o suficiente 😟 só dormiste %dh %dm o que é %d%% "
-#~ "abaixo da tua média. A gente sabe que isto acontece. Tenta outra vez hoje à "
-#~ "noite."
+#~ msgid "Looks like you didn't get enough sleep, pal 😟 You only slept for %dH %dM which is %d%% below your average. We know stuff happens. Take another crack at it tonight."
+#~ msgstr "Parece que não dormiste o suficiente 😟 só dormiste %dh %dm o que é %d%% abaixo da tua média. A gente sabe que isto acontece. Tenta outra vez hoje à noite."
 
-#~ msgid ""
-#~ "Hey lightning bolt, you just ran for %d minutes at a %d:%02d per %s pace. "
-#~ "You keep this up and there'll be nothing you can’t do!"
-#~ msgstr ""
-#~ "Olá relâmpago, correste %d minutos a um ritmo de %d:%02d por %s. Continua "
-#~ "assim e não haverá nada que não possas fazer!"
+#~ msgid "Hey lightning bolt, you just ran for %d minutes at a %d:%02d per %s pace. You keep this up and there'll be nothing you can’t do!"
+#~ msgstr "Olá relâmpago, correste %d minutos a um ritmo de %d:%02d por %s. Continua assim e não haverá nada que não possas fazer!"
 
-#~ msgid ""
-#~ "Feelin' hot? Cause you're on 🔥! You just ran for %d minutes at a %d:%02d "
-#~ "per %s pace."
-#~ msgstr ""
-#~ "Sentes-te grande! Estás em grande! Correste %d minutos a um ritmo de %d:%02d "
-#~ "por %s."
+#~ msgid "Feelin' hot? Cause you're on 🔥! You just ran for %d minutes at a %d:%02d per %s pace."
+#~ msgstr "Sentes-te grande! Estás em grande! Correste %d minutos a um ritmo de %d:%02d por %s."
 
-#~ msgid ""
-#~ "Hey speedster, you just ran for %d minutes at a %d:%02d per %s pace. Keep "
-#~ "showing us what you're made of 👊"
-#~ msgstr ""
-#~ "Olá carro de corrida, correste %d minutos a um ritmo de %d:%02d por %s. "
-#~ "Continua a mostrar-nos aquilo de que és feito 👊"
+#~ msgid "Hey speedster, you just ran for %d minutes at a %d:%02d per %s pace. Keep showing us what you're made of 👊"
+#~ msgstr "Olá carro de corrida, correste %d minutos a um ritmo de %d:%02d por %s. Continua a mostrar-nos aquilo de que és feito 👊"
 
-#~ msgid ""
-#~ "You got the moves! You walked for %d minutes and burned %d calories. We're "
-#~ "super impressed; keep it up 😃"
-#~ msgstr ""
-#~ "Tens genica! Andaste durante %d minutos e queimaste %d calorias. Estamos "
-#~ "impressionados; continua assim 😃"
+#~ msgid "You got the moves! You walked for %d minutes and burned %d calories. We're super impressed; keep it up 😃"
+#~ msgstr "Tens genica! Andaste durante %d minutos e queimaste %d calorias. Estamos impressionados; continua assim 😃"
 
-#~ msgid ""
-#~ "Enjoying the great outdoors? You walked for %d minutes and burned %d "
-#~ "calories. Way to keep moving!"
-#~ msgstr ""
-#~ "A aproveitar o ar livre? Andaste %d minutos e queimaste %d calorias. Bom "
-#~ "trabalho!"
+#~ msgid "Enjoying the great outdoors? You walked for %d minutes and burned %d calories. Way to keep moving!"
+#~ msgstr "A aproveitar o ar livre? Andaste %d minutos e queimaste %d calorias. Bom trabalho!"
 
 #~ msgid ""
 #~ "TYPICAL %s\n"

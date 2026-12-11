@@ -6,8 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2026-08-26 22:44+0200\n"
 "PO-Revision-Date: 2026-11-30 17:46+0000\n"
 "Last-Translator: Hans Henrik Juhl <hans@kopula.dk>\n"
-"Language-Team: Danish <https://translate.repebble.com/projects/pebbleos/"
-"watch/da/>\n"
+"Language-Team: Danish <https://translate.repebble.com/projects/pebbleos/watch/da/>\n"
 "Language: da_DK\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -698,12 +697,8 @@ msgid "OFF"
 msgstr "FRA"
 
 #: pebble/apps/system/alarms/alarms.c:369
-msgid ""
-"Let us wake you in your lightest sleep so you're fully refreshed! Smart "
-"Alarm wakes you up to 30min before your alarm."
-msgstr ""
-"Lad det intelligente vækkeur vække dig når du sover lettest, så du vågner "
-"helt udhvilet. Det ringer op til en halv time før du skal op."
+msgid "Let us wake you in your lightest sleep so you're fully refreshed! Smart Alarm wakes you up to 30min before your alarm."
+msgstr "Lad det intelligente vækkeur vække dig når du sover lettest, så du vågner helt udhvilet. Det ringer op til en halv time før du skal op."
 
 #: pebble/apps/system/alarms/alarms.c:509
 #: pebble/apps/system/settings/vibe_patterns.c:66
@@ -782,23 +777,16 @@ msgid "SMTWTFS"
 msgstr "MTOTLFS"
 
 #: pebble/apps/system/health/health.c:78
-msgid ""
-"Psst! Want smart tips about your activity and sleep? You can enable Insights "
-"in the mobile app."
-msgstr ""
-"Psst! Kunne du tænke dig gode råd om din aktivitet og søvn? Du kan slå "
-"funktionen »Indsigt« til i mobilappen."
+msgid "Psst! Want smart tips about your activity and sleep? You can enable Insights in the mobile app."
+msgstr "Psst! Kunne du tænke dig gode råd om din aktivitet og søvn? Du kan slå funktionen »Indsigt« til i mobilappen."
 
 #: pebble/apps/system/health/health.c:110
-msgid ""
-"Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
+msgid "Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
 msgstr "Spor dine skridt, søvn og mere! Aktivér Pebble Health i mobilappen."
 
 #: pebble/apps/system/health/health.c:119
 msgid "Health requires the time to be synced. Please connect your phone."
-msgstr ""
-"Velvære-funktionen kræver, at tiden bliver synkroniseret. Forbind til din "
-"telefon."
+msgstr "Velvære-funktionen kræver, at tiden bliver synkroniseret. Forbind til din telefon."
 
 #: pebble/apps/system/health/health.c:186
 #: pebble/apps/system/settings/health.c:303
@@ -1099,8 +1087,7 @@ msgid "Bluetooth"
 msgstr "Bluetooth"
 
 #: pebble/apps/system/settings/bluetooth.h:32
-msgid ""
-"Remember to also forget your Pebble's Bluetooth connection from your phone."
+msgid "Remember to also forget your Pebble's Bluetooth connection from your phone."
 msgstr "Husk også at glemme din Pebbles Bluetooth-forbindelse på din telefon."
 
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
@@ -1680,11 +1667,8 @@ msgid "Quick Launch"
 msgstr "Hurtigstart"
 
 #: pebble/apps/system/settings/quick_launch_setup_menu.c:49
-msgid ""
-"Open favorite apps quickly with a long button press from your watchface."
-msgstr ""
-"Åbn dine yndlingsapps hurtigt ved at holde en knap nede direkte fra "
-"urvisningen."
+msgid "Open favorite apps quickly with a long button press from your watchface."
+msgstr "Åbn dine yndlingsapps hurtigt ved at holde en knap nede direkte fra urvisningen."
 
 #: pebble/apps/system/settings/quiet_time.c:106
 msgid "Quiet All Notifications"
@@ -2389,12 +2373,8 @@ msgid "Tomorrow"
 msgstr "I morgen"
 
 #: pebble/apps/system/weather/weather.c:409
-msgid ""
-"No location information available. To see weather, add locations in your "
-"Pebble mobile app."
-msgstr ""
-"Ingen placeringsoplysninger tilgængelige. Tilføj placeringer i Pebble-appen "
-"på din mobil for at se vejret."
+msgid "No location information available. To see weather, add locations in your Pebble mobile app."
+msgstr "Ingen placeringsoplysninger tilgængelige. Tilføj placeringer i Pebble-appen på din mobil for at se vejret."
 
 #: pebble/apps/system/weather/weather.c:858
 #: pebble/services/timeline/timeline.c:931
@@ -2767,12 +2747,8 @@ msgid "GO!"
 msgstr "START!"
 
 #: pebble/apps/system/workout/utils.c:20
-msgid ""
-"Still sweating? Your workout is active and will be ended soon. Open the "
-"workout to keep it going."
-msgstr ""
-"Pibler sveden stadig? Din træningsregistrering er aktiv og stopper snart "
-"automatisk. Åbn træningen, hvis du vil fortsætte."
+msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
+msgstr "Pibler sveden stadig? Din træningsregistrering er aktiv og stopper snart automatisk. Åbn træningen, hvis du vil fortsætte."
 
 #: pebble/apps/system/workout/utils.c:32
 #: pebble/services/activity/activity_insights.c:1281
@@ -2844,27 +2820,19 @@ msgstr ""
 
 #: pebble/apps/system/workout/workout.c:194
 msgid "Workout requires the time to be synced. Please connect your phone."
-msgstr ""
-"Træning kræver at klokkeslættet bliver synkroniseret. Forbind til din "
-"telefon."
+msgstr "Træning kræver at klokkeslættet bliver synkroniseret. Forbind til din telefon."
 
 #: pebble/apps/system/workout/workout.c:203
 msgid "Enable Pebble Health in the mobile app to track workouts"
 msgstr "Slå Pebble Health til i mobilappen for at spore træning"
 
 #: pebble/apps/system/workout/workout.c:212
-msgid ""
-"To pause a workout, double-press the pause button. This stops accidental "
-"pauses."
+msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
 msgstr ""
 
 #: pebble/apps/system/workout/workout.c:219
-msgid ""
-"Wear your watch snug and 2 fingers' width above your wrist bone for best "
-"results."
-msgstr ""
-"Bær dit ur tætsiddende og to fingres bredde over dit håndled for det bedste "
-"resultat."
+msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
+msgstr "Bær dit ur tætsiddende og to fingres bredde over dit håndled for det bedste resultat."
 
 #: pebble/apps/watch/kickstart/kickstart.c:367
 #, c-format
@@ -2979,20 +2947,12 @@ msgstr ""
 "Åbn app?"
 
 #: pebble/popups/crashed_ui.c:148
-msgid ""
-"A bug report has been captured. Please finish uploading the bug report using "
-"the Pebble phone app."
-msgstr ""
-"En fejlrapport er blevet oprettet. Afslut upload af fejlrapporten i Pebble-"
-"appen på din telefon."
+msgid "A bug report has been captured. Please finish uploading the bug report using the Pebble phone app."
+msgstr "En fejlrapport er blevet oprettet. Afslut upload af fejlrapporten i Pebble-appen på din telefon."
 
 #: pebble/popups/health_tracking_ui.c:74
-msgid ""
-"This feature requires Pebble Health to work. Enable Health in the Pebble "
-"mobile app to continue."
-msgstr ""
-"Denne funktion kræver Pebble Health for at fungere. Aktivér Health i Pebble-"
-"appen på mobilen for at fortsætte."
+msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
+msgstr "Denne funktion kræver Pebble Health for at fungere. Aktivér Health i Pebble-appen på mobilen for at fortsætte."
 
 #: pebble/popups/mic_banner.c:117
 msgid "Listening..."
@@ -3095,12 +3055,8 @@ msgid "This app uses RockyJS which is no longer supported."
 msgstr "Denne app bruger RockyJS, hvilket ikke længere understøttes."
 
 #: pebble/services/activity/activity_insights.c:195
-msgid ""
-"How are you feeling? Have you noticed extra focus, better mood or extra "
-"energy? You have been sleeping great this week! Keep it up!"
-msgstr ""
-"Hvordan går det? Kan du mærke at du har mere overskud, bedre humør eller "
-"ekstra energi? Du har sovet rigtigt godt i denne uge. Hold fast i det."
+msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
+msgstr "Hvordan går det? Kan du mærke at du har mere overskud, bedre humør eller ekstra energi? Du har sovet rigtigt godt i denne uge. Hold fast i det."
 
 #: pebble/services/activity/activity_insights.c:197
 msgid "I feel fabulous!"
@@ -3130,12 +3086,8 @@ msgid "We'll get there!"
 msgstr "Vi skal nok nå det!"
 
 #: pebble/services/activity/activity_insights.c:213
-msgid ""
-"Congratulations - you're having a super active day! Activity makes you more "
-"focused and creative. How do you feel?"
-msgstr ""
-"Hurra! Der er gang i dig i dag! Motion giver dig mere overskud og spæder til "
-"de kreative safter. Hvordan har du det?"
+msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
+msgstr "Hurra! Der er gang i dig i dag! Motion giver dig mere overskud og spæder til de kreative safter. Hvordan har du det?"
 
 #: pebble/services/activity/activity_insights.c:215
 #: pebble/services/activity/activity_insights.c:998
@@ -3156,9 +3108,7 @@ msgstr "Aktivitetsoversigt"
 
 #: pebble/services/activity/activity_insights.c:256
 msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
-msgstr ""
-"Mere frisk i hovedet og klar på dagen? Det gør en verden til forskel at få "
-"rørt sig."
+msgstr "Mere frisk i hovedet og klar på dagen? Det gør en verden til forskel at få rørt sig."
 
 #: pebble/services/activity/activity_insights.c:257
 msgid "GREAT DAY TODAY"
@@ -3175,8 +3125,7 @@ msgstr "LIGE EFTER BOGEN!"
 #: pebble/services/activity/activity_insights.c:266
 #: pebble/services/activity/activity_insights.c:271
 msgid "Resting is fine, but try to recover and step it up tomorrow!"
-msgstr ""
-"Hvile er fint, men prøv at lade kroppen komme sig og giv den gas i morgen!"
+msgstr "Hvile er fint, men prøv at lade kroppen komme sig og giv den gas i morgen!"
 
 #: pebble/services/activity/activity_insights.c:267
 #: pebble/services/activity/activity_insights.c:272
@@ -3198,8 +3147,7 @@ msgstr "Det er godt, at du holder en regelmæssig døgnrytme."
 #: pebble/services/activity/activity_insights.c:297
 #: pebble/services/activity/activity_insights.c:301
 msgid "A good night's sleep goes a long way! Try to get more hours tonight."
-msgstr ""
-"Man kommer langt med en god nats søvn. Prøv at få sovet flere timer i nat."
+msgstr "Man kommer langt med en god nats søvn. Prøv at få sovet flere timer i nat."
 
 #: pebble/services/activity/activity_insights.c:451
 msgid "Open App"
@@ -3251,8 +3199,7 @@ msgstr ""
 
 #: pebble/services/activity/activity_insights.c:912
 msgid "Short night! Try going to bed a little earlier tonight."
-msgstr ""
-"Det blev da til en ret kort nat! Prøv at komme lidt tidligere i seng i nat."
+msgstr "Det blev da til en ret kort nat! Prøv at komme lidt tidligere i seng i nat."
 
 #: pebble/services/activity/activity_insights.c:916
 msgid "So close! A few more zzz's tonight and you're golden 😃"
@@ -3260,21 +3207,15 @@ msgstr ""
 
 #: pebble/services/activity/activity_insights.c:917
 msgid "Almost there! A little more sleep tonight would help."
-msgstr ""
-"En smule for lidt søvn i denne omgang. Det vil være gavnligt at få lidt mere "
-"søvn i nat."
+msgstr "En smule for lidt søvn i denne omgang. Det vil være gavnligt at få lidt mere søvn i nat."
 
 #: pebble/services/activity/activity_insights.c:923
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
-msgstr ""
-"En god lang nat, hvor du fik hentet noget af det tabte. Det er dog bedst, "
-"hvis du kan få dig en fast rutine."
+msgstr "En god lang nat, hvor du fik hentet noget af det tabte. Det er dog bedst, hvis du kan få dig en fast rutine."
 
 #: pebble/services/activity/activity_insights.c:925
 msgid "A long night! Great for catching up; a steady routine helps most."
-msgstr ""
-"En god lang nat, hvor du fik hentet noget af det tabte. Det er dog bedst, "
-"hvis du kan få dig en fast rutine."
+msgstr "En god lang nat, hvor du fik hentet noget af det tabte. Det er dog bedst, hvis du kan få dig en fast rutine."
 
 #: pebble/services/activity/activity_insights.c:958
 msgid "Nap Time"
@@ -3317,438 +3258,255 @@ msgstr "Åbn hændelse"
 
 #: pebble/services/activity/activity_insights.c:1375
 #, c-format
-msgid ""
-"Killer job! You've walked %d steps today which is %d%% above your typical. "
-"Do it again tomorrow and you'll be on top of the world!"
-msgstr ""
-"Fremragende. Du har gået %d skridt i dag, hvilket er %d%% mere end du "
-"plejer. Gør det igen i morgen, og du vil føle dig som dyrenes konge!"
+msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
+msgstr "Fremragende. Du har gået %d skridt i dag, hvilket er %d%% mere end du plejer. Gør det igen i morgen, og du vil føle dig som dyrenes konge!"
 
 #: pebble/services/activity/activity_insights.c:1378
 #, c-format
-msgid ""
-"Nice moves! You've walked %d steps today which is %d%% above your typical. "
-"Crush it again tomorrow 😀"
-msgstr ""
-"Flot klaret. Du har gået %d skridt i dag, og det er %d%% mere end du plejer. "
-"Du skal ikke høre ét ondt ord herfra, hvis du gør det samme i morgen. 😀"
+msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
+msgstr "Flot klaret. Du har gået %d skridt i dag, og det er %d%% mere end du plejer. Du skal ikke høre ét ondt ord herfra, hvis du gør det samme i morgen. 😀"
 
 #: pebble/services/activity/activity_insights.c:1380
 #, c-format
-msgid ""
-"Hey rockstar 🎤 You've walked %d steps today which is %d%% above your "
-"typical. Nothing can stop you!"
-msgstr ""
-"Det går da meget godt med det der gåen rundt. Du har gået %d skridt i dag, "
-"hvilket er %d%% mere end du plejer. Ik' så ringe..."
+msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
+msgstr "Det går da meget godt med det der gåen rundt. Du har gået %d skridt i dag, hvilket er %d%% mere end du plejer. Ik' så ringe..."
 
 #: pebble/services/activity/activity_insights.c:1382
 #, c-format
-msgid ""
-"We can barely keep up! You walked %d steps today which is %d%% above your "
-"typical. You're on 🔥"
-msgstr ""
-"Jeg kan knap nok følge med! Du har gået %d skridt i dag, hvilket er %d%% "
-"mere end du plejer. Du har 🔥 i rumpetten"
+msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
+msgstr "Jeg kan knap nok følge med! Du har gået %d skridt i dag, hvilket er %d%% mere end du plejer. Du har 🔥 i rumpetten"
 
 #: pebble/services/activity/activity_insights.c:1385
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% above your typical. You just "
-"outstepped YOURSELF. Mic drop."
-msgstr ""
-"Du har gået %d skridt i dag, hvilket er %d%% flere end du plejer. Du har "
-"overgået dig selv i dag. Slet ikke dumt."
+msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
+msgstr "Du har gået %d skridt i dag, hvilket er %d%% flere end du plejer. Du har overgået dig selv i dag. Slet ikke dumt."
 
 #: pebble/services/activity/activity_insights.c:1394
 #, c-format
-msgid ""
-"You walked %d steps today; keep it up! Being active is the key to feeling "
-"like a million bucks. Try to beat your typical tomorrow."
-msgstr ""
-"Du har gået %d skridt i dag – godt gået. At være aktiv giver mere overskud i "
-"hverdagen. Prøv at gøre det endnu bedre i morgen."
+msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
+msgstr "Du har gået %d skridt i dag – godt gået. At være aktiv giver mere overskud i hverdagen. Prøv at gøre det endnu bedre i morgen."
 
 #: pebble/services/activity/activity_insights.c:1397
 #, c-format
 msgid "Good job! You walked %d steps today–do it again tomorrow."
-msgstr ""
-"Godt gået! Du har gået %d skridt i dag. Sådan gør du bare igen i morgen."
+msgstr "Godt gået! Du har gået %d skridt i dag. Sådan gør du bare igen i morgen."
 
 #: pebble/services/activity/activity_insights.c:1398
 #, c-format
-msgid ""
-"Someone's on the move 👊 You walked %d steps today; keep doing what you're "
-"doing!"
-msgstr ""
-"Du rigtigt nok på farten 👊 Du har gået %d skridt i dag. Fortsæt det gode "
-"arbejde!"
+msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
+msgstr "Du rigtigt nok på farten 👊 Du har gået %d skridt i dag. Fortsæt det gode arbejde!"
 
 #: pebble/services/activity/activity_insights.c:1401
 #, c-format
-msgid ""
-"You keep moving, we'll keep counting! You've clocked in %d steps today. Keep "
-"it rolling, hot stuff."
-msgstr ""
-"Bliv ved med at bevæge dig, så tæller jeg bare videre! Du har gået %d skridt "
-"i dag, og formen er i top."
+msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
+msgstr "Bliv ved med at bevæge dig, så tæller jeg bare videre! Du har gået %d skridt i dag, og formen er i top."
 
 #: pebble/services/activity/activity_insights.c:1410
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Try to be more "
-"active tomorrow–you can do it!"
-msgstr ""
-"Du har gået %d skridt i dag, hvilket er %d%% mindre end du plejer. Prøv at "
-"være mere aktiv i morgen – jeg hepper på dig!"
+msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
+msgstr "Du har gået %d skridt i dag, hvilket er %d%% mindre end du plejer. Prøv at være mere aktiv i morgen – jeg hepper på dig!"
 
 #: pebble/services/activity/activity_insights.c:1413
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical. Being active makes you "
-"feel amaaaazing–try to get back on track tomorrow."
-msgstr ""
-"Du har gået %d skridt, hvilket er %d%% færre end du plejer. Man bliver så "
-"glad i låget når man er aktiv. Prøv at komme tilbage på sporet i morgen."
+msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
+msgstr "Du har gået %d skridt, hvilket er %d%% færre end du plejer. Man bliver så glad i låget når man er aktiv. Prøv at komme tilbage på sporet i morgen."
 
 #: pebble/services/activity/activity_insights.c:1415
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Don't worry, "
-"tomorrow is just around the corner 😀"
-msgstr ""
-"Du har gået %d skridt i dag, hvilket er %d%% færre end du plejer. Pyt med "
-"det. I morgen er der atter en dag 😀"
+msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
+msgstr "Du har gået %d skridt i dag, hvilket er %d%% færre end du plejer. Pyt med det. I morgen er der atter en dag 😀"
 
 #: pebble/services/activity/activity_insights.c:1417
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical, but don't stress. "
-"You'll crush it tomorrow 😉"
-msgstr ""
-"Du har gået %d skridt, hvilket er %d%% færre end du plejer, men lad være med "
-"at stresse. Du giver den bare gas i morgen 😉"
+msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
+msgstr "Du har gået %d skridt, hvilket er %d%% færre end du plejer, men lad være med at stresse. Du giver den bare gas i morgen 😉"
 
 #: pebble/services/activity/activity_insights.c:1424
 #, c-format
-msgid ""
-"You walked %d steps today. Don't fret, you can get back on track in no time "
-"😉"
-msgstr ""
-"Du har gået %d skridt i dag. Men bare rolig, du kan hurtigt komme tilbage på "
-"sporet 😉"
+msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
+msgstr "Du har gået %d skridt i dag. Men bare rolig, du kan hurtigt komme tilbage på sporet 😉"
 
 #: pebble/services/activity/activity_insights.c:1426
 #, c-format
 msgid "You walked %d steps today. Good news is the sky's the limit!"
-msgstr ""
-"Det blev til %d skridt i dag, så det... I det mindste kan det da kun gå "
-"fremad herfra. 😉"
+msgstr "Det blev til %d skridt i dag, så det... I det mindste kan det da kun gå fremad herfra. 😉"
 
 #: pebble/services/activity/activity_insights.c:1427
 #, c-format
-msgid ""
-"You walked %d steps today. Try to take even more steps tomorrow–show us what "
-"you're made of!"
-msgstr ""
-"Du har gået %d skridt i dag. Se om du kan nå endnu højere op i morgen. Jeg "
-"tror på dig."
+msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
+msgstr "Du har gået %d skridt i dag. Se om du kan nå endnu højere op i morgen. Jeg tror på dig."
 
 #. / Sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1478
 #, c-format
-msgid ""
-"Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
-"try heading to bed earlier tonight."
-msgstr ""
-"Det blev en kort nat. Du sov i %dt og %dm. De fleste voksne behøver mindst 7 "
-"timers søvn, så prøv at komme lidt tidligere i seng i aften."
+msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
+msgstr "Det blev en kort nat. Du sov i %dt og %dm. De fleste voksne behøver mindst 7 timers søvn, så prøv at komme lidt tidligere i seng i aften."
 
 #: pebble/services/activity/activity_insights.c:1480
 #, c-format
-msgid ""
-"You slept for %dH %dM. Sleep fuels everything you do; let's aim for more "
-"tonight 😉"
-msgstr ""
-"Du fik sovet %dt og %dm. Søvn er vigtigt for at du kan fungere om dagen. "
-"Prøv at gå lidt tidligere i seng i aften. 😉"
+msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
+msgstr "Du fik sovet %dt og %dm. Søvn er vigtigt for at du kan fungere om dagen. Prøv at gå lidt tidligere i seng i aften. 😉"
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1488
 #, c-format
-msgid ""
-"You slept for %dH %dM. You're close! A little extra tonight goes a long way."
-msgstr ""
-"Du fik sovet %dt og %dm. Det er lidt i underkanten. Du bør prøve at få lidt "
-"mere søvn i nat."
+msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
+msgstr "Du fik sovet %dt og %dm. Det er lidt i underkanten. Du bør prøve at få lidt mere søvn i nat."
 
 #: pebble/services/activity/activity_insights.c:1490
 #, c-format
-msgid ""
-"Good morning! You slept for %dH %dM. Just a bit more sleep would help you "
-"feel your best."
-msgstr ""
-"Godmorgen! Du har sovet i %dt og %dm. En my mere ville være helt optimalt."
+msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
+msgstr "Godmorgen! Du har sovet i %dt og %dm. En my mere ville være helt optimalt."
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1498
 #, c-format
-msgid ""
-"You slept for %dH %dM. A long night can help you catch up after short ones; "
-"a steady routine is what counts."
-msgstr ""
-"Du har sovet %dt og %dm. En lang nat kan afhjælpe de korte, men kun til en "
-"vis grænse. Det der batter er regelmæssighed."
+msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
+msgstr "Du har sovet %dt og %dm. En lang nat kan afhjælpe de korte, men kun til en vis grænse. Det der batter er regelmæssighed."
 
 #: pebble/services/activity/activity_insights.c:1500
 #, c-format
-msgid ""
-"Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most "
-"adults do best with 7 to 9 hours."
-msgstr ""
-"Har du sovet godt? Du sov i %dt og %dm. Lidt ekstra søvn kan være godt en "
-"gang imellem, men de fleste voksne har bedst af 7 til 9 timer."
+msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
+msgstr "Har du sovet godt? Du sov i %dt og %dm. Lidt ekstra søvn kan være godt en gang imellem, men de fleste voksne har bedst af 7 til 9 timer."
 
 #: pebble/services/activity/activity_insights.c:1509
 #, c-format
-msgid ""
-"You slept for %dH %dM. That's a long night! Great for recovering, but a "
-"regular bedtime and wake time will help you feel your best."
-msgstr ""
-"Du har sovet i %dt og %dm. Det er måske lige lovligt meget. Fint en gang "
-"imellem, men det er bedst at gå i seng og stå op på faste tidspunkter."
+msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
+msgstr "Du har sovet i %dt og %dm. Det er måske lige lovligt meget. Fint en gang imellem, men det er bedst at gå i seng og stå op på faste tidspunkter."
 
 #: pebble/services/activity/activity_insights.c:1512
 #, c-format
-msgid ""
-"You slept for %dH %dM, more than most adults need. Catching up now and then "
-"is fine; try to keep a steady routine."
-msgstr ""
-"Du har sovet %dt og %dm. Det er noget mere end de fleste voksne behøver. Der "
-"er grænser for, hvor meget søvn man kan indhente, så prøv hellere at få en "
-"mere fast søvnrytme."
+msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
+msgstr "Du har sovet %dt og %dm. Det er noget mere end de fleste voksne behøver. Der er grænser for, hvor meget søvn man kan indhente, så prøv hellere at få en mere fast søvnrytme."
 
 #. / Playful sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1521
 #, c-format
-msgid ""
-"New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
-"go get 'em 💪"
+msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1523
 #, c-format
-msgid ""
-"Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
-"early night tonight and you'll be unstoppable 👊"
-msgstr ""
-"Det blev en kort nat. Du sov i %dt og %dm. De fleste voksne behøver mindst 7 "
-"timers søvn, så prøv at komme lidt tidligere i seng i aften"
+msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
+msgstr "Det blev en kort nat. Du sov i %dt og %dm. De fleste voksne behøver mindst 7 timers søvn, så prøv at komme lidt tidligere i seng i aften"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
 #, c-format
-msgid ""
-"Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
-"tonight 😴"
+msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
 msgstr ""
 
 #: pebble/services/activity/activity_insights.c:1533
 #, c-format
-msgid ""
-"So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
-"you'll be golden 😃"
+msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
 #, c-format
-msgid ""
-"You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
-"keep that routine steady."
-msgstr ""
-"Du fik virkelig sovet igennem! Du sov i %dt og %dm, hvilket er mere end du "
-"plejer. Ingen klager herfra..."
+msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
+msgstr "Du fik virkelig sovet igennem! Du sov i %dt og %dm, hvilket er mere end du plejer. Ingen klager herfra..."
 
 #: pebble/services/activity/activity_insights.c:1543
 #, c-format
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, "
-"but most adults do best with 7 to 9 hours."
-msgstr ""
-"Har du sovet godt? Du sov i %dt og %dm. Lidt ekstra søvn kan være godt en "
-"gang imellem, men de fleste voksne har bedst af 7 til 9 timer."
+msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
+msgstr "Har du sovet godt? Du sov i %dt og %dm. Lidt ekstra søvn kan være godt en gang imellem, men de fleste voksne har bedst af 7 til 9 timer."
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
 #: pebble/services/activity/activity_insights.c:1551
 #, fuzzy, c-format
-#| msgid ""
-#| "You slept for %dH %dM. That's a long night! Great for recovering, but a "
-#| "regular bedtime and wake time will help you feel your best."
-msgid ""
-"Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
-"bedtime and wake time keep you at your best."
-msgstr ""
-"Du har sovet i %dt og %dm. Det er måske lige lovligt meget. Fint en gang "
-"imellem, men det er bedst at gå i seng og stå op på faste tidspunkter."
+#| msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
+msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
+msgstr "Du har sovet i %dt og %dm. Det er måske lige lovligt meget. Fint en gang imellem, men det er bedst at gå i seng og stå op på faste tidspunkter."
 
 #: pebble/services/activity/activity_insights.c:1553
 #, fuzzy, c-format
-#| msgid ""
-#| "You slept for %dH %dM, more than most adults need. Catching up now and "
-#| "then is fine; try to keep a steady routine."
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM, more than "
-"most adults need. Catching up is fine; try to keep a steady routine."
-msgstr ""
-"Du har sovet %dt og %dm. Det er noget mere end de fleste voksne behøver. Der "
-"er grænser for, hvor meget søvn man kan indhente, så prøv hellere at få en "
-"mere fast søvnrytme."
+#| msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
+msgstr "Du har sovet %dt og %dm. Det er noget mere end de fleste voksne behøver. Der er grænser for, hvor meget søvn man kan indhente, så prøv hellere at få en mere fast søvnrytme."
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1564
 #, c-format
-msgid ""
-"Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle "
-"your day 😃."
-msgstr ""
-"Udhvilet? Du sov i %dt og %dm, hvilket er %d%% flere end du plejer. Ud og "
-"erobr verden! 😃"
+msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
+msgstr "Udhvilet? Du sov i %dt og %dm, hvilket er %d%% flere end du plejer. Ud og erobr verden! 😃"
 
 #: pebble/services/activity/activity_insights.c:1567
 #, c-format
-msgid ""
-"You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your "
-"typical. Keep it up."
-msgstr ""
-"Du fik virkelig sovet igennem! Du sov i %dt og %dm, hvilket er %d%% mere end "
-"du plejer. Ingen klager herfra.."
+msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
+msgstr "Du fik virkelig sovet igennem! Du sov i %dt og %dm, hvilket er %d%% mere end du plejer. Ingen klager herfra.."
 
 #: pebble/services/activity/activity_insights.c:1570
 #, c-format
-msgid ""
-"Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do "
-"it again tonight, sleep master."
-msgstr ""
-"MØJN! Du har sovet i %dt og %dm, hvilket er %d%% mere end du plejer. Gør det "
-"igen i nat, o du dynernes betvinger."
+msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
+msgstr "MØJN! Du har sovet i %dt og %dm, hvilket er %d%% mere end du plejer. Gør det igen i nat, o du dynernes betvinger."
 
 #: pebble/services/activity/activity_insights.c:1573
 #, c-format
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. "
-"That's gotta feel good!"
-msgstr ""
-"Dejlig lang nattesøvn. Du sov i %dt og %dm, hvilket er %d%% mere end du "
-"plejer. Det kan helt sikkert mærkes!"
+msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
+msgstr "Dejlig lang nattesøvn. Du sov i %dt og %dm, hvilket er %d%% mere end du plejer. Det kan helt sikkert mærkes!"
 
 #: pebble/services/activity/activity_insights.c:1576
 #, c-format
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% "
-"above your typical. Boom shakalaka."
-msgstr ""
-"Det er da en hel del får, du lige fik talt! Du har sovet i %dt og %dm, "
-"hvilket er %d%% mere end du plejer. Bum, færdig, slut."
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
+msgstr "Det er da en hel del får, du lige fik talt! Du har sovet i %dt og %dm, hvilket er %d%% mere end du plejer. Bum, færdig, slut."
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1586
 #, c-format
-msgid ""
-"Good mornin’. You slept for %dH %dM. Every good day begins with a solid "
-"night’s sleep...kinda like that one 😉 Keep it up!"
-msgstr ""
-"Godmorgen. Du sov i %dt og %dm. Enhver god dag starter med en god nats "
-"søvn... ligesom denne 😉. Fortsæt med det!"
+msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
+msgstr "Godmorgen. Du sov i %dt og %dm. Enhver god dag starter med en god nats søvn... ligesom denne 😉. Fortsæt med det!"
 
 #: pebble/services/activity/activity_insights.c:1589
 #, c-format
-msgid ""
-"Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
-"you're doing 😃."
-msgstr ""
-"Godmorgen! Du har sovet i %dt og %dm. Din døgnrytme er god. Det er lige som "
-"det skal være. 😃"
+msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
+msgstr "Godmorgen! Du har sovet i %dt og %dm. Din døgnrytme er god. Det er lige som det skal være. 😃"
 
 #: pebble/services/activity/activity_insights.c:1592
 #, c-format
-msgid ""
-"You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly "
-"ritual. You deserve it."
-msgstr ""
-"Godt gået med søvnen. Du sov i %dt og %dm. Prøv at holde fast i den gode "
-"rytme."
+msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
+msgstr "Godt gået med søvnen. Du sov i %dt og %dm. Prøv at holde fast i den gode rytme."
 
 #: pebble/services/activity/activity_insights.c:1594
 #, c-format
 msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
-msgstr ""
-"Frisk og frejdig? Du sov i %dt og %dm, så der er lagt i kakkelovnen til en "
-"god dag. 👊"
+msgstr "Frisk og frejdig? Du sov i %dt og %dm, så der er lagt i kakkelovnen til en god dag. 👊"
 
 #. / Sleep notification on wake up, slept below their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1603
 #, c-format
-msgid ""
-"Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try "
-"to get more tonight!"
-msgstr ""
-"Hej sovetryne. Du fik kun sovet i %dt og %dm, hvilket er %d%% mindre end du "
-"plejer. Prøv at kravle lidt tidligere i seng i nat."
+msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
+msgstr "Hej sovetryne. Du fik kun sovet i %dt og %dm, hvilket er %d%% mindre end du plejer. Prøv at kravle lidt tidligere i seng i nat."
 
 #: pebble/services/activity/activity_insights.c:1606
 #, c-format
-msgid ""
-"Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is "
-"important for everything you do-try getting more shut eye tonight!"
-msgstr ""
-"Lidt træt i dag? Du sov i %dt og %dm – det er %d%% mindre end du plejer. "
-"Husk, at kroppen har brug for søvn, så gå tidligt i seng i nat."
+msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
+msgstr "Lidt træt i dag? Du sov i %dt og %dm – det er %d%% mindre end du plejer. Husk, at kroppen har brug for søvn, så gå tidligt i seng i nat."
 
 #: pebble/services/activity/activity_insights.c:1609
 #, c-format
-msgid ""
-"It's a new day! You slept for %dH %dM which is %d%% below your typical. It's "
-"not your best, but there's always tonight."
-msgstr ""
-"Det er en ny dag. Du sov i %dt og %dm, hvilket er %d%% mindre end du plejer. "
-"Det var ikke din bedste nat, men du kan indhente det i nat."
+msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
+msgstr "Det er en ny dag. Du sov i %dt og %dm, hvilket er %d%% mindre end du plejer. Det var ikke din bedste nat, men du kan indhente det i nat."
 
 #: pebble/services/activity/activity_insights.c:1612
 #, c-format
-msgid ""
-"Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go "
-"crush your day and then get back in bed 😉"
-msgstr ""
-"Morgenstund har guld i mund! Du sov i %dt og %dm, hvilket er %d%% mindre end "
-"du plejer. Gør dit bedste i dag, og glæd dig så til at komme i seng igen 😉"
+msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
+msgstr "Morgenstund har guld i mund! Du sov i %dt og %dm, hvilket er %d%% mindre end du plejer. Gør dit bedste i dag, og glæd dig så til at komme i seng igen 😉"
 
 #: pebble/services/activity/activity_insights.c:1619
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. Sleep is vital for "
-"all your great ideas–how 'bout getting more tonight?"
-msgstr ""
-"Du sov i %dt og %dm, hvilket er %d%% mindre end du plejer. Husk, at gode "
-"idéer kræver god søvn. Gå lidt tidligere i seng i nat."
+msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
+msgstr "Du sov i %dt og %dm, hvilket er %d%% mindre end du plejer. Husk, at gode idéer kræver god søvn. Gå lidt tidligere i seng i nat."
 
 #: pebble/services/activity/activity_insights.c:1621
 #, c-format
-msgid ""
-"You only slept for %dH %dM which is %d%% below your typical. We know you're "
-"busy, but try getting more tonight. We believe in you 😉"
-msgstr ""
-"Du har kun sovet i %dt og %dm, hvilket er %d%% mindre end du plejer. Jeg ved "
-"godt, du har travlt, men prøv at sove lidt mere i nat. Hæng i! 😉"
+msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
+msgstr "Du har kun sovet i %dt og %dm, hvilket er %d%% mindre end du plejer. Jeg ved godt, du har travlt, men prøv at sove lidt mere i nat. Hæng i! 😉"
 
 #: pebble/services/activity/activity_insights.c:1623
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. We know stuff "
-"happens; take another crack at it tonight."
-msgstr ""
-"Du sov i %dt og %dm, hvilket er %d%% mindre end du plejer. Jeg ved godt, at "
-"der kan komme noget i vejen, men giv det et nyt forsøg i nat."
+msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
+msgstr "Du sov i %dt og %dm, hvilket er %d%% mindre end du plejer. Jeg ved godt, at der kan komme noget i vejen, men giv det et nyt forsøg i nat."
 
 #: pebble/services/activity/activity_insights.c:1710
 #, c-format
@@ -4168,27 +3926,16 @@ msgid "iPhone Notifications Blocked"
 msgstr "iPhone-meddelelser er blokeret"
 
 #: pebble/services/notifications/ancs/ancs_notifications.c:443
-msgid ""
-"Your iPhone is not sharing notifications with this watch. On your iPhone, "
-"open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share "
-"System Notifications."
-msgstr ""
-"Din iPhone deler ikke meddelelser med uret. Gå til »Indstillinger > Bluetooth"
-"« på din iPhone, tryk på (i) ud for dit Pebble-ur og slå »Del "
-"systemmeddelelser« til."
+msgid "Your iPhone is not sharing notifications with this watch. On your iPhone, open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share System Notifications."
+msgstr "Din iPhone deler ikke meddelelser med uret. Gå til »Indstillinger > Bluetooth« på din iPhone, tryk på (i) ud for dit Pebble-ur og slå »Del systemmeddelelser« til."
 
 #: pebble/services/notifications/do_not_disturb.c:113
 msgid "Calendar Aware enables Quiet Time automatically during calendar events."
-msgstr ""
-"Kalenderbevidst aktiverer automatisk Stilletid under kalenderbegivenheder."
+msgstr "Kalenderbevidst aktiverer automatisk Stilletid under kalenderbegivenheder."
 
 #: pebble/services/notifications/do_not_disturb.c:121
-msgid ""
-"Press and hold the Back button from a notification to turn Quiet Time on or "
-"off."
-msgstr ""
-"Du kan slå Stilletid til eller fra ved at holde Tilbage-knappen nede, når du "
-"har en meddelelse åben."
+msgid "Press and hold the Back button from a notification to turn Quiet Time on or off."
+msgstr "Du kan slå Stilletid til eller fra ved at holde Tilbage-knappen nede, når du har en meddelelse åben."
 
 #: pebble/services/notifications/do_not_disturb_toggle.c:29
 msgid "Start Quiet Time?"
@@ -4268,12 +4015,8 @@ msgid "Intercom"
 msgstr "Systemmeddelelser"
 
 #: pebble/services/timeline/timeline_actions.c:703
-msgid ""
-"Quickly dismiss all notifications by holding the Select button for 2 seconds "
-"from any incoming notification."
-msgstr ""
-"Afvis hurtigt alle meddelelser ved at holde Vælg-knappen nede i to sekunder "
-"fra enhver indkommende meddelelse."
+msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
+msgstr "Afvis hurtigt alle meddelelser ved at holde Vælg-knappen nede i to sekunder fra enhver indkommende meddelelse."
 
 #: pebble/services/timeline/timeline_actions.c:791
 msgid "Ok"
@@ -4489,12 +4232,8 @@ msgstr ""
 #~ msgid "Stop Sharing Heart Rate"
 #~ msgstr "Stop med at dele puls"
 
-#~ msgid ""
-#~ "Your heart rate has been shared with an app on your phone for several hours. "
-#~ "This could affect your battery. Stop sharing now?"
-#~ msgstr ""
-#~ "Din puls er blevet delt med en app på din telefon i flere timer. Dette kan "
-#~ "påvirke batteriets levetid. Vil du stoppe delingen nu?"
+#~ msgid "Your heart rate has been shared with an app on your phone for several hours. This could affect your battery. Stop sharing now?"
+#~ msgstr "Din puls er blevet delt med en app på din telefon i flere timer. Dette kan påvirke batteriets levetid. Vil du stoppe delingen nu?"
 
 #~ msgid "Sharing Heart Rate"
 #~ msgstr "Deler puls ❤"
@@ -4567,19 +4306,11 @@ msgstr ""
 #~ msgid "%i° / %i°"
 #~ msgstr "%i° / %i°"
 
-#~ msgid ""
-#~ "Unable to connect. Your weather data may be out of date; try checking the "
-#~ "connection on your phone."
-#~ msgstr ""
-#~ "Kan ikke forbinde. Dine vejrdata kan være forældede – prøv at tjekke "
-#~ "forbindelsen på din telefon."
+#~ msgid "Unable to connect. Your weather data may be out of date; try checking the connection on your phone."
+#~ msgstr "Kan ikke forbinde. Dine vejrdata kan være forældede – prøv at tjekke forbindelsen på din telefon."
 
-#~ msgid ""
-#~ "This app requires Pebble Health to work. Enable Health in the Pebble mobile "
-#~ "app to continue."
-#~ msgstr ""
-#~ "Denne app kræver Pebble Health for at fungere. Aktivér Health i Pebble-appen "
-#~ "påmobilen for at fortsætte."
+#~ msgid "This app requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
+#~ msgstr "Denne app kræver Pebble Health for at fungere. Aktivér Health i Pebble-appen påmobilen for at fortsætte."
 
 #~ msgid "Your screen may need calibration. Calibrate it now?"
 #~ msgstr "Din skærm skal kalibreres. Gør det nu?"

@@ -6,8 +6,7 @@ msgstr ""
 "POT-Creation-Date: 2026-09-07 18:50+0200\n"
 "PO-Revision-Date: 2026-12-08 12:36+0000\n"
 "Last-Translator: Joshua Jun <jp@repebble.com>\n"
-"Language-Team: Chinese (Simplified Han script) <https://translate.repebble."
-"com/projects/pebbleos/watch/zh_Hans/>\n"
+"Language-Team: Chinese (Simplified Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hans/>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -695,9 +694,7 @@ msgid "OFF"
 msgstr "关"
 
 #: pebble/apps/system/alarms/alarms.c:369
-msgid ""
-"Let us wake you in your lightest sleep so you're fully refreshed! Smart "
-"Alarm wakes you up to 30min before your alarm."
+msgid "Let us wake you in your lightest sleep so you're fully refreshed! Smart Alarm wakes you up to 30min before your alarm."
 msgstr "让我们在您睡眠最浅时唤醒您，让您神清气爽！智能闹钟最多可提前 30 分钟唤醒您。"
 
 #: pebble/apps/system/alarms/alarms.c:509
@@ -777,14 +774,11 @@ msgid "SMTWTFS"
 msgstr "日一二三四五六"
 
 #: pebble/apps/system/health/health.c:78
-msgid ""
-"Psst! Want smart tips about your activity and sleep? You can enable Insights "
-"in the mobile app."
+msgid "Psst! Want smart tips about your activity and sleep? You can enable Insights in the mobile app."
 msgstr "悄悄告诉你！想要关于活动和睡眠的贴心建议？请在手机应用中启用 Insights。"
 
 #: pebble/apps/system/health/health.c:110
-msgid ""
-"Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
+msgid "Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
 msgstr "追踪您的步数、睡眠等！在手机应用中启用 Pebble Health。"
 
 #: pebble/apps/system/health/health.c:119
@@ -1091,8 +1085,7 @@ msgid "Bluetooth"
 msgstr "蓝牙"
 
 #: pebble/apps/system/settings/bluetooth.h:32
-msgid ""
-"Remember to also forget your Pebble's Bluetooth connection from your phone."
+msgid "Remember to also forget your Pebble's Bluetooth connection from your phone."
 msgstr "请同时解除手机与 Pebble 的蓝牙配对。"
 
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
@@ -1670,8 +1663,7 @@ msgid "Quick Launch"
 msgstr "快捷启动"
 
 #: pebble/apps/system/settings/quick_launch_setup_menu.c:49
-msgid ""
-"Open favorite apps quickly with a long button press from your watchface."
+msgid "Open favorite apps quickly with a long button press from your watchface."
 msgstr "在表盘上长按按键即可快速打开常用应用。"
 
 #: pebble/apps/system/settings/quiet_time.c:106
@@ -2383,9 +2375,7 @@ msgid "Tomorrow"
 msgstr "明天"
 
 #: pebble/apps/system/weather/weather.c:409
-msgid ""
-"No location information available. To see weather, add locations in your "
-"Pebble mobile app."
+msgid "No location information available. To see weather, add locations in your Pebble mobile app."
 msgstr "位置信息不可用。要查看天气，请在 Pebble 手机应用中添加位置。"
 
 #: pebble/apps/system/weather/weather.c:858
@@ -2767,9 +2757,7 @@ msgid "GO!"
 msgstr ""
 
 #: pebble/apps/system/workout/utils.c:20
-msgid ""
-"Still sweating? Your workout is active and will be ended soon. Open the "
-"workout to keep it going."
+msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
 msgstr "还在锻炼吗？您的锻炼仍在进行，很快就会自动结束。打开锻炼即可继续。"
 
 #: pebble/apps/system/workout/utils.c:32
@@ -2849,15 +2837,11 @@ msgid "Enable Pebble Health in the mobile app to track workouts"
 msgstr "在手机应用中启用 Pebble Health 以追踪锻炼"
 
 #: pebble/apps/system/workout/workout.c:212
-msgid ""
-"To pause a workout, double-press the pause button. This stops accidental "
-"pauses."
+msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
 msgstr "要暂停锻炼，请双击暂停按钮。这样可以避免意外暂停。"
 
 #: pebble/apps/system/workout/workout.c:219
-msgid ""
-"Wear your watch snug and 2 fingers' width above your wrist bone for best "
-"results."
+msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
 msgstr "请将手表贴身佩戴，并在手腕骨上方约两指宽处，以获得最佳效果。"
 
 #: pebble/apps/watch/kickstart/kickstart.c:367
@@ -2973,15 +2957,11 @@ msgstr ""
 "打开应用？"
 
 #: pebble/popups/crashed_ui.c:148
-msgid ""
-"A bug report has been captured. Please finish uploading the bug report using "
-"the Pebble phone app."
+msgid "A bug report has been captured. Please finish uploading the bug report using the Pebble phone app."
 msgstr "已捕获错误报告。请使用 Pebble 手机应用完成上传。"
 
 #: pebble/popups/health_tracking_ui.c:74
-msgid ""
-"This feature requires Pebble Health to work. Enable Health in the Pebble "
-"mobile app to continue."
+msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr "此功能需要 Pebble Health 才能运行。请在 Pebble 手机应用中启用 Health 以继续。"
 
 #: pebble/popups/mic_banner.c:117
@@ -3080,12 +3060,8 @@ msgid "This app uses RockyJS which is no longer supported."
 msgstr "此应用使用的 RockyJS 已不再受支持。"
 
 #: pebble/services/activity/activity_insights.c:195
-msgid ""
-"How are you feeling? Have you noticed extra focus, better mood or extra "
-"energy? You have been sleeping great this week! Keep it up!"
-msgstr ""
-"您感觉如何？是否注意到注意力更集中、心情更好或精力更充沛？您这周睡眠很好！继"
-"续保持！"
+msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
+msgstr "您感觉如何？是否注意到注意力更集中、心情更好或精力更充沛？您这周睡眠很好！继续保持！"
 
 #: pebble/services/activity/activity_insights.c:197
 msgid "I feel fabulous!"
@@ -3115,9 +3091,7 @@ msgid "We'll get there!"
 msgstr "我们会成功的！"
 
 #: pebble/services/activity/activity_insights.c:213
-msgid ""
-"Congratulations - you're having a super active day! Activity makes you more "
-"focused and creative. How do you feel?"
+msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
 msgstr "恭喜！您今天非常活跃！运动能让您更专注、更有创造力。您感觉如何？"
 
 #: pebble/services/activity/activity_insights.c:215
@@ -3288,47 +3262,33 @@ msgstr "打开卡片"
 
 #: pebble/services/activity/activity_insights.c:1375
 #, c-format
-msgid ""
-"Killer job! You've walked %d steps today which is %d%% above your typical. "
-"Do it again tomorrow and you'll be on top of the world!"
+msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
 msgstr "太棒了！您今天走了 %d 步，比平时多了 %d%%。明天继续这样做，您将引领世界！"
 
 #: pebble/services/activity/activity_insights.c:1378
 #, c-format
-msgid ""
-"Nice moves! You've walked %d steps today which is %d%% above your typical. "
-"Crush it again tomorrow 😀"
+msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
 msgstr "不错！您今天走了 %d 步，比平时多了 %d%%。明天继续努力 😀"
 
 #: pebble/services/activity/activity_insights.c:1380
 #, c-format
-msgid ""
-"Hey rockstar 🎤 You've walked %d steps today which is %d%% above your "
-"typical. Nothing can stop you!"
+msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
 msgstr "气场全开 🎤！您今天走了 %d 步，比平时多了 %d%%。没有人能阻挡您前进的步伐！"
 
 #: pebble/services/activity/activity_insights.c:1382
 #, c-format
-msgid ""
-"We can barely keep up! You walked %d steps today which is %d%% above your "
-"typical. You're on 🔥"
+msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
 msgstr "几乎没有人能跟上您！您今天走了 %d 步，比平时多了 %d%%。您真是太棒了 🔥"
 
 #: pebble/services/activity/activity_insights.c:1385
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% above your typical. You just "
-"outstepped YOURSELF. Mic drop."
+msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
 msgstr "您今天走了 %d 步，比平时多了 %d%%。您超越了自己。简直太厉害了。"
 
 #: pebble/services/activity/activity_insights.c:1394
 #, c-format
-msgid ""
-"You walked %d steps today; keep it up! Being active is the key to feeling "
-"like a million bucks. Try to beat your typical tomorrow."
-msgstr ""
-"您今天走了 %d 步，继续保持！积极活动是感觉良好的关键。明天试着超越平时的记录"
-"。"
+msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
+msgstr "您今天走了 %d 步，继续保持！积极活动是感觉良好的关键。明天试着超越平时的记录。"
 
 #: pebble/services/activity/activity_insights.c:1397
 #, c-format
@@ -3337,51 +3297,37 @@ msgstr "做得好！您今天走了 %d 步，明天继续这样做。"
 
 #: pebble/services/activity/activity_insights.c:1398
 #, c-format
-msgid ""
-"Someone's on the move 👊 You walked %d steps today; keep doing what you're "
-"doing!"
+msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
 msgstr "不断前行 👊 您今天走了 %d 步，可要继续保持！"
 
 #: pebble/services/activity/activity_insights.c:1401
 #, c-format
-msgid ""
-"You keep moving, we'll keep counting! You've clocked in %d steps today. Keep "
-"it rolling, hot stuff."
+msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
 msgstr "只要您持续活动，我们就一直记录！您今天已经走了 %d 步。继续加油啊，大佬。"
 
 #: pebble/services/activity/activity_insights.c:1410
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Try to be more "
-"active tomorrow–you can do it!"
+msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
 msgstr "您今天走了 %d 步，比平时少了 %d%%。明天试着更活跃一些，您一定能做到！"
 
 #: pebble/services/activity/activity_insights.c:1413
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical. Being active makes you "
-"feel amaaaazing–try to get back on track tomorrow."
+msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
 msgstr "您走了 %d 步，比平时少了 %d%%。积极活动会让您感觉棒极了，明天试着回到正轨。"
 
 #: pebble/services/activity/activity_insights.c:1415
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Don't worry, "
-"tomorrow is just around the corner 😀"
+msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
 msgstr "您今天走了 %d 步，比平时少了 %d%%。别担心，明天很快就会到来 😀"
 
 #: pebble/services/activity/activity_insights.c:1417
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical, but don't stress. "
-"You'll crush it tomorrow 😉"
+msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
 msgstr "您走了 %d 步，比平时少了 %d%%，但别紧张。明天您会表现更好 😉"
 
 #: pebble/services/activity/activity_insights.c:1424
 #, c-format
-msgid ""
-"You walked %d steps today. Don't fret, you can get back on track in no time "
-"😉"
+msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
 msgstr "您今天走了 %d 步。别担心，您很快就能回到正轨 😉"
 
 #: pebble/services/activity/activity_insights.c:1426
@@ -3391,203 +3337,136 @@ msgstr "您今天走了 %d 步。好消息是您的前途无量！"
 
 #: pebble/services/activity/activity_insights.c:1427
 #, c-format
-msgid ""
-"You walked %d steps today. Try to take even more steps tomorrow–show us what "
-"you're made of!"
+msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
 msgstr "您今天走了 %d 步。明天试着走更多步，让我们看看您的实力！"
 
 #. / Sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1478
 #, c-format
-msgid ""
-"Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
-"try heading to bed earlier tonight."
-msgstr ""
-"昨晚没睡好？您仅睡了 %d小时%d分。成年人通常需要至少 7 小时睡眠，今晚试着早点"
-"休息吧。"
+msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
+msgstr "昨晚没睡好？您仅睡了 %d小时%d分。成年人通常需要至少 7 小时睡眠，今晚试着早点休息吧。"
 
 #: pebble/services/activity/activity_insights.c:1480
 #, c-format
-msgid ""
-"You slept for %dH %dM. Sleep fuels everything you do; let's aim for more "
-"tonight 😉"
+msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
 msgstr "您昨晚睡了 %d 小时 %d 分钟。睡眠是一切活力的源泉，今晚试着多睡一会儿吧 😉"
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1488
 #, c-format
-msgid ""
-"You slept for %dH %dM. You're close! A little extra tonight goes a long way."
+msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr "您昨晚睡了 %d小时 %d分钟，距离目标只差一点点，今晚多睡一会儿会大有帮助。"
 
 #: pebble/services/activity/activity_insights.c:1490
 #, c-format
-msgid ""
-"Good morning! You slept for %dH %dM. Just a bit more sleep would help you "
-"feel your best."
+msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
 msgstr "早上好！您睡了 %d小时 %d分。只要再多睡一会儿，就能让您保持最佳状态。"
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1498
 #, c-format
-msgid ""
-"You slept for %dH %dM. A long night can help you catch up after short ones; "
-"a steady routine is what counts."
-msgstr ""
-"您睡了 %d小时%d分钟。睡个长觉有助于弥补之前的睡眠不足，但保持规律的作息才是关"
-"键。"
+msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
+msgstr "您睡了 %d小时%d分钟。睡个长觉有助于弥补之前的睡眠不足，但保持规律的作息才是关键。"
 
 #: pebble/services/activity/activity_insights.c:1500
 #, c-format
-msgid ""
-"Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most "
-"adults do best with 7 to 9 hours."
-msgstr ""
-"休息好了吗？您睡了 %d小时%d分钟。额外的睡眠有助于恢复精力，但大多数成年人每天"
-"睡 7 到 9 小时状态最佳。"
+msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
+msgstr "休息好了吗？您睡了 %d小时%d分钟。额外的睡眠有助于恢复精力，但大多数成年人每天睡 7 到 9 小时状态最佳。"
 
 #: pebble/services/activity/activity_insights.c:1509
 #, c-format
-msgid ""
-"You slept for %dH %dM. That's a long night! Great for recovering, but a "
-"regular bedtime and wake time will help you feel your best."
-msgstr ""
-"您睡了 %d 小时 %d 分钟。这一觉真够长！多睡有助于恢复，但规律的入睡和起床时间"
-"才能让你保持最佳状态。"
+msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
+msgstr "您睡了 %d 小时 %d 分钟。这一觉真够长！多睡有助于恢复，但规律的入睡和起床时间才能让你保持最佳状态。"
 
 #: pebble/services/activity/activity_insights.c:1512
 #, c-format
-msgid ""
-"You slept for %dH %dM, more than most adults need. Catching up now and then "
-"is fine; try to keep a steady routine."
-msgstr ""
-"您睡了 %d小时%d分钟，超过了大多数成年人的睡眠需求。偶尔补补觉没关系，但尽量保"
-"持规律的作息。"
+msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
+msgstr "您睡了 %d小时%d分钟，超过了大多数成年人的睡眠需求。偶尔补补觉没关系，但尽量保持规律的作息。"
 
 #. / Playful sleep notification on wake up, slept under 6 hours
 #: pebble/services/activity/activity_insights.c:1521
 #, c-format
-msgid ""
-"New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
-"go get 'em 💪"
+msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
 msgstr "新的一天，新的自己！您睡了 %d小时 %d分。今晚再冲 7 小时以上，加油 💪"
 
 #: pebble/services/activity/activity_insights.c:1523
 #, c-format
-msgid ""
-"Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
-"early night tonight and you'll be unstoppable 👊"
-msgstr ""
-"早上好！昨晚睡了 %d 小时 %d 分钟。大多数成年人至少需要7小时，今晚早点睡，您将"
-"势不可挡 👊"
+msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
+msgstr "早上好！昨晚睡了 %d 小时 %d 分钟。大多数成年人至少需要7小时，今晚早点睡，您将势不可挡 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/services/activity/activity_insights.c:1531
 #, c-format
-msgid ""
-"Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
-"tonight 😴"
+msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
 msgstr "快充满电啦！昨晚睡了 %d 小时 %d 分钟。今晚再多睡一会儿吧 😴"
 
 #: pebble/services/activity/activity_insights.c:1533
 #, c-format
-msgid ""
-"So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
-"you'll be golden 😃"
+msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
 msgstr "就差一点！昨晚睡了 %d 小时 %d 分钟。今晚再多睡一会儿就好啦 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/services/activity/activity_insights.c:1541
 #, c-format
-msgid ""
-"You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
-"keep that routine steady."
+msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
 msgstr "睡得真沉！您睡了 %d 小时 %d 分。这次补觉很到位，作息继续保持。"
 
 #: pebble/services/activity/activity_insights.c:1543
 #, c-format
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, "
-"but most adults do best with 7 to 9 hours."
-msgstr ""
-"嗯…这一夜睡得真舒服。您睡了 %d 小时 %d 分。多睡有助于恢复，不过大多数成年人"
-"睡 7～9 小时状态最佳。"
+msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
+msgstr "嗯…这一夜睡得真舒服。您睡了 %d 小时 %d 分。多睡有助于恢复，不过大多数成年人睡 7～9 小时状态最佳。"
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
 #: pebble/services/activity/activity_insights.c:1551
 #, c-format
-msgid ""
-"Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
-"bedtime and wake time keep you at your best."
+msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
 msgstr "哇，睡得真香！昨晚睡了 %d 小时 %d 分钟。好好补觉，继续保持规律作息吧。"
 
 #: pebble/services/activity/activity_insights.c:1553
 #, c-format
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM, more than "
-"most adults need. Catching up is fine; try to keep a steady routine."
-msgstr ""
-"羊都数了这么多！您睡了 %d 小时 %d 分，超过大多数成年人的需求。偶尔补觉没问题"
-"，作息尽量保持规律。"
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
+msgstr "羊都数了这么多！您睡了 %d 小时 %d 分，超过大多数成年人的需求。偶尔补觉没问题，作息尽量保持规律。"
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1564
 #, c-format
-msgid ""
-"Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle "
-"your day 😃."
+msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
 msgstr "精力充沛？您睡了 %d小时 %d分，比平时多了 %d%%。去大干一场吧 😃。"
 
 #: pebble/services/activity/activity_insights.c:1567
 #, c-format
-msgid ""
-"You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your "
-"typical. Keep it up."
+msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
 msgstr "睡得真沉！您睡了 %d小时 %d分，比平时多了 %d%%。继续保持。"
 
 #: pebble/services/activity/activity_insights.c:1570
 #, c-format
-msgid ""
-"Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do "
-"it again tonight, sleep master."
+msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
 msgstr "起床啦！您睡了 %d小时 %d分，比平时多了 %d%%。今晚再来一次，睡眠大师。"
 
 #: pebble/services/activity/activity_insights.c:1573
 #, c-format
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. "
-"That's gotta feel good!"
+msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
 msgstr "嗯...舒服的一夜。您睡了 %d小时 %d分，比平时多了 %d%%。感觉一定很好！"
 
 #: pebble/services/activity/activity_insights.c:1576
 #, c-format
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% "
-"above your typical. Boom shakalaka."
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
 msgstr "数了这么多羊！您睡了 %d小时 %d分，比平时多了 %d%%。太棒了！"
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1586
 #, c-format
-msgid ""
-"Good mornin’. You slept for %dH %dM. Every good day begins with a solid "
-"night’s sleep...kinda like that one 😉 Keep it up!"
-msgstr ""
-"早上好。您睡了 %d小时 %d分。美好的一天从好睡眠开始...就像昨晚那样 😉 继续保持"
-"！"
+msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
+msgstr "早上好。您睡了 %d小时 %d分。美好的一天从好睡眠开始...就像昨晚那样 😉 继续保持！"
 
 #: pebble/services/activity/activity_insights.c:1589
 #, c-format
-msgid ""
-"Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
-"you're doing 😃."
+msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
 msgstr "早上好！您睡了 %d小时 %d分。规律才是关键，就这样保持下去 😃。"
 
 #: pebble/services/activity/activity_insights.c:1592
 #, c-format
-msgid ""
-"You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly "
-"ritual. You deserve it."
+msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
 msgstr "睡得真香！您睡了 %d小时 %d分。把它变成每晚的习惯吧，您值得拥有。"
 
 #: pebble/services/activity/activity_insights.c:1594
@@ -3598,57 +3477,37 @@ msgstr "感觉不错？您睡了 %d小时 %d分。现在谁也挡不住您 👊"
 #. / Sleep notification on wake up, slept below their typical sleep duration
 #: pebble/services/activity/activity_insights.c:1603
 #, c-format
-msgid ""
-"Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try "
-"to get more tonight!"
+msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
 msgstr "还困着吧。您睡了 %d小时 %d分，比平时少了 %d%%。今晚多睡一会儿！"
 
 #: pebble/services/activity/activity_insights.c:1606
 #, c-format
-msgid ""
-"Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is "
-"important for everything you do-try getting more shut eye tonight!"
-msgstr ""
-"迷迷糊糊？您睡了 %d小时 %d分，比平时少了 %d%%。睡眠对什么都重要，今晚多睡一会"
-"儿！"
+msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
+msgstr "迷迷糊糊？您睡了 %d小时 %d分，比平时少了 %d%%。睡眠对什么都重要，今晚多睡一会儿！"
 
 #: pebble/services/activity/activity_insights.c:1609
 #, c-format
-msgid ""
-"It's a new day! You slept for %dH %dM which is %d%% below your typical. It's "
-"not your best, but there's always tonight."
+msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
 msgstr "新的一天！您睡了 %d小时 %d分，比平时少了 %d%%。虽然不算最好，但今晚还有机会。"
 
 #: pebble/services/activity/activity_insights.c:1612
 #, c-format
-msgid ""
-"Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go "
-"crush your day and then get back in bed 😉"
+msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
 msgstr "早上好——！您睡了 %d小时 %d分，比平时少了 %d%%。先去搞定今天，回头再补觉 😉"
 
 #: pebble/services/activity/activity_insights.c:1619
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. Sleep is vital for "
-"all your great ideas–how 'bout getting more tonight?"
-msgstr ""
-"您睡了 %d小时 %d分，比平时少了 %d%%。睡眠是好点子的源泉，今晚多睡一会儿怎么样"
-"？"
+msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
+msgstr "您睡了 %d小时 %d分，比平时少了 %d%%。睡眠是好点子的源泉，今晚多睡一会儿怎么样？"
 
 #: pebble/services/activity/activity_insights.c:1621
 #, c-format
-msgid ""
-"You only slept for %dH %dM which is %d%% below your typical. We know you're "
-"busy, but try getting more tonight. We believe in you 😉"
-msgstr ""
-"您只睡了 %d小时 %d分，比平时少了 %d%%。知道您很忙，今晚尽量多睡一点，相信您 "
-"😉"
+msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
+msgstr "您只睡了 %d小时 %d分，比平时少了 %d%%。知道您很忙，今晚尽量多睡一点，相信您 😉"
 
 #: pebble/services/activity/activity_insights.c:1623
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. We know stuff "
-"happens; take another crack at it tonight."
+msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
 msgstr "您睡了 %d小时 %d分，比平时少了 %d%%。谁都有意外，今晚再试一次。"
 
 #: pebble/services/activity/activity_insights.c:1710
@@ -4069,22 +3928,15 @@ msgid "iPhone Notifications Blocked"
 msgstr "iPhone 通知已拦截"
 
 #: pebble/services/notifications/ancs/ancs_notifications.c:443
-msgid ""
-"Your iPhone is not sharing notifications with this watch. On your iPhone, "
-"open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share "
-"System Notifications."
-msgstr ""
-"您的 iPhone 未与此手表共享通知。请在 iPhone 上打开“设置”>“蓝牙”，点击 Pebble "
-"旁边的 (i) 图标，然后开启“共享系统通知”。"
+msgid "Your iPhone is not sharing notifications with this watch. On your iPhone, open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share System Notifications."
+msgstr "您的 iPhone 未与此手表共享通知。请在 iPhone 上打开“设置”>“蓝牙”，点击 Pebble 旁边的 (i) 图标，然后开启“共享系统通知”。"
 
 #: pebble/services/notifications/do_not_disturb.c:113
 msgid "Calendar Aware enables Quiet Time automatically during calendar events."
 msgstr "日历联动会在日历事件期间自动开启勿扰时间。"
 
 #: pebble/services/notifications/do_not_disturb.c:121
-msgid ""
-"Press and hold the Back button from a notification to turn Quiet Time on or "
-"off."
+msgid "Press and hold the Back button from a notification to turn Quiet Time on or off."
 msgstr "在通知界面长按返回键可开启或关闭勿扰时间。"
 
 #: pebble/services/notifications/do_not_disturb_toggle.c:29
@@ -4165,9 +4017,7 @@ msgid "Intercom"
 msgstr "Intercom"
 
 #: pebble/services/timeline/timeline_actions.c:703
-msgid ""
-"Quickly dismiss all notifications by holding the Select button for 2 seconds "
-"from any incoming notification."
+msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
 msgstr "收到通知时，长按选择键 2 秒即可快速关闭所有通知。"
 
 #: pebble/services/timeline/timeline_actions.c:791
@@ -4383,9 +4233,7 @@ msgstr ""
 #~ msgid "Stop Sharing Heart Rate"
 #~ msgstr "停止共享心率"
 
-#~ msgid ""
-#~ "Your heart rate has been shared with an app on your phone for several hours. "
-#~ "This could affect your battery. Stop sharing now?"
+#~ msgid "Your heart rate has been shared with an app on your phone for several hours. This could affect your battery. Stop sharing now?"
 #~ msgstr "您的心率已与手机上的应用共享数小时，可能会影响电池续航。要停止共享吗？"
 
 #~ msgid "Sharing Heart Rate"
@@ -4442,9 +4290,7 @@ msgstr ""
 #~ msgid "%i° / %i°"
 #~ msgstr "%i° / %i°"
 
-#~ msgid ""
-#~ "Unable to connect. Your weather data may be out of date; try checking the "
-#~ "connection on your phone."
+#~ msgid "Unable to connect. Your weather data may be out of date; try checking the connection on your phone."
 #~ msgstr "无法连接。您的天气数据可能已过期；请尝试检查手机上的连接。"
 
 #~ msgid "Default"
@@ -4462,31 +4308,20 @@ msgstr ""
 #~ msgid "Dyn BL Min Threshold"
 #~ msgstr "Dyn BL Min Threshold"
 
-#~ msgid ""
-#~ "Bluetooth on your phone is in a high power state. Please report this using "
-#~ "'Support' and reboot your phone."
+#~ msgid "Bluetooth on your phone is in a high power state. Please report this using 'Support' and reboot your phone."
 #~ msgstr "您手机的蓝牙处于高功耗状态。请使用 'Support' 菜单报告此问题并重启手机。"
 
-#~ msgid ""
-#~ "This app requires Pebble Health to work. Enable Health in the Pebble mobile "
-#~ "app to continue."
+#~ msgid "This app requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 #~ msgstr "此应用需要 Pebble Health 才能运行。请在 Pebble 手机应用中启用 Health 以继续。"
 
-#~ msgid ""
-#~ "Wanna know more about you? Track your activity and sleep with Pebble Health."
+#~ msgid "Wanna know more about you? Track your activity and sleep with Pebble Health."
 #~ msgstr "想更多地了解您自己吗？使用 Pebble Health 追踪您的活动和睡眠。"
 
-#~ msgid ""
-#~ "You like sleep, don't you? Get fun stats on your sleep and start waking up "
-#~ "less groggy with Pebble Health."
+#~ msgid "You like sleep, don't you? Get fun stats on your sleep and start waking up less groggy with Pebble Health."
 #~ msgstr "您喜欢睡觉，不是吗？使用 Pebble Health 获取有趣的睡眠数据，让您醒来时更清醒。"
 
-#~ msgid ""
-#~ "Wish you could get daily updates on your activity and sleep progress? You "
-#~ "can! Check out your stats with Pebble Health."
-#~ msgstr ""
-#~ "希望每天都能收到您的活动和睡眠进度更新吗？您可以！使用 Pebble Health 查看您的"
-#~ "数据。"
+#~ msgid "Wish you could get daily updates on your activity and sleep progress? You can! Check out your stats with Pebble Health."
+#~ msgstr "希望每天都能收到您的活动和睡眠进度更新吗？您可以！使用 Pebble Health 查看您的数据。"
 
 #~ msgid "Your screen may need calibration. Calibrate it now?"
 #~ msgstr "您的屏幕可能需要校准。现在校准吗？"
