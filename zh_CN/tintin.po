@@ -3994,6 +3994,7 @@ msgid "%m/%d"
 msgstr "%m月%d日"
 
 #: pebble/services/clock/service.c:1009
+#, c-format
 msgid "%b "
 msgstr "%b "
 
@@ -4204,7 +4205,7 @@ msgstr "15 分钟后"
 msgid "Later today"
 msgstr "今天晚些时候"
 
-#: pebble/services/timeline/timeline_layout.c:843
+#: pebble/services/timeline/timeline_layout.c:842
 msgid "Last updated"
 msgstr "最后更新"
 

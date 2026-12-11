@@ -4157,6 +4157,7 @@ msgid "%m/%d"
 msgstr "%m/%d"
 
 #: pebble/services/clock/service.c:1009
+#, c-format
 msgid "%b "
 msgstr "%b "
 
@@ -4370,7 +4371,7 @@ msgstr "15分後"
 msgid "Later today"
 msgstr "今日の後ほど"
 
-#: pebble/services/timeline/timeline_layout.c:843
+#: pebble/services/timeline/timeline_layout.c:842
 msgid "Last updated"
 msgstr "最終更新"
 
