@@ -278,13 +278,13 @@ msgid "%I:%M:%S %p"
 msgstr "%I:%M:%S %p"
 
 #: pebble/src/applib/pbl_std/timelocal.c:64
-#: pebble/src/applib/ui/date_time_selection_window_private.c:75
+#: pebble/src/applib/ui/date_time_selection_window_private.c:74
 #: pebble/src/apps/system/weather/expanded_view.c:133
 msgid "AM"
 msgstr "AM"
 
 #: pebble/src/applib/pbl_std/timelocal.c:65
-#: pebble/src/applib/ui/date_time_selection_window_private.c:77
+#: pebble/src/applib/ui/date_time_selection_window_private.c:76
 #: pebble/src/apps/system/weather/expanded_view.c:133
 msgid "PM"
 msgstr "PM"
@@ -298,26 +298,26 @@ msgid "pm"
 msgstr "pm"
 
 #. / The second separator in `<hour>:<minute>:<second>`
-#: pebble/src/applib/template_string.c:217
-#: pebble/src/applib/template_string.c:219
+#: pebble/src/applib/template_string.c:216
+#: pebble/src/applib/template_string.c:218
 msgctxt "TmplStringSep"
 msgid ":"
 msgstr ":"
 
 #. / The second separator in `<hour> hr <minute> min <second> sec`
-#: pebble/src/applib/template_string.c:223
-#: pebble/src/applib/template_string.c:225
+#: pebble/src/applib/template_string.c:222
+#: pebble/src/applib/template_string.c:224
 msgctxt "TmplStringSep"
 msgid " "
 msgstr " "
 
-#: pebble/src/applib/template_string.c:229
+#: pebble/src/applib/template_string.c:228
 msgctxt "TmplStringSep"
 msgid ", "
 msgstr ", "
 
 #. / The second separator in `<hour> hours, <minute> minutes, and <second> seconds`
-#: pebble/src/applib/template_string.c:231
+#: pebble/src/applib/template_string.c:230
 msgctxt "TmplStringSep"
 msgid ", and "
 msgstr " y "
@@ -328,224 +328,224 @@ msgstr " y "
 #. / Suffixes for days with no units
 #. / Suffixes for months with no units
 #. / Suffixes for years with no units
-#: pebble/src/applib/template_string.c:304
-#: pebble/src/applib/template_string.c:316
-#: pebble/src/applib/template_string.c:328
-#: pebble/src/applib/template_string.c:340
-#: pebble/src/applib/template_string.c:353
-#: pebble/src/applib/template_string.c:367
+#: pebble/src/applib/template_string.c:303
+#: pebble/src/applib/template_string.c:315
+#: pebble/src/applib/template_string.c:327
+#: pebble/src/applib/template_string.c:339
+#: pebble/src/applib/template_string.c:352
+#: pebble/src/applib/template_string.c:366
 msgctxt "TmplStringSing"
 msgid ""
 msgstr ""
 
+#: pebble/src/applib/template_string.c:303
+#: pebble/src/applib/template_string.c:315
+#: pebble/src/applib/template_string.c:327
+#: pebble/src/applib/template_string.c:339
+#: pebble/src/applib/template_string.c:352
+#: pebble/src/applib/template_string.c:366
+msgctxt "TmplStringPlur"
+msgid ""
+msgstr ""
+
 #: pebble/src/applib/template_string.c:304
 #: pebble/src/applib/template_string.c:316
 #: pebble/src/applib/template_string.c:328
 #: pebble/src/applib/template_string.c:340
 #: pebble/src/applib/template_string.c:353
 #: pebble/src/applib/template_string.c:367
-msgctxt "TmplStringPlur"
-msgid ""
-msgstr ""
-
-#: pebble/src/applib/template_string.c:305
-#: pebble/src/applib/template_string.c:317
-#: pebble/src/applib/template_string.c:329
-#: pebble/src/applib/template_string.c:341
-#: pebble/src/applib/template_string.c:354
-#: pebble/src/applib/template_string.c:368
 msgctxt "TmplStringMany"
 msgid ""
 msgstr ""
 
 #. / Suffixes for seconds with abbreviated units
-#: pebble/src/applib/template_string.c:307
+#: pebble/src/applib/template_string.c:306
 msgctxt "TmplStringSing"
 msgid " sec"
 msgstr " s"
 
-#: pebble/src/applib/template_string.c:307
+#: pebble/src/applib/template_string.c:306
 msgctxt "TmplStringPlur"
 msgid " sec"
 msgstr " s"
 
-#: pebble/src/applib/template_string.c:308
+#: pebble/src/applib/template_string.c:307
 msgctxt "TmplStringMany"
 msgid " sec"
 msgstr " s"
 
 #. / Suffixes for seconds with full units
-#: pebble/src/applib/template_string.c:310
+#: pebble/src/applib/template_string.c:309
 msgctxt "TmplStringSing"
 msgid " second"
 msgstr " segundo"
 
-#: pebble/src/applib/template_string.c:310
+#: pebble/src/applib/template_string.c:309
 msgctxt "TmplStringPlur"
 msgid " seconds"
 msgstr " segundos"
 
-#: pebble/src/applib/template_string.c:311
+#: pebble/src/applib/template_string.c:310
 msgctxt "TmplStringMany"
 msgid " seconds"
 msgstr " segundos"
 
 #. / Suffixes for minutes with abbreviated units
-#: pebble/src/applib/template_string.c:319
+#: pebble/src/applib/template_string.c:318
 msgctxt "TmplStringSing"
 msgid " min"
 msgstr " min"
 
-#: pebble/src/applib/template_string.c:319
+#: pebble/src/applib/template_string.c:318
 msgctxt "TmplStringPlur"
 msgid " min"
 msgstr " min"
 
-#: pebble/src/applib/template_string.c:320
+#: pebble/src/applib/template_string.c:319
 msgctxt "TmplStringMany"
 msgid " min"
 msgstr " min"
 
 #. / Suffixes for minutes with full units
-#: pebble/src/applib/template_string.c:322
+#: pebble/src/applib/template_string.c:321
 msgctxt "TmplStringSing"
 msgid " minute"
 msgstr " minuto"
 
-#: pebble/src/applib/template_string.c:322
+#: pebble/src/applib/template_string.c:321
 msgctxt "TmplStringPlur"
 msgid " minutes"
 msgstr " minutos"
 
-#: pebble/src/applib/template_string.c:323
+#: pebble/src/applib/template_string.c:322
 msgctxt "TmplStringMany"
 msgid " minutes"
 msgstr " minutos"
 
 #. / Suffixes for hours with abbreviated units
-#: pebble/src/applib/template_string.c:331
+#: pebble/src/applib/template_string.c:330
 msgctxt "TmplStringSing"
 msgid " hr"
 msgstr " h"
 
-#: pebble/src/applib/template_string.c:331
+#: pebble/src/applib/template_string.c:330
 msgctxt "TmplStringPlur"
 msgid " hr"
 msgstr " h"
 
-#: pebble/src/applib/template_string.c:332
+#: pebble/src/applib/template_string.c:331
 msgctxt "TmplStringMany"
 msgid " hr"
 msgstr " h"
 
 #. / Suffixes for hours with full units
-#: pebble/src/applib/template_string.c:334
+#: pebble/src/applib/template_string.c:333
 msgctxt "TmplStringSing"
 msgid " hour"
 msgstr " hora"
 
-#: pebble/src/applib/template_string.c:334
+#: pebble/src/applib/template_string.c:333
 msgctxt "TmplStringPlur"
 msgid " hours"
 msgstr " horas"
 
-#: pebble/src/applib/template_string.c:335
+#: pebble/src/applib/template_string.c:334
 msgctxt "TmplStringMany"
 msgid " hours"
 msgstr " horas"
 
 #. / Suffixes for days with abbreviated units
-#: pebble/src/applib/template_string.c:343
+#: pebble/src/applib/template_string.c:342
 msgctxt "TmplStringSing"
 msgid " d"
 msgstr " d"
 
-#: pebble/src/applib/template_string.c:343
+#: pebble/src/applib/template_string.c:342
 msgctxt "TmplStringPlur"
 msgid " d"
 msgstr " d"
 
-#: pebble/src/applib/template_string.c:344
+#: pebble/src/applib/template_string.c:343
 msgctxt "TmplStringMany"
 msgid " d"
 msgstr " d"
 
 #. / Suffixes for days with full units
-#: pebble/src/applib/template_string.c:346
+#: pebble/src/applib/template_string.c:345
 msgctxt "TmplStringSing"
 msgid " day"
 msgstr " día"
 
-#: pebble/src/applib/template_string.c:346
+#: pebble/src/applib/template_string.c:345
 msgctxt "TmplStringPlur"
 msgid " days"
 msgstr " días"
 
-#: pebble/src/applib/template_string.c:347
+#: pebble/src/applib/template_string.c:346
 msgctxt "TmplStringMany"
 msgid " days"
 msgstr " días"
 
 #. / Suffixes for months with abbreviated units
-#: pebble/src/applib/template_string.c:356
+#: pebble/src/applib/template_string.c:355
 msgctxt "TmplStringSing"
 msgid " mo"
 msgstr " M"
 
-#: pebble/src/applib/template_string.c:356
+#: pebble/src/applib/template_string.c:355
 msgctxt "TmplStringPlur"
 msgid " mo"
 msgstr " M"
 
-#: pebble/src/applib/template_string.c:357
+#: pebble/src/applib/template_string.c:356
 msgctxt "TmplStringMany"
 msgid " mo"
 msgstr " M"
 
 #. / Suffixes for months with full units
-#: pebble/src/applib/template_string.c:359
+#: pebble/src/applib/template_string.c:358
 msgctxt "TmplStringSing"
 msgid " month"
 msgstr " mes"
 
-#: pebble/src/applib/template_string.c:359
+#: pebble/src/applib/template_string.c:358
 msgctxt "TmplStringPlur"
 msgid " months"
 msgstr " meses"
 
-#: pebble/src/applib/template_string.c:360
+#: pebble/src/applib/template_string.c:359
 msgctxt "TmplStringMany"
 msgid " months"
 msgstr " meses"
 
 #. / Suffixes for years with abbreviated units
-#: pebble/src/applib/template_string.c:370
+#: pebble/src/applib/template_string.c:369
 msgctxt "TmplStringSing"
 msgid " yr"
 msgstr " a"
 
-#: pebble/src/applib/template_string.c:370
+#: pebble/src/applib/template_string.c:369
 msgctxt "TmplStringPlur"
 msgid " yr"
 msgstr " a"
 
-#: pebble/src/applib/template_string.c:371
+#: pebble/src/applib/template_string.c:370
 msgctxt "TmplStringMany"
 msgid " yr"
 msgstr " a"
 
 #. / Suffixes for years with full units
-#: pebble/src/applib/template_string.c:373
+#: pebble/src/applib/template_string.c:372
 msgctxt "TmplStringSing"
 msgid " year"
 msgstr " año"
 
-#: pebble/src/applib/template_string.c:373
+#: pebble/src/applib/template_string.c:372
 msgctxt "TmplStringPlur"
 msgid " years"
 msgstr " años"
 
-#: pebble/src/applib/template_string.c:374
+#: pebble/src/applib/template_string.c:373
 msgctxt "TmplStringMany"
 msgid " years"
 msgstr " años"
@@ -583,62 +583,62 @@ msgstr "Solo una vez"
 msgid "Check something first."
 msgstr "Selecciona algún día."
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:97
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
 msgid "Check bluetooth connection"
 msgstr "Comprueba conexión Bluetooth"
 
-#: pebble/src/applib/ui/time_range_selection_window.c:180
+#: pebble/src/applib/ui/time_range_selection_window.c:178
 msgid "Start"
 msgstr "Comienzo"
 
 #. / Vibrate at the end of notification animation (delayed)
-#: pebble/src/applib/ui/time_range_selection_window.c:184
+#: pebble/src/applib/ui/time_range_selection_window.c:182
 #: pebble/src/apps/system/settings/notifications.c:240
 msgid "End"
 msgstr "Final"
 
-#: pebble/src/applib/voice/voice_window.c:188
+#: pebble/src/applib/voice/voice_window.c:186
 msgid "Dictation is not available."
 msgstr "Dictado no disponible."
 
-#: pebble/src/applib/voice/voice_window.c:207
+#: pebble/src/applib/voice/voice_window.c:205
 msgid "Error occurred. Try again."
 msgstr "Algo va mal. Prueba otra vez."
 
-#: pebble/src/applib/voice/voice_window.c:214
-#: pebble/src/apps/system/app_fetch_ui.c:125
+#: pebble/src/applib/voice/voice_window.c:212
+#: pebble/src/apps/system/app_fetch_ui.c:124
 msgid "No internet connection"
 msgstr "Sin conexión a Internet"
 
-#: pebble/src/applib/voice/voice_window.c:226
+#: pebble/src/applib/voice/voice_window.c:224
 msgid "Enable voice in the settings page of the Pebble app."
 msgstr "Activa la voz en la página de ajustes de la app Pebble."
 
-#: pebble/src/applib/voice/voice_window.c:389
+#: pebble/src/applib/voice/voice_window.c:387
 msgid "Missed that. Try again."
 msgstr "¿Perdón? Prueba otra vez."
 
-#: pebble/src/applib/voice/voice_window.c:683
+#: pebble/src/applib/voice/voice_window.c:681
 msgid "Retrying"
 msgstr "Reintentando"
 
-#: pebble/src/applib/voice/voice_window.c:686
+#: pebble/src/applib/voice/voice_window.c:684
 msgid "Retrying offline"
 msgstr "Reintentando sin conexión"
 
-#: pebble/src/applib/voice/voice_window.c:1135
+#: pebble/src/applib/voice/voice_window.c:1133
 msgid "Listening"
 msgstr "Escuchando"
 
-#: pebble/src/apps/core/progress_ui.c:63
+#: pebble/src/apps/core/progress_ui.c:62
 msgid "Update Complete"
 msgstr "Actualización completa"
 
-#: pebble/src/apps/core/progress_ui.c:63
+#: pebble/src/apps/core/progress_ui.c:62
 msgid "Update Failed"
 msgstr "Actualización fallida"
 
-#: pebble/src/apps/core/progress_ui.c:175
+#: pebble/src/apps/core/progress_ui.c:174
 #: pebble/src/apps/system/settings/factory_reset.c:60
 msgid "Resetting..."
 msgstr "Reiniciando…"
@@ -763,7 +763,7 @@ msgid "Smart Alarm"
 msgstr "Alarma inteligente"
 
 #: pebble/src/apps/system/alarms/alarms.c:116
-#: pebble/src/popups/alarm_popup.c:79
+#: pebble/src/popups/alarm_popup.c:78
 msgid "Alarm Deleted"
 msgstr "Alarma eliminada"
 
@@ -792,11 +792,11 @@ msgstr "¡Deja que te despertemos en tu sueño más ligero para que estés total
 msgid "Alarms"
 msgstr "Alarmas"
 
-#: pebble/src/apps/system/app_fetch_ui.c:111
+#: pebble/src/apps/system/app_fetch_ui.c:110
 msgid "Not connected"
 msgstr "No conectado"
 
-#: pebble/src/apps/system/app_fetch_ui.c:123
+#: pebble/src/apps/system/app_fetch_ui.c:122
 msgid ""
 "No internet\n"
 "connection"
@@ -804,11 +804,11 @@ msgstr ""
 "Sin conexión\n"
 "a Internet"
 
-#: pebble/src/apps/system/app_fetch_ui.c:130
+#: pebble/src/apps/system/app_fetch_ui.c:129
 msgid "Incompatible JS"
 msgstr "JS incompatible"
 
-#: pebble/src/apps/system/app_fetch_ui.c:139
+#: pebble/src/apps/system/app_fetch_ui.c:138
 #: pebble/src/services/timeline/timeline_actions.c:272
 msgid "Failed"
 msgstr "Error"
@@ -988,7 +988,7 @@ msgstr "%i° - %s"
 msgid "%i°"
 msgstr "%i°"
 
-#: pebble/src/apps/system/music.c:924
+#: pebble/src/apps/system/music.c:923
 msgid ""
 "START PLAYBACK\n"
 "ON YOUR PHONE"
@@ -996,7 +996,7 @@ msgstr ""
 "COMIENZA LA MÚSICA\n"
 "EN TU MÓVIL"
 
-#: pebble/src/apps/system/music.c:1885
+#: pebble/src/apps/system/music.c:1884
 #: pebble/tests/unit/services/test_language_pack.c:73
 #: pebble/tests/unit/services/test_language_pack.c:75
 #: pebble/tests/unit/services/test_language_pack.c:77
@@ -1017,30 +1017,30 @@ msgstr ""
 msgid "Music"
 msgstr "Música"
 
-#: pebble/src/apps/system/notifications.c:418
+#: pebble/src/apps/system/notifications.c:417
 msgid "Done"
 msgstr "Hecho"
 
-#: pebble/src/apps/system/notifications.c:444
+#: pebble/src/apps/system/notifications.c:443
 msgid "Clear history?"
 msgstr "¿Borrar historial?"
 
 #. / Notification sender followed by the number of grouped notifications
-#: pebble/src/apps/system/notifications.c:713
+#: pebble/src/apps/system/notifications.c:712
 #, c-format
 msgid "%s (%u)"
 msgstr "%s (%u)"
 
-#: pebble/src/apps/system/notifications.c:752
-#: pebble/src/apps/system/notifications.c:759
+#: pebble/src/apps/system/notifications.c:751
+#: pebble/src/apps/system/notifications.c:758
 msgid "Clear All"
 msgstr "Borrar todas"
 
-#: pebble/src/apps/system/notifications.c:1010
+#: pebble/src/apps/system/notifications.c:1009
 msgid "No notifications"
 msgstr "Sin notificaciones"
 
-#: pebble/src/apps/system/notifications.c:1117
+#: pebble/src/apps/system/notifications.c:1116
 #: pebble/src/apps/system/settings/notifications.c:496
 #: pebble/src/apps/system/settings/quiet_time.c:541
 #: pebble/src/apps/system/settings/quiet_time.c:626
@@ -1049,7 +1049,7 @@ msgstr "Sin notificaciones"
 msgid "Notifications"
 msgstr "Notificaciones"
 
-#: pebble/src/apps/system/notifications.c:1131
+#: pebble/src/apps/system/notifications.c:1130
 msgid "Clear Notification History"
 msgstr "Borrar historial de notificaciones"
 
@@ -1058,42 +1058,42 @@ msgstr "Borrar historial de notificaciones"
 msgid "Nothing"
 msgstr "Nada"
 
-#: pebble/src/apps/system/reminders/reminder.c:61
+#: pebble/src/apps/system/reminders/reminder.c:60
 msgid "Completed"
 msgstr "Completado"
 
-#: pebble/src/apps/system/reminders/reminder.c:65
+#: pebble/src/apps/system/reminders/reminder.c:64
 msgid "Postpone"
 msgstr "Posponer"
 
-#: pebble/src/apps/system/reminders/reminder.c:69
+#: pebble/src/apps/system/reminders/reminder.c:68
 #: pebble/src/services/activity/activity_insights.c:469
 #: pebble/src/services/timeline/timeline.c:660
 msgid "Remove"
 msgstr "Eliminar"
 
-#: pebble/src/apps/system/reminders/reminder.c:119
+#: pebble/src/apps/system/reminders/reminder.c:118
 msgid "Added"
 msgstr "Añadido"
 
 #. / Banner title of reminders
-#: pebble/src/apps/system/reminders/reminder.c:305
+#: pebble/src/apps/system/reminders/reminder.c:304
 #: pebble/src/services/timeline/notification_layout.c:1013
 msgid "Reminder"
 msgstr "Recordatorio"
 
-#: pebble/src/apps/system/send_text/send_text.c:197
+#: pebble/src/apps/system/send_text/send_text.c:196
 #: pebble/src/apps/system/settings/health.c:184
 #: pebble/src/services/phone_call/util.c:18
 msgid "Unknown"
 msgstr "Desconocido"
 
-#: pebble/src/apps/system/send_text/send_text.c:256
-#: pebble/src/apps/system/send_text/send_text.c:340
+#: pebble/src/apps/system/send_text/send_text.c:255
+#: pebble/src/apps/system/send_text/send_text.c:339
 msgid "Select Contact"
 msgstr "Elegir contacto"
 
-#: pebble/src/apps/system/send_text/send_text.c:354
+#: pebble/src/apps/system/send_text/send_text.c:353
 msgid ""
 "Add contacts in\n"
 "mobile app"
@@ -1101,22 +1101,22 @@ msgstr ""
 "Añadir contactos\n"
 "en app móvil"
 
-#: pebble/src/apps/system/send_text/send_text.c:388
+#: pebble/src/apps/system/send_text/send_text.c:387
 msgid "Chat"
 msgstr ""
 
-#: pebble/src/apps/system/settings/activity_tracker.c:156
+#: pebble/src/apps/system/settings/activity_tracker.c:155
 msgid "No background apps"
 msgstr "Sin apps de fondo"
 
 #. / No Notification Window Timeout
-#: pebble/src/apps/system/settings/activity_tracker.c:164
+#: pebble/src/apps/system/settings/activity_tracker.c:163
 #: pebble/src/apps/system/settings/notifications.c:162
 msgid "None"
 msgstr "Ninguna"
 
-#: pebble/src/apps/system/settings/activity_tracker.c:237
-#: pebble/src/apps/system/settings/activity_tracker.c:254
+#: pebble/src/apps/system/settings/activity_tracker.c:236
+#: pebble/src/apps/system/settings/activity_tracker.c:253
 msgid "Background App"
 msgstr "App de fondo"
 
@@ -1174,12 +1174,12 @@ msgstr "Habilitando..."
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
-#: pebble/src/apps/system/settings/bluetooth.h:32
+#: pebble/src/apps/system/settings/bluetooth.h:31
 msgid "Remember to also forget your Pebble's Bluetooth connection from your phone."
 msgstr "Recuerda que también debes olvidar tu Pebble en los ajustes Bluetooth de tu móvil."
 
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
-#: pebble/src/apps/system/settings/dark_mode_menu.c:18
+#: pebble/src/apps/system/settings/dark_mode_menu.c:17
 #: pebble/src/apps/system/settings/display.c:480
 #: pebble/src/apps/system/settings/display.c:730
 #: pebble/src/apps/system/settings/display.c:734
@@ -1200,7 +1200,7 @@ msgstr "Recuerda que también debes olvidar tu Pebble en los ajustes Bluetooth d
 msgid "Off"
 msgstr "Off"
 
-#: pebble/src/apps/system/settings/dark_mode_menu.c:19
+#: pebble/src/apps/system/settings/dark_mode_menu.c:18
 #: pebble/src/apps/system/settings/display.c:480
 #: pebble/src/apps/system/settings/display.c:730
 #: pebble/src/apps/system/settings/display.c:734
@@ -1220,17 +1220,17 @@ msgstr "Off"
 msgid "On"
 msgstr "On"
 
-#: pebble/src/apps/system/settings/dark_mode_menu.c:20
+#: pebble/src/apps/system/settings/dark_mode_menu.c:19
 #: pebble/src/apps/system/settings/quiet_time.c:485
 #: pebble/src/apps/system/settings/quiet_time.c:619
 msgid "Schedule"
 msgstr "Programación"
 
-#: pebble/src/apps/system/settings/dark_mode_menu.c:77
+#: pebble/src/apps/system/settings/dark_mode_menu.c:76
 msgid "DARK MODE"
 msgstr "MODO OSCURO"
 
-#: pebble/src/apps/system/settings/dark_mode_menu.c:77
+#: pebble/src/apps/system/settings/dark_mode_menu.c:76
 #: pebble/src/apps/system/settings/themes.c:158
 msgid "Dark Mode"
 msgstr "Modo Oscuro"
@@ -1691,64 +1691,64 @@ msgid "Status Bar"
 msgstr "Barra de estado"
 
 #. / Shown in Quick Launch Settings as the title of the tap up button option.
-#: pebble/src/apps/system/settings/quick_launch.c:58
+#: pebble/src/apps/system/settings/quick_launch.c:57
 msgid "Tap Up"
 msgstr "Toque arriba"
 
 #. / Shown in Quick Launch Settings as the title of the tap down button option.
-#: pebble/src/apps/system/settings/quick_launch.c:60
+#: pebble/src/apps/system/settings/quick_launch.c:59
 msgid "Tap Down"
 msgstr "Toque abajo"
 
 #. / Shown in Quick Launch Settings as the title of the hold up button quick launch option.
-#: pebble/src/apps/system/settings/quick_launch.c:62
+#: pebble/src/apps/system/settings/quick_launch.c:61
 msgid "Hold Up"
 msgstr "Mantener arriba"
 
 #. / Shown in Quick Launch Settings as the title of the hold center button quick launch option.
-#: pebble/src/apps/system/settings/quick_launch.c:64
+#: pebble/src/apps/system/settings/quick_launch.c:63
 msgid "Hold Center"
 msgstr "Mantener centro"
 
 #. / Shown in Quick Launch Settings as the title of the hold down button quick launch option.
-#: pebble/src/apps/system/settings/quick_launch.c:66
+#: pebble/src/apps/system/settings/quick_launch.c:65
 msgid "Hold Down"
 msgstr "Mantener abajo"
 
 #. / Shown in Quick Launch Settings as the title of the hold back button quick launch option.
-#: pebble/src/apps/system/settings/quick_launch.c:68
+#: pebble/src/apps/system/settings/quick_launch.c:67
 msgid "Hold Back"
 msgstr "Mantener atrás"
 
 #. / Shown in Quick Launch Settings as the title of the list of actions.
 #. / Title of the Quick Launch menu listing the available actions.
-#: pebble/src/apps/system/settings/quick_launch.c:73
-#: pebble/src/apps/system/settings/quick_launch_app_menu.c:37
+#: pebble/src/apps/system/settings/quick_launch.c:72
+#: pebble/src/apps/system/settings/quick_launch_app_menu.c:36
 msgid "Actions"
 msgstr "Acciones"
 
 #. / Shown in Quick Launch Settings as the title of the list of apps.
 #. / Title of the Quick Launch menu listing the installed apps.
-#: pebble/src/apps/system/settings/quick_launch.c:75
-#: pebble/src/apps/system/settings/quick_launch_app_menu.c:39
+#: pebble/src/apps/system/settings/quick_launch.c:74
+#: pebble/src/apps/system/settings/quick_launch_app_menu.c:38
 msgid "Apps"
 msgstr "Aplicaciones"
 
 #. / Shown in Quick Launch Settings when no action or app is bound to the button.
-#: pebble/src/apps/system/settings/quick_launch.c:82
-#: pebble/src/apps/system/settings/quick_launch_app_menu.c:111
+#: pebble/src/apps/system/settings/quick_launch.c:81
+#: pebble/src/apps/system/settings/quick_launch_app_menu.c:110
 msgid "Unassigned"
 msgstr "Sin asignar"
 
 #. / Title of the Quick Launch Settings submenu in Settings
 #. / Title for the Quick Launch first use dialog.
-#: pebble/src/apps/system/settings/quick_launch.c:176
-#: pebble/src/apps/system/settings/quick_launch.c:250
-#: pebble/src/apps/system/settings/quick_launch_setup_menu.c:46
+#: pebble/src/apps/system/settings/quick_launch.c:175
+#: pebble/src/apps/system/settings/quick_launch.c:249
+#: pebble/src/apps/system/settings/quick_launch_setup_menu.c:45
 msgid "Quick Launch"
 msgstr "Inicio rápido"
 
-#: pebble/src/apps/system/settings/quick_launch_setup_menu.c:49
+#: pebble/src/apps/system/settings/quick_launch_setup_menu.c:48
 msgid "Open favorite apps quickly with a long button press from your watchface."
 msgstr "Inicia tus apps favoritas con una pulsación larga desde tu carátula."
 
@@ -1807,11 +1807,11 @@ msgstr "Todo listo"
 msgid "Forget"
 msgstr "Olvidar"
 
-#: pebble/src/apps/system/settings/settings.c:227
+#: pebble/src/apps/system/settings/settings.c:226
 msgid "Settings"
 msgstr "Ajustes"
 
-#: pebble/src/apps/system/settings/speaker_volume_window.c:56
+#: pebble/src/apps/system/settings/speaker_volume_window.c:55
 #: pebble/src/apps/system/settings/vibe_patterns.c:101
 msgid "Volume"
 msgstr "Volumen"
@@ -2151,7 +2151,7 @@ msgid "Appears on your watchface when an event is about to start."
 msgstr "Aparece en tu carátula cuando un evento está a punto de comenzar."
 
 #: pebble/src/apps/system/settings/timeline.c:298
-#: pebble/src/apps/system/timeline/timeline.c:1313
+#: pebble/src/apps/system/timeline/timeline.c:1311
 msgid "Timeline"
 msgstr "Timeline"
 
@@ -2181,17 +2181,17 @@ msgstr "Sonido"
 msgid "Vibrations"
 msgstr "Vibraciones"
 
-#: pebble/src/apps/system/timeline/timeline.c:909
+#: pebble/src/apps/system/timeline/timeline.c:907
 msgid "No events"
 msgstr "Sin eventos"
 
-#: pebble/src/apps/system/timeline/timeline.c:1285
+#: pebble/src/apps/system/timeline/timeline.c:1283
 msgid "Timeline Future"
 msgstr "Timeline futuro"
 
 #. / The title of Timeline Past in Quick Launch. If the translation is too long, cut out
 #. / Timeline and only translate "Past".
-#: pebble/src/apps/system/timeline/timeline.c:1300
+#: pebble/src/apps/system/timeline/timeline.c:1298
 msgid "Timeline Past"
 msgstr "Timeline pasado"
 
@@ -2273,7 +2273,7 @@ msgid "Toggle Motion Backlight"
 msgstr "Iluminación por movimiento"
 
 #. / The Quick Launch action that toggles Quiet Time.
-#: pebble/src/apps/system/toggle/quiet_time.c:26
+#: pebble/src/apps/system/toggle/quiet_time.c:25
 msgid "Toggle Quiet Time"
 msgstr "Modo Discreto"
 
@@ -2911,45 +2911,45 @@ msgstr "ENTRENAMIENTO"
 msgid "GO!"
 msgstr "¡VAMOS!"
 
-#: pebble/src/apps/system/workout/utils.c:20
+#: pebble/src/apps/system/workout/utils.c:19
 msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
 msgstr "¿Sigues sudando? Tu entrenamiento sigue activo y finalizará pronto. Abre el entrenamiento para mantenerlo en marcha."
 
-#: pebble/src/apps/system/workout/utils.c:32
+#: pebble/src/apps/system/workout/utils.c:31
 #: pebble/src/services/activity/activity_insights.c:1281
 #: pebble/src/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "Descartar"
 
-#: pebble/src/apps/system/workout/utils.c:36
+#: pebble/src/apps/system/workout/utils.c:35
 msgid "End Workout"
 msgstr "Terminar entrenamiento"
 
-#: pebble/src/apps/system/workout/utils.c:42
+#: pebble/src/apps/system/workout/utils.c:41
 msgid "Open Workout"
 msgstr "Ejercicio libre"
 
 #. / Workout Label
-#: pebble/src/apps/system/workout/utils.c:95
+#: pebble/src/apps/system/workout/utils.c:94
 #: pebble/src/apps/system/workout/workout.c:277
 #: pebble/src/services/activity/activity_insights.c:1860
 msgid "Workout"
 msgstr "Entrenamiento"
 
 #. / Walk Label
-#: pebble/src/apps/system/workout/utils.c:98
+#: pebble/src/apps/system/workout/utils.c:97
 #: pebble/src/services/activity/activity_insights.c:1858
 msgid "Walk"
 msgstr "Paseo"
 
 #. / Run Label
-#: pebble/src/apps/system/workout/utils.c:101
+#: pebble/src/apps/system/workout/utils.c:100
 #: pebble/src/services/activity/activity_insights.c:1856
 msgid "Run"
 msgstr "Carrera"
 
 #. / Workout automatically detected dialog text
-#: pebble/src/apps/system/workout/utils.c:119
+#: pebble/src/apps/system/workout/utils.c:118
 msgid ""
 "Workout\n"
 "Detected"
@@ -2958,7 +2958,7 @@ msgstr ""
 "detectado"
 
 #. / Walk automatically detected dialog text
-#: pebble/src/apps/system/workout/utils.c:122
+#: pebble/src/apps/system/workout/utils.c:121
 msgid ""
 "Walk\n"
 "Detected"
@@ -2967,7 +2967,7 @@ msgstr ""
 "detectado"
 
 #. / Run automatically detected dialog text
-#: pebble/src/apps/system/workout/utils.c:125
+#: pebble/src/apps/system/workout/utils.c:124
 msgid ""
 "Run\n"
 "Detected"
@@ -3026,20 +3026,20 @@ msgstr "%d"
 msgid "%B %e"
 msgstr "%e %B"
 
-#: pebble/src/popups/alarm_popup.c:60
+#: pebble/src/popups/alarm_popup.c:59
 #, c-format
 msgid "Snooze for %d minutes"
 msgstr "Posponer durante %d minutos"
 
-#: pebble/src/popups/alarm_popup.c:79
+#: pebble/src/popups/alarm_popup.c:78
 msgid "Alarm dismissed"
 msgstr "Alarma descartada"
 
-#: pebble/src/popups/bluetooth_pairing_ui.c:230
+#: pebble/src/popups/bluetooth_pairing_ui.c:229
 msgid "Pair?"
 msgstr "¿Conectar?"
 
-#: pebble/src/popups/crashed_ui.c:92
+#: pebble/src/popups/crashed_ui.c:91
 #, c-format
 msgid ""
 "%s%.*s is not responding.\n"
@@ -3050,11 +3050,11 @@ msgstr ""
 "\n"
 "¿Abrir app?"
 
-#: pebble/src/popups/crashed_ui.c:148
+#: pebble/src/popups/crashed_ui.c:147
 msgid "A bug report has been captured. Please finish uploading the bug report using the Pebble phone app."
 msgstr "Se ha capturado un informe de error. Termina de subirlo con la app Pebble del teléfono."
 
-#: pebble/src/popups/health_tracking_ui.c:74
+#: pebble/src/popups/health_tracking_ui.c:73
 msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr "Esta característica requiere Pebble Salud para funcionar. Activa Salud en la app móvil de Pebble para continuar."
 
@@ -3064,77 +3064,77 @@ msgstr "Esta característica requiere Pebble Salud para funcionar. Activa Salud 
 msgid "Listening..."
 msgstr "Escuchando"
 
-#: pebble/src/popups/notifications/notification_window.c:926
+#: pebble/src/popups/notifications/notification_window.c:925
 msgid "Snoozed"
 msgstr "Pospuesta"
 
-#: pebble/src/popups/notifications/notification_window.c:959
+#: pebble/src/popups/notifications/notification_window.c:958
 msgid "Muted"
 msgstr "Silenciada"
 
-#: pebble/src/popups/notifications/notification_window.c:1129
+#: pebble/src/popups/notifications/notification_window.c:1128
 msgid "Snooze"
 msgstr "Posponer"
 
-#: pebble/src/popups/notifications/notification_window.c:1147
+#: pebble/src/popups/notifications/notification_window.c:1146
 #, c-format
 msgid "Mute %s"
 msgstr "Silenciar %s"
 
-#: pebble/src/popups/notifications/notification_window.c:1165
+#: pebble/src/popups/notifications/notification_window.c:1164
 msgid "Mute 1 Hour"
 msgstr "Silenciar 1 hora"
 
-#: pebble/src/popups/notifications/notification_window.c:1168
+#: pebble/src/popups/notifications/notification_window.c:1167
 msgid "Mute Today"
 msgstr "Silenciar hoy"
 
-#: pebble/src/popups/notifications/notification_window.c:1171
+#: pebble/src/popups/notifications/notification_window.c:1170
 msgid "Mute Always"
 msgstr "Silenciar siempre"
 
-#: pebble/src/popups/notifications/notification_window.c:1174
+#: pebble/src/popups/notifications/notification_window.c:1173
 msgid "Mute Weekends"
 msgstr "Silenciar findes"
 
-#: pebble/src/popups/notifications/notification_window.c:1177
+#: pebble/src/popups/notifications/notification_window.c:1176
 msgid "Mute Weekdays"
 msgstr "Silenciar laborables"
 
-#: pebble/src/popups/notifications/notification_window.c:1185
+#: pebble/src/popups/notifications/notification_window.c:1184
 msgid "Dismiss All"
 msgstr "Descartar todas"
 
-#: pebble/src/popups/notifications/notification_window.c:1191
+#: pebble/src/popups/notifications/notification_window.c:1190
 msgid "End Quiet Time"
 msgstr "Finalizar modo discreto"
 
-#: pebble/src/popups/notifications/notification_window.c:1192
+#: pebble/src/popups/notifications/notification_window.c:1191
 msgid "Start Quiet Time"
 msgstr "Empezar modo discreto"
 
-#: pebble/src/popups/phone_ui.c:583
+#: pebble/src/popups/phone_ui.c:582
 msgid "Call Accepted"
 msgstr "Aceptada"
 
-#: pebble/src/popups/phone_ui.c:586
+#: pebble/src/popups/phone_ui.c:585
 msgid "Disconnected"
 msgstr "Desconectado"
 
-#: pebble/src/popups/phone_ui.c:589
+#: pebble/src/popups/phone_ui.c:588
 msgid "Call Ended"
 msgstr "Finalizada"
 
-#: pebble/src/popups/phone_ui.c:592
+#: pebble/src/popups/phone_ui.c:591
 msgid "Call Declined"
 msgstr "Rechazada"
 
-#: pebble/src/popups/switch_worker_ui.c:95
+#: pebble/src/popups/switch_worker_ui.c:94
 #, c-format
 msgid "Run %s instead of %s as the background app?"
 msgstr "¿Usar %s en vez de %s como app de fondo?"
 
-#: pebble/src/popups/wakeup_ui.c:53
+#: pebble/src/popups/wakeup_ui.c:52
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "Mientras que tu Pebble estaba apagado ocurrieron eventos para las siguientes apps:\n"
 
@@ -3143,15 +3143,15 @@ msgstr "Mientras que tu Pebble estaba apagado ocurrieron eventos para las siguie
 msgid "%.*s is not responding"
 msgstr "%.*s no responde"
 
-#: pebble/src/process_management/process_manager.c:212
+#: pebble/src/process_management/process_manager.c:210
 msgid "This app requires a newer version of the Pebble firmware."
 msgstr "Esta app necesita una nueva versión del firmware Pebble."
 
-#: pebble/src/process_management/process_manager.c:336
+#: pebble/src/process_management/process_manager.c:334
 msgid "This app needs hardware this watch does not have."
 msgstr "Esta aplicación requiere un hardware del que este reloj no dispone."
 
-#: pebble/src/process_management/process_manager.c:382
+#: pebble/src/process_management/process_manager.c:380
 msgid "This app uses RockyJS which is no longer supported."
 msgstr "Esta app usa RockyJS, que ya no es compatible."
 
@@ -4184,15 +4184,15 @@ msgstr "Puesta de sol"
 msgid "Standard - Medium"
 msgstr "Media intensidad"
 
-#: pebble/src/shell/normal/battery_ui.c:357
+#: pebble/src/shell/normal/battery_ui.c:356
 msgid "Fully Charged"
 msgstr "Cargado a tope"
 
-#: pebble/src/shell/normal/battery_ui.c:363
+#: pebble/src/shell/normal/battery_ui.c:362
 msgid "Charging"
 msgstr "Cargando"
 
-#: pebble/src/shell/normal/battery_ui.c:381
+#: pebble/src/shell/normal/battery_ui.c:380
 #, c-format
 msgid "Powered 'til %s"
 msgstr "Con carga hasta %s"
