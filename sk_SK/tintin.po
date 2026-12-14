@@ -2998,15 +2998,15 @@ msgstr "Počas vypnutého stavu hodiniek Pebble došlo k udalostiam prebudenia p
 msgid "%.*s is not responding"
 msgstr "%.*s neodpovedá"
 
-#: pebble/src/process_management/process_manager.c:209
+#: pebble/src/process_management/process_manager.c:255
 msgid "This app requires a newer version of the Pebble firmware."
 msgstr "Táto aplikácia vyžaduje novšiu verziu firmvéru Pebble."
 
-#: pebble/src/process_management/process_manager.c:333
+#: pebble/src/process_management/process_manager.c:379
 msgid "This app needs hardware this watch does not have."
 msgstr "Táto aplikácia vyžaduje hardvér, ktorý tieto hodinky nemajú."
 
-#: pebble/src/process_management/process_manager.c:379
+#: pebble/src/process_management/process_manager.c:425
 msgid "This app uses RockyJS which is no longer supported."
 msgstr "Táto aplikácia používa RockyJS, ktorý už nie je podporovaný."
 

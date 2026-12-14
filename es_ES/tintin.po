@@ -3078,15 +3078,15 @@ msgstr "Mientras que tu Pebble estaba apagado ocurrieron eventos para las siguie
 msgid "%.*s is not responding"
 msgstr "%.*s no responde"
 
-#: pebble/src/process_management/process_manager.c:209
+#: pebble/src/process_management/process_manager.c:255
 msgid "This app requires a newer version of the Pebble firmware."
 msgstr "Esta app necesita una nueva versión del firmware Pebble."
 
-#: pebble/src/process_management/process_manager.c:333
+#: pebble/src/process_management/process_manager.c:379
 msgid "This app needs hardware this watch does not have."
 msgstr "Esta aplicación requiere un hardware del que este reloj no dispone."
 
-#: pebble/src/process_management/process_manager.c:379
+#: pebble/src/process_management/process_manager.c:425
 msgid "This app uses RockyJS which is no longer supported."
 msgstr "Esta app usa RockyJS, que ya no es compatible."
 
