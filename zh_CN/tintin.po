@@ -571,7 +571,7 @@ msgstr "仅一次"
 msgid "Check something first."
 msgstr "请至少勾选一项。"
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:102
 msgid "Check bluetooth connection"
 msgstr "请检查蓝牙连接"
 
@@ -3001,7 +3001,7 @@ msgstr "将 %s 作为后台应用运行而非 %s？"
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "您的 Pebble 在关机期间发生了以下唤醒事件：\n"
 
-#: pebble/src/process_management/app_manager.c:535
+#: pebble/src/process_management/app_manager.c:537
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s 无响应"

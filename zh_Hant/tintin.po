@@ -573,7 +573,7 @@ msgstr "僅這一次"
 msgid "Check something first."
 msgstr "先檢查某些東西"
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:102
 msgid "Check bluetooth connection"
 msgstr "檢查藍牙連線"
 
@@ -2986,7 +2986,7 @@ msgstr "以 %s 取代原本的 %s 成為背景應用程式嗎？"
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "在您的 Pebble 關機時發生了喚醒事件：\n"
 
-#: pebble/src/process_management/app_manager.c:535
+#: pebble/src/process_management/app_manager.c:537
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s 沒有回應"

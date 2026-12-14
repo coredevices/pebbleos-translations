@@ -573,7 +573,7 @@ msgstr "Raz"
 msgid "Check something first."
 msgstr "Najpierw coś zaznacz."
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:102
 msgid "Check bluetooth connection"
 msgstr "Sprawdź połączenie Bluetooth"
 
@@ -3130,7 +3130,7 @@ msgstr "Uruchomić %s zamiast %s jako aplikację w tle?"
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "Gdy Pebble był wyłączony, wystąpiły zdarzenia dla:\n"
 
-#: pebble/src/process_management/app_manager.c:535
+#: pebble/src/process_management/app_manager.c:537
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s nie reaguje"

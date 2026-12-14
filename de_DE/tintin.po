@@ -571,7 +571,7 @@ msgstr "Nur einmal"
 msgid "Check something first."
 msgstr "Mindestens einen Haken setzen."
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:102
 msgid "Check bluetooth connection"
 msgstr "Bluetooth-Verbindung prüfen"
 
@@ -3075,7 +3075,7 @@ msgstr "%s anstelle von %s im Hintergrund ausführen?"
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "Während deine Pebble aus war, sind Ereignisse aufgetreten für:\n"
 
-#: pebble/src/process_management/app_manager.c:535
+#: pebble/src/process_management/app_manager.c:537
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s antwortet nicht"

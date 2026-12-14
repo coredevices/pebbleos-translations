@@ -573,7 +573,7 @@ msgstr "Len raz"
 msgid "Check something first."
 msgstr "Najprv niečo skontroluj."
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:102
 msgid "Check bluetooth connection"
 msgstr "Skontroluj Bluetooth pripojenie"
 
@@ -2993,7 +2993,7 @@ msgstr "Spustiť %s namiesto %s ako aplikáciu na pozadí?"
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "Počas vypnutého stavu hodiniek Pebble došlo k udalostiam prebudenia pre:\n"
 
-#: pebble/src/process_management/app_manager.c:535
+#: pebble/src/process_management/app_manager.c:537
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s neodpovedá"

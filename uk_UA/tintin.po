@@ -573,7 +573,7 @@ msgstr "Лише раз"
 msgid "Check something first."
 msgstr "Оберіть щось спочатку."
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:102
 msgid "Check bluetooth connection"
 msgstr "Перевірте Bluetooth-з'єднання"
 
@@ -2993,7 +2993,7 @@ msgstr "Запустити %s замість %s як фоновий застос
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "Поки годинник було вимкнено, відбулись події пробудження для::\n"
 
-#: pebble/src/process_management/app_manager.c:535
+#: pebble/src/process_management/app_manager.c:537
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s не відповідає"

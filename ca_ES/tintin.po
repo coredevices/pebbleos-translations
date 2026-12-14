@@ -571,7 +571,7 @@ msgstr "Només un cop"
 msgid "Check something first."
 msgstr "Comprova alguna cosa abans."
 
-#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:96
+#: pebble/src/applib/ui/dialogs/bt_conn_dialog.c:102
 msgid "Check bluetooth connection"
 msgstr "Comprova la connexió Bluetooth"
 
@@ -3079,7 +3079,7 @@ msgstr "Vols executar %s en lloc de %s com a app en segon pla?"
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "Mentre el Pebble estava apagat hi ha hagut esdeveniments de despertador per a:\n"
 
-#: pebble/src/process_management/app_manager.c:535
+#: pebble/src/process_management/app_manager.c:537
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s no respon"
