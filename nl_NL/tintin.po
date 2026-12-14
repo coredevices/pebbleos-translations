@@ -1159,8 +1159,9 @@ msgstr "Remember to also forget your Pebble's Bluetooth connection from your pho
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
 #: pebble/src/apps/system/settings/dark_mode_menu.c:17
 #: pebble/src/apps/system/settings/display.c:480
-#: pebble/src/apps/system/settings/display.c:730
-#: pebble/src/apps/system/settings/display.c:734
+#: pebble/src/apps/system/settings/display.c:744
+#: pebble/src/apps/system/settings/display.c:748
+#: pebble/src/apps/system/settings/display.c:753
 #: pebble/src/apps/system/settings/health.c:177
 #: pebble/src/apps/system/settings/health.c:206
 #: pebble/src/apps/system/settings/health.c:211
@@ -1180,8 +1181,9 @@ msgstr "Uit"
 
 #: pebble/src/apps/system/settings/dark_mode_menu.c:18
 #: pebble/src/apps/system/settings/display.c:480
-#: pebble/src/apps/system/settings/display.c:730
-#: pebble/src/apps/system/settings/display.c:734
+#: pebble/src/apps/system/settings/display.c:744
+#: pebble/src/apps/system/settings/display.c:748
+#: pebble/src/apps/system/settings/display.c:753
 #: pebble/src/apps/system/settings/health.c:177
 #: pebble/src/apps/system/settings/health.c:205
 #: pebble/src/apps/system/settings/health.c:211
@@ -1214,7 +1216,7 @@ msgid "Dark Mode"
 msgstr "Donkere modus"
 
 #: pebble/src/apps/system/settings/display.c:96
-#: pebble/src/apps/system/settings/display.c:752
+#: pebble/src/apps/system/settings/display.c:772
 #: pebble/src/apps/system/settings/system.c:226
 msgid "Language"
 msgstr "Taal"
@@ -1240,7 +1242,7 @@ msgstr "Larger"
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
 #: pebble/src/apps/system/settings/display.c:120
-#: pebble/src/apps/system/settings/display.c:745
+#: pebble/src/apps/system/settings/display.c:765
 #: pebble/src/apps/system/settings/notifications.c:135
 #: pebble/src/apps/system/settings/notifications.c:356
 msgid "Text Size"
@@ -1285,7 +1287,7 @@ msgid "Left-Handed"
 msgstr "Left-Handed"
 
 #: pebble/src/apps/system/settings/display.c:203
-#: pebble/src/apps/system/settings/display.c:739
+#: pebble/src/apps/system/settings/display.c:759
 msgid "Orientation"
 msgstr "Orientation"
 
@@ -1379,7 +1381,7 @@ msgstr "LICHT"
 #. / String within Settings->Notifications that describes backlight setting
 #: pebble/src/apps/system/settings/display.c:327
 #: pebble/src/apps/system/settings/display.c:459
-#: pebble/src/apps/system/settings/display.c:719
+#: pebble/src/apps/system/settings/display.c:733
 #: pebble/src/apps/system/settings/notifications.c:381
 #: pebble/src/apps/system/settings/quiet_time.c:587
 #: pebble/src/apps/system/settings/quiet_time.c:630
@@ -1415,7 +1417,7 @@ msgstr "On"
 
 #: pebble/src/apps/system/settings/display.c:474
 #: pebble/src/apps/system/settings/display.c:498
-#: pebble/src/apps/system/settings/display.c:721
+#: pebble/src/apps/system/settings/display.c:735
 msgctxt "DeviceState"
 msgid "Off"
 msgstr "Uit"
@@ -1438,24 +1440,30 @@ msgid "Max Intensity"
 msgstr "Max Intensity"
 
 #: pebble/src/apps/system/settings/display.c:606
-#: pebble/src/apps/system/settings/display.c:724
+#: pebble/src/apps/system/settings/display.c:738
 msgid "Backlight Settings"
 msgstr "Lichtinstellingen"
 
-#: pebble/src/apps/system/settings/display.c:729
+#: pebble/src/apps/system/settings/display.c:743
 #: pebble/src/apps/system/settings/quiet_time.c:535
 msgid "Touch"
 msgstr "Touch"
 
-#: pebble/src/apps/system/settings/display.c:733
+#: pebble/src/apps/system/settings/display.c:747
 msgid "Touch Navigation"
 msgstr "Touchnavigatie"
 
-#: pebble/src/apps/system/settings/display.c:757
+#: pebble/src/apps/system/settings/display.c:752
+#, fuzzy
+#| msgid "Sounds & Haptics"
+msgid "Touch Haptics"
+msgstr "Sounds & Haptics"
+
+#: pebble/src/apps/system/settings/display.c:777
 msgid "Legacy Apps"
 msgstr "Legacy Apps"
 
-#: pebble/src/apps/system/settings/display.c:800
+#: pebble/src/apps/system/settings/display.c:820
 msgid "Display"
 msgstr "Scherm"
 
