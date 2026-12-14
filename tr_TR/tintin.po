@@ -18,7 +18,6 @@ msgstr ""
 "X-Generator: Weblate 2026.9.1\n"
 
 #: pebble/include/pebble/services/vibes/vibes.def:4
-#: pebble/src/services/vibes/vibes.def:4
 msgctxt "NotifVibe"
 msgid "Disabled"
 msgstr "Devre dışı"
@@ -27,7 +26,6 @@ msgstr "Devre dışı"
 #: pebble/include/pebble/services/vibes/vibes.def:5
 #: pebble/include/pebble/services/vibes/vibes.def:6
 #: pebble/src/services/vibes/vibe_intensity.c:39
-#: pebble/src/services/vibes/vibes.def:5 pebble/src/services/vibes/vibes.def:6
 msgid "Standard - Low"
 msgstr "Standart — Düşük"
 
@@ -35,267 +33,257 @@ msgstr "Standart — Düşük"
 #: pebble/include/pebble/services/vibes/vibes.def:7
 #: pebble/include/pebble/services/vibes/vibes.def:8
 #: pebble/src/services/vibes/vibe_intensity.c:47
-#: pebble/src/services/vibes/vibes.def:7 pebble/src/services/vibes/vibes.def:8
 msgid "Standard - High"
 msgstr "Standart — Yüksek"
 
 #: pebble/include/pebble/services/vibes/vibes.def:9
-#: pebble/src/services/vibes/vibes.def:9
 msgid "Pulse"
 msgstr "Nabız"
 
 #: pebble/include/pebble/services/vibes/vibes.def:10
-#: pebble/src/services/vibes/vibes.def:10
 msgid "Nudge Nudge"
 msgstr "Tık Tık"
 
 #: pebble/include/pebble/services/vibes/vibes.def:11
-#: pebble/src/services/vibes/vibes.def:11
 msgid "Jackhammer"
 msgstr "Kaya matkabı"
 
 #: pebble/include/pebble/services/vibes/vibes.def:15
-#: pebble/src/services/vibes/vibes.def:15
 msgid "Gentle"
 msgstr "Nazik"
 
 #: pebble/include/pebble/services/vibes/vibes.def:16
-#: pebble/src/services/vibes/vibes.def:16
 msgid "Double Pulse Medium"
 msgstr "Çift nabız orta"
 
 #: pebble/include/pebble/services/vibes/vibes.def:17
-#: pebble/src/services/vibes/vibes.def:17
 msgid "Pebble Morse"
 msgstr "Pebble Mors"
 
 #: pebble/include/pebble/services/vibes/vibes.def:18
-#: pebble/src/services/vibes/vibes.def:18
 msgid "Heartbeat"
 msgstr "Kalp atışı"
 
 #: pebble/include/pebble/services/vibes/vibes.def:19
 #: pebble/src/apps/system/settings/display.c:250
-#: pebble/src/services/vibes/vibes.def:19
 msgid "Double Tap"
 msgstr "İki Vuruş"
 
 #: pebble/include/pebble/services/vibes/vibes.def:20
-#: pebble/src/services/vibes/vibes.def:20
 msgid "Wave"
 msgstr "Dalga"
 
-#: pebble/src/applib/pbl_std/timelocal.c:38
+#: pebble/src/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
 msgid "Jan"
 msgstr "Oca"
 
-#: pebble/src/applib/pbl_std/timelocal.c:38
+#: pebble/src/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
 msgid "Feb"
 msgstr "Şub"
 
-#: pebble/src/applib/pbl_std/timelocal.c:39
+#: pebble/src/applib/pbl_std/timelocal.c:37
 msgctxt "MonthAbbr"
 msgid "Mar"
 msgstr "Mar"
 
-#: pebble/src/applib/pbl_std/timelocal.c:39
+#: pebble/src/applib/pbl_std/timelocal.c:37
 msgctxt "MonthAbbr"
 msgid "Apr"
 msgstr "Nis"
 
-#: pebble/src/applib/pbl_std/timelocal.c:40
+#: pebble/src/applib/pbl_std/timelocal.c:38
 msgctxt "MonthAbbr"
 msgid "May"
 msgstr "May"
 
-#: pebble/src/applib/pbl_std/timelocal.c:40
+#: pebble/src/applib/pbl_std/timelocal.c:38
 msgctxt "MonthAbbr"
 msgid "Jun"
 msgstr "Haz"
 
-#: pebble/src/applib/pbl_std/timelocal.c:41
+#: pebble/src/applib/pbl_std/timelocal.c:39
 msgctxt "MonthAbbr"
 msgid "Jul"
 msgstr "Tem"
 
-#: pebble/src/applib/pbl_std/timelocal.c:41
+#: pebble/src/applib/pbl_std/timelocal.c:39
 msgctxt "MonthAbbr"
 msgid "Aug"
 msgstr "Ağu"
 
-#: pebble/src/applib/pbl_std/timelocal.c:42
+#: pebble/src/applib/pbl_std/timelocal.c:40
 msgctxt "MonthAbbr"
 msgid "Sep"
 msgstr "Eyl"
 
-#: pebble/src/applib/pbl_std/timelocal.c:42
+#: pebble/src/applib/pbl_std/timelocal.c:40
 msgctxt "MonthAbbr"
 msgid "Oct"
 msgstr "Eki"
 
-#: pebble/src/applib/pbl_std/timelocal.c:43
+#: pebble/src/applib/pbl_std/timelocal.c:41
 msgctxt "MonthAbbr"
 msgid "Nov"
 msgstr "Kas"
 
-#: pebble/src/applib/pbl_std/timelocal.c:43
+#: pebble/src/applib/pbl_std/timelocal.c:41
 msgctxt "MonthAbbr"
 msgid "Dec"
 msgstr "Ara"
 
-#: pebble/src/applib/pbl_std/timelocal.c:45
+#: pebble/src/applib/pbl_std/timelocal.c:43
 msgid "January"
 msgstr "Ocak"
 
-#: pebble/src/applib/pbl_std/timelocal.c:45
+#: pebble/src/applib/pbl_std/timelocal.c:43
 msgid "February"
 msgstr "Şubat"
 
-#: pebble/src/applib/pbl_std/timelocal.c:45
+#: pebble/src/applib/pbl_std/timelocal.c:43
 msgid "March"
 msgstr "Mart"
 
-#: pebble/src/applib/pbl_std/timelocal.c:46
+#: pebble/src/applib/pbl_std/timelocal.c:44
 msgid "April"
 msgstr "Nisan"
 
-#: pebble/src/applib/pbl_std/timelocal.c:46
+#: pebble/src/applib/pbl_std/timelocal.c:44
 msgid "May"
 msgstr "Mayıs"
 
-#: pebble/src/applib/pbl_std/timelocal.c:46
+#: pebble/src/applib/pbl_std/timelocal.c:44
 msgid "June"
 msgstr "Haziran"
 
-#: pebble/src/applib/pbl_std/timelocal.c:46
+#: pebble/src/applib/pbl_std/timelocal.c:44
 msgid "July"
 msgstr "Temmuz"
 
-#: pebble/src/applib/pbl_std/timelocal.c:47
+#: pebble/src/applib/pbl_std/timelocal.c:45
 msgid "August"
 msgstr "Ağustos"
 
-#: pebble/src/applib/pbl_std/timelocal.c:47
+#: pebble/src/applib/pbl_std/timelocal.c:45
 msgid "September"
 msgstr "Eylül"
 
-#: pebble/src/applib/pbl_std/timelocal.c:47
+#: pebble/src/applib/pbl_std/timelocal.c:45
 msgid "October"
 msgstr "Ekim"
 
-#: pebble/src/applib/pbl_std/timelocal.c:48
+#: pebble/src/applib/pbl_std/timelocal.c:46
 msgid "November"
 msgstr "Kasım"
 
-#: pebble/src/applib/pbl_std/timelocal.c:48
+#: pebble/src/applib/pbl_std/timelocal.c:46
 msgid "December"
 msgstr "Aralık"
 
-#: pebble/src/applib/pbl_std/timelocal.c:50
+#: pebble/src/applib/pbl_std/timelocal.c:48
 #: pebble/src/services/alarms/alarm.c:1531
 msgid "Sun"
 msgstr "Paz"
 
-#: pebble/src/applib/pbl_std/timelocal.c:50
+#: pebble/src/applib/pbl_std/timelocal.c:48
 #: pebble/src/services/alarms/alarm.c:1531
 msgid "Mon"
 msgstr "Pzt"
 
-#: pebble/src/applib/pbl_std/timelocal.c:50
+#: pebble/src/applib/pbl_std/timelocal.c:48
 #: pebble/src/services/alarms/alarm.c:1532
 msgid "Tue"
 msgstr "Sal"
 
-#: pebble/src/applib/pbl_std/timelocal.c:50
+#: pebble/src/applib/pbl_std/timelocal.c:48
 #: pebble/src/services/alarms/alarm.c:1532
 msgid "Wed"
 msgstr "Çar"
 
-#: pebble/src/applib/pbl_std/timelocal.c:51
+#: pebble/src/applib/pbl_std/timelocal.c:49
 #: pebble/src/services/alarms/alarm.c:1533
 msgid "Thu"
 msgstr "Per"
 
-#: pebble/src/applib/pbl_std/timelocal.c:51
+#: pebble/src/applib/pbl_std/timelocal.c:49
 #: pebble/src/services/alarms/alarm.c:1533
 msgid "Fri"
 msgstr "Cum"
 
-#: pebble/src/applib/pbl_std/timelocal.c:51
+#: pebble/src/applib/pbl_std/timelocal.c:49
 #: pebble/src/services/alarms/alarm.c:1534
 msgid "Sat"
 msgstr "Cts"
 
-#: pebble/src/applib/pbl_std/timelocal.c:53
-#: pebble/src/apps/system/weather/weather.c:163
+#: pebble/src/applib/pbl_std/timelocal.c:51
+#: pebble/src/apps/system/weather/weather.c:138
 msgid "Sunday"
 msgstr "Pazar"
 
-#: pebble/src/applib/pbl_std/timelocal.c:53
-#: pebble/src/apps/system/weather/weather.c:163
+#: pebble/src/applib/pbl_std/timelocal.c:51
+#: pebble/src/apps/system/weather/weather.c:138
 msgid "Monday"
 msgstr "Pazartesi"
 
-#: pebble/src/applib/pbl_std/timelocal.c:53
-#: pebble/src/apps/system/weather/weather.c:163
+#: pebble/src/applib/pbl_std/timelocal.c:51
+#: pebble/src/apps/system/weather/weather.c:138
 msgid "Tuesday"
 msgstr "Salı"
 
-#: pebble/src/applib/pbl_std/timelocal.c:54
-#: pebble/src/apps/system/weather/weather.c:164
+#: pebble/src/applib/pbl_std/timelocal.c:52
+#: pebble/src/apps/system/weather/weather.c:139
 msgid "Wednesday"
 msgstr "Çarşamba"
 
-#: pebble/src/applib/pbl_std/timelocal.c:54
-#: pebble/src/apps/system/weather/weather.c:164
+#: pebble/src/applib/pbl_std/timelocal.c:52
+#: pebble/src/apps/system/weather/weather.c:139
 msgid "Thursday"
 msgstr "Perşembe"
 
-#: pebble/src/applib/pbl_std/timelocal.c:54
-#: pebble/src/apps/system/weather/weather.c:164
+#: pebble/src/applib/pbl_std/timelocal.c:52
+#: pebble/src/apps/system/weather/weather.c:139
 msgid "Friday"
 msgstr "Cuma"
 
-#: pebble/src/applib/pbl_std/timelocal.c:55
-#: pebble/src/apps/system/weather/weather.c:165
+#: pebble/src/applib/pbl_std/timelocal.c:53
+#: pebble/src/apps/system/weather/weather.c:140
 msgid "Saturday"
 msgstr "Cumartesi"
 
-#: pebble/src/applib/pbl_std/timelocal.c:57
+#: pebble/src/applib/pbl_std/timelocal.c:55
 msgid "%H:%M:%S"
 msgstr "%H.%M.%S"
 
-#: pebble/src/applib/pbl_std/timelocal.c:58
+#: pebble/src/applib/pbl_std/timelocal.c:56
 msgid "%m/%d/%y"
 msgstr "%e.%m.%y"
 
-#: pebble/src/applib/pbl_std/timelocal.c:59
+#: pebble/src/applib/pbl_std/timelocal.c:57
 msgid "%a %b %e %H:%M:%S %Y"
 msgstr "%e %b %Y %a, %H.%M.%S"
 
-#: pebble/src/applib/pbl_std/timelocal.c:60
+#: pebble/src/applib/pbl_std/timelocal.c:58
 msgid "%I:%M:%S %p"
 msgstr "%I.%M.%S %p"
 
-#: pebble/src/applib/pbl_std/timelocal.c:64
-#: pebble/src/applib/ui/date_time_selection_window_private.c:74
+#: pebble/src/applib/pbl_std/timelocal.c:62
+#: pebble/src/applib/ui/date_time_selection_window_private.c:63
 #: pebble/src/apps/system/weather/expanded_view.c:133
 msgid "AM"
 msgstr "ÖÖ"
 
-#: pebble/src/applib/pbl_std/timelocal.c:65
-#: pebble/src/applib/ui/date_time_selection_window_private.c:76
+#: pebble/src/applib/pbl_std/timelocal.c:63
+#: pebble/src/applib/ui/date_time_selection_window_private.c:65
 #: pebble/src/apps/system/weather/expanded_view.c:133
 msgid "PM"
 msgstr "ÖS"
 
-#: pebble/src/applib/pbl_std/timelocal.c:68
+#: pebble/src/applib/pbl_std/timelocal.c:66
 msgid "am"
 msgstr "öö"
 
-#: pebble/src/applib/pbl_std/timelocal.c:69
+#: pebble/src/applib/pbl_std/timelocal.c:67
 msgid "pm"
 msgstr "ös"
 
@@ -599,36 +587,36 @@ msgstr "Başlangıç"
 msgid "End"
 msgstr "Bitiş"
 
-#: pebble/src/applib/voice/voice_window.c:186
+#: pebble/src/applib/voice/voice_window.c:182
 msgid "Dictation is not available."
 msgstr "Dikte kullanılamıyor."
 
-#: pebble/src/applib/voice/voice_window.c:205
+#: pebble/src/applib/voice/voice_window.c:201
 msgid "Error occurred. Try again."
 msgstr "Hata oluştu. Yeniden dene."
 
-#: pebble/src/applib/voice/voice_window.c:212
+#: pebble/src/applib/voice/voice_window.c:208
 #: pebble/src/apps/system/app_fetch_ui.c:124
 msgid "No internet connection"
 msgstr "İnternet bağlantısı yok"
 
-#: pebble/src/applib/voice/voice_window.c:224
+#: pebble/src/applib/voice/voice_window.c:220
 msgid "Enable voice in the settings page of the Pebble app."
 msgstr "Pebble uygulamasının “Ayarlar” sayfasında sesleri etkinleştir."
 
-#: pebble/src/applib/voice/voice_window.c:387
+#: pebble/src/applib/voice/voice_window.c:383
 msgid "Missed that. Try again."
 msgstr "Olmadı. Yeniden dene."
 
-#: pebble/src/applib/voice/voice_window.c:681
+#: pebble/src/applib/voice/voice_window.c:677
 msgid "Retrying"
 msgstr "Yeniden deneniyor…"
 
-#: pebble/src/applib/voice/voice_window.c:684
+#: pebble/src/applib/voice/voice_window.c:680
 msgid "Retrying offline"
 msgstr "Çevrim dışı olarak yeniden deneniyor…"
 
-#: pebble/src/applib/voice/voice_window.c:1133
+#: pebble/src/applib/voice/voice_window.c:1129
 msgid "Listening"
 msgstr "Dinleniyor…"
 
@@ -765,7 +753,7 @@ msgid "Smart Alarm"
 msgstr "Akıllı Alarm"
 
 #: pebble/src/apps/system/alarms/alarms.c:116
-#: pebble/src/popups/alarm_popup.c:78
+#: pebble/src/popups/alarm_popup.c:74
 msgid "Alarm Deleted"
 msgstr "Alarm Silindi"
 
@@ -841,29 +829,16 @@ msgstr "KALORİ"
 msgid "DISTANCE"
 msgstr "UZAKLIK"
 
-#: pebble/src/apps/system/health/activity_summary_card.c:144
+#: pebble/src/apps/system/health/activity_summary_card.c:140
 msgid "TOTAL"
 msgstr "TOPLAM"
 
-#: pebble/src/apps/system/health/detail_card.c:945
-#: pebble/src/apps/system/weather/weather.c:158
+#: pebble/src/apps/system/health/detail_card.c:944
+#: pebble/src/apps/system/weather/weather.c:133
 #: pebble/src/services/clock/service.c:575
 #: pebble/src/services/clock/service.c:778
 msgid "Today"
 msgstr "Bugün"
-
-#: pebble/src/apps/system/health/graph_card.c:309
-msgid ": "
-msgstr ": "
-
-#: pebble/src/apps/system/health/graph_card.c:315
-#, c-format
-msgid "%a: "
-msgstr "%a: "
-
-#: pebble/src/apps/system/health/graph_card.c:398
-msgid "SMTWTFS"
-msgstr "PPSÇPCC"
 
 #: pebble/src/apps/system/health/health.c:78
 msgid "Psst! Want smart tips about your activity and sleep? You can enable Insights in the mobile app."
@@ -926,13 +901,13 @@ msgstr "BUGÜNÜN ERİMİ"
 msgid "TIME IN ZONES"
 msgstr "BÖLGELERDEKİ ZAMAN"
 
-#: pebble/src/apps/system/health/hr_summary_card.c:137
+#: pebble/src/apps/system/health/hr_summary_card.c:134
 #: pebble/src/apps/system/workout/active.c:600
 msgid "BPM"
 msgstr "atım/dk"
 
 #. / HRM disabled
-#: pebble/src/apps/system/health/hr_summary_card.c:182
+#: pebble/src/apps/system/health/hr_summary_card.c:179
 msgid "Enable heart rate monitoring in the mobile app"
 msgstr "Mobil uygulamada kalp atışı izlemeyi etkinleştir"
 
@@ -958,7 +933,7 @@ msgstr "UYKU SEANSI"
 msgid "30 DAY"
 msgstr "30 GÜN"
 
-#: pebble/src/apps/system/health/sleep_summary_card.c:216
+#: pebble/src/apps/system/health/sleep_summary_card.c:212
 msgid ""
 "No sleep data,\n"
 "wear your watch\n"
@@ -967,7 +942,7 @@ msgstr ""
 "Uyku verisi yok;\n"
 "uyurken saatini tak"
 
-#: pebble/src/apps/system/health/ui.c:70
+#: pebble/src/apps/system/health/ui.c:33
 #, c-format
 msgid "TYPICAL %s"
 msgstr "TİPİK %s"
@@ -1195,7 +1170,7 @@ msgstr "Ayrıca telefonundan Pebble’ın Bluetooth bağlantısını unutmayı d
 #: pebble/src/apps/system/settings/quiet_time.c:611
 #: pebble/src/apps/system/settings/quiet_time.c:616
 #: pebble/src/apps/system/settings/quiet_time.c:636
-#: pebble/src/apps/system/settings/system.c:1403
+#: pebble/src/apps/system/settings/system.c:1379
 #: pebble/src/apps/system/settings/timeline.c:193
 #: pebble/src/apps/system/settings/vibe_patterns.c:95
 msgid "Off"
@@ -1215,7 +1190,7 @@ msgstr "Kapalı"
 #: pebble/src/apps/system/settings/quiet_time.c:610
 #: pebble/src/apps/system/settings/quiet_time.c:615
 #: pebble/src/apps/system/settings/quiet_time.c:635
-#: pebble/src/apps/system/settings/system.c:1403
+#: pebble/src/apps/system/settings/system.c:1379
 #: pebble/src/apps/system/settings/timeline.c:190
 #: pebble/src/apps/system/settings/vibe_patterns.c:95
 msgid "On"
@@ -1270,17 +1245,17 @@ msgid "Text Size"
 msgstr "Metin Boyutu"
 
 #: pebble/src/apps/system/settings/display.c:135
-#: pebble/src/apps/system/settings/system.c:461
+#: pebble/src/apps/system/settings/system.c:453
 msgid "Low"
 msgstr "Düşük"
 
 #: pebble/src/apps/system/settings/display.c:135
-#: pebble/src/apps/system/settings/system.c:462
+#: pebble/src/apps/system/settings/system.c:454
 msgid "Medium"
 msgstr "Orta"
 
 #: pebble/src/apps/system/settings/display.c:135
-#: pebble/src/apps/system/settings/system.c:462
+#: pebble/src/apps/system/settings/system.c:454
 msgid "High"
 msgstr "Yüksek"
 
@@ -1521,10 +1496,10 @@ msgstr "1 saat"
 
 #: pebble/src/apps/system/settings/health.c:43
 #: pebble/src/apps/system/settings/health.c:66
-#: pebble/src/apps/system/settings/system.c:583
-#: pebble/src/apps/system/settings/system.c:603
-#: pebble/src/apps/system/settings/system.c:609
-#: pebble/src/apps/system/settings/system.c:619
+#: pebble/src/apps/system/settings/system.c:575
+#: pebble/src/apps/system/settings/system.c:595
+#: pebble/src/apps/system/settings/system.c:601
+#: pebble/src/apps/system/settings/system.c:611
 msgid "Disabled"
 msgstr "Devre dışı"
 
@@ -1816,12 +1791,12 @@ msgid "Volume"
 msgstr "Ses Düzeyi"
 
 #: pebble/src/apps/system/settings/system.c:178
-#: pebble/src/apps/system/settings/system.c:273
+#: pebble/src/apps/system/settings/system.c:265
 msgid "Information"
 msgstr "Bilgi"
 
 #: pebble/src/apps/system/settings/system.c:179
-#: pebble/src/apps/system/settings/system.c:1055
+#: pebble/src/apps/system/settings/system.c:1031
 msgid "Certification"
 msgstr "Sertifikasyon"
 
@@ -1830,7 +1805,7 @@ msgid "Stand-By Mode"
 msgstr "Bekleme Modu"
 
 #: pebble/src/apps/system/settings/system.c:181
-#: pebble/src/apps/system/settings/system.c:697
+#: pebble/src/apps/system/settings/system.c:681
 msgid "Debugging"
 msgstr "Hata Ayıklama"
 
@@ -1874,149 +1849,149 @@ msgstr "Açık Olduğu Süre"
 msgid "Legal"
 msgstr "Yasal Bilgiler"
 
-#: pebble/src/apps/system/settings/system.c:371
+#: pebble/src/apps/system/settings/system.c:363
 msgid "Core dump and reboot?"
 msgstr "Çekirdek dökülüp yeniden başlatılsın mı?"
 
-#: pebble/src/apps/system/settings/system.c:461
+#: pebble/src/apps/system/settings/system.c:453
 msgid "Very Low"
 msgstr "Çok düşük"
 
-#: pebble/src/apps/system/settings/system.c:461
+#: pebble/src/apps/system/settings/system.c:453
 msgid "Medium-Low"
 msgstr "Orta–düşük"
 
-#: pebble/src/apps/system/settings/system.c:462
+#: pebble/src/apps/system/settings/system.c:454
 msgid "Medium-High"
 msgstr "Orta–yüksek"
 
-#: pebble/src/apps/system/settings/system.c:463
+#: pebble/src/apps/system/settings/system.c:455
 msgid "Very High"
 msgstr "Çok yüksek"
 
-#: pebble/src/apps/system/settings/system.c:489
-#: pebble/src/apps/system/settings/system.c:545
+#: pebble/src/apps/system/settings/system.c:481
+#: pebble/src/apps/system/settings/system.c:537
 msgid "Motion Sensitivity"
 msgstr "Hareket Duyarlılığı"
 
-#: pebble/src/apps/system/settings/system.c:501
+#: pebble/src/apps/system/settings/system.c:493
 msgid "Kraepelin"
 msgstr ""
 
-#: pebble/src/apps/system/settings/system.c:502
+#: pebble/src/apps/system/settings/system.c:494
 msgid "van Hees"
 msgstr ""
 
-#: pebble/src/apps/system/settings/system.c:517
-#: pebble/src/apps/system/settings/system.c:553
+#: pebble/src/apps/system/settings/system.c:509
+#: pebble/src/apps/system/settings/system.c:545
 msgid "Sleep Algorithm"
 msgstr "Uyku Algoritması"
 
-#: pebble/src/apps/system/settings/system.c:539
+#: pebble/src/apps/system/settings/system.c:531
 msgid "CoreDump now"
 msgstr "Çekirdeği Şimdi Dök"
 
-#: pebble/src/apps/system/settings/system.c:540
+#: pebble/src/apps/system/settings/system.c:532
 msgid "CoreDump shortcut"
 msgstr "Çekirdek Döküm Kısayolu"
 
-#: pebble/src/apps/system/settings/system.c:542
+#: pebble/src/apps/system/settings/system.c:534
 msgid "ALS Threshold"
 msgstr "ALS Eşiği"
 
-#: pebble/src/apps/system/settings/system.c:548
+#: pebble/src/apps/system/settings/system.c:540
 msgid "Shake Log Info"
 msgstr "Sallama Günlüğü Bilgisi"
 
-#: pebble/src/apps/system/settings/system.c:551
+#: pebble/src/apps/system/settings/system.c:543
 msgid "Vibe Log Info"
 msgstr "Titreşim Günlüğü Bilgisi"
 
-#: pebble/src/apps/system/settings/system.c:554
+#: pebble/src/apps/system/settings/system.c:546
 msgid "Compact Settings DBs"
 msgstr "Kompakt Ayarlar Veri Tabanları"
 
-#: pebble/src/apps/system/settings/system.c:556
+#: pebble/src/apps/system/settings/system.c:548
 msgid "HRM Test"
 msgstr ""
 
-#: pebble/src/apps/system/settings/system.c:559
+#: pebble/src/apps/system/settings/system.c:551
 msgid "Hands-free Calls"
 msgstr ""
 
-#: pebble/src/apps/system/settings/system.c:582
+#: pebble/src/apps/system/settings/system.c:574
 msgid "10 back-button presses"
 msgstr "10 kez geri düğmesi basımı"
 
-#: pebble/src/apps/system/settings/system.c:602
-#: pebble/src/apps/system/settings/system.c:608
-#: pebble/src/apps/system/settings/system.c:619
+#: pebble/src/apps/system/settings/system.c:594
+#: pebble/src/apps/system/settings/system.c:600
+#: pebble/src/apps/system/settings/system.c:611
 msgid "Enabled"
 msgstr "Etkin"
 
-#: pebble/src/apps/system/settings/system.c:772
+#: pebble/src/apps/system/settings/system.c:756
 msgid "PebbleOS developers only!"
 msgstr "Yalnızca PebbleOS geliştiricileri için!"
 
-#: pebble/src/apps/system/settings/system.c:1019
+#: pebble/src/apps/system/settings/system.c:995
 msgid "See details..."
 msgstr "Ayrıntıları Gör…"
 
-#: pebble/src/apps/system/settings/system.c:1077
+#: pebble/src/apps/system/settings/system.c:1053
 msgid "Company"
 msgstr "Şirket"
 
-#: pebble/src/apps/system/settings/system.c:1085
+#: pebble/src/apps/system/settings/system.c:1061
 msgid "Product Model"
 msgstr "Ürün Modeli"
 
-#: pebble/src/apps/system/settings/system.c:1092
+#: pebble/src/apps/system/settings/system.c:1068
 msgid "Product Type"
 msgstr "Ürün Türü"
 
-#: pebble/src/apps/system/settings/system.c:1099
+#: pebble/src/apps/system/settings/system.c:1075
 msgid "Trademark"
 msgstr "Tescilli Marka Bilgisi"
 
-#: pebble/src/apps/system/settings/system.c:1106
+#: pebble/src/apps/system/settings/system.c:1082
 msgid "Place of Origin"
 msgstr "Köken"
 
-#: pebble/src/apps/system/settings/system.c:1113
+#: pebble/src/apps/system/settings/system.c:1089
 msgid "DC Input"
 msgstr "DC Giriş"
 
-#: pebble/src/apps/system/settings/system.c:1120
+#: pebble/src/apps/system/settings/system.c:1096
 msgid "Rated Voltage"
 msgstr ""
 
-#: pebble/src/apps/system/settings/system.c:1127
+#: pebble/src/apps/system/settings/system.c:1103
 msgid "Milliampere-hour"
 msgstr "Miliamper saat"
 
-#: pebble/src/apps/system/settings/system.c:1134
+#: pebble/src/apps/system/settings/system.c:1110
 msgid "Watt-hour"
 msgstr "Vat saat"
 
-#: pebble/src/apps/system/settings/system.c:1148
+#: pebble/src/apps/system/settings/system.c:1124
 msgid "Canada IC"
 msgstr "Kanada IC"
 
-#: pebble/src/apps/system/settings/system.c:1155
+#: pebble/src/apps/system/settings/system.c:1131
 msgid "Canada ISED"
 msgstr "Kanada ISED"
 
-#: pebble/src/apps/system/settings/system.c:1169
-#: pebble/src/apps/system/settings/system.c:1277
+#: pebble/src/apps/system/settings/system.c:1145
+#: pebble/src/apps/system/settings/system.c:1253
 msgid "South Korea KCC"
 msgstr "Güney Kore KCC"
 
-#: pebble/src/apps/system/settings/system.c:1383
+#: pebble/src/apps/system/settings/system.c:1359
 msgid "Do you want to shut down?"
 msgstr "Kapatmak istiyor musun?"
 
 #. / Refers to the class of all non-score vibes, e.g. 3rd party app vibes
-#: pebble/src/apps/system/settings/system.c:1470
+#: pebble/src/apps/system/settings/system.c:1442
 #: pebble/src/apps/system/settings/vibe_patterns.c:73
 msgid "System"
 msgstr "Sistem"
@@ -2190,15 +2165,15 @@ msgstr "Zaman Çizgisi Geleceği"
 msgid "Timeline Past"
 msgstr "Zaman Çizgisi Geçmişi"
 
-#: pebble/src/apps/system/toggle/airplane_mode.c:27
+#: pebble/src/apps/system/toggle/airplane_mode.c:26
 msgid "Turn On Airplane Mode?"
 msgstr "Uçak Modu açılsın mı?"
 
-#: pebble/src/apps/system/toggle/airplane_mode.c:28
+#: pebble/src/apps/system/toggle/airplane_mode.c:27
 msgid "Turn Off Airplane Mode?"
 msgstr "Uçak Modu kapatılsın mı?"
 
-#: pebble/src/apps/system/toggle/airplane_mode.c:29
+#: pebble/src/apps/system/toggle/airplane_mode.c:28
 msgid ""
 "Airplane Mode\n"
 "On"
@@ -2206,7 +2181,7 @@ msgstr ""
 "Uçak Modu\n"
 "Açık"
 
-#: pebble/src/apps/system/toggle/airplane_mode.c:30
+#: pebble/src/apps/system/toggle/airplane_mode.c:29
 msgid ""
 "Airplane Mode\n"
 "Off"
@@ -2215,40 +2190,40 @@ msgstr ""
 "Kapalı"
 
 #. / The Quick Launch action that toggles Airplane Mode.
-#: pebble/src/apps/system/toggle/airplane_mode.c:54
+#: pebble/src/apps/system/toggle/airplane_mode.c:55
 msgid "Toggle Airplane Mode"
 msgstr "Uçak Modu’nu Aç/Kapat"
 
-#: pebble/src/apps/system/toggle/backlight_state.c:27
+#: pebble/src/apps/system/toggle/backlight_state.c:26
 msgid "Turn On Backlight?"
 msgstr "Arka ışık açılsın mı?"
 
-#: pebble/src/apps/system/toggle/backlight_state.c:28
+#: pebble/src/apps/system/toggle/backlight_state.c:27
 msgid "Turn Off Backlight?"
 msgstr "Arka ışık kapatılsın mı?"
 
-#: pebble/src/apps/system/toggle/backlight_state.c:29
+#: pebble/src/apps/system/toggle/backlight_state.c:28
 msgid "Backlight On"
 msgstr "Arka Işık Açık"
 
-#: pebble/src/apps/system/toggle/backlight_state.c:30
+#: pebble/src/apps/system/toggle/backlight_state.c:29
 msgid "Backlight Off"
 msgstr "Arka Işık Kapalı"
 
 #. / The Quick Launch action that toggles the backlight.
-#: pebble/src/apps/system/toggle/backlight_state.c:54
+#: pebble/src/apps/system/toggle/backlight_state.c:55
 msgid "Toggle Backlight"
 msgstr "Arka Işığı Aç/Kapat"
 
-#: pebble/src/apps/system/toggle/motion_backlight.c:24
+#: pebble/src/apps/system/toggle/motion_backlight.c:23
 msgid "Turn On Motion Backlight?"
 msgstr "Otomatik arka ışık açılsın mı?"
 
-#: pebble/src/apps/system/toggle/motion_backlight.c:25
+#: pebble/src/apps/system/toggle/motion_backlight.c:24
 msgid "Turn Off Motion Backlight?"
 msgstr "Otomatik arka ışık kapatılsın mı?"
 
-#: pebble/src/apps/system/toggle/motion_backlight.c:26
+#: pebble/src/apps/system/toggle/motion_backlight.c:25
 msgid ""
 "Motion\n"
 "Backlight On"
@@ -2256,7 +2231,7 @@ msgstr ""
 "Otomatik Arka Işık\n"
 "Açık"
 
-#: pebble/src/apps/system/toggle/motion_backlight.c:27
+#: pebble/src/apps/system/toggle/motion_backlight.c:26
 msgid ""
 "Motion\n"
 "Backlight Off"
@@ -2265,7 +2240,7 @@ msgstr ""
 "Kapalı"
 
 #. / The Quick Launch action that toggles the motion backlight.
-#: pebble/src/apps/system/toggle/motion_backlight.c:51
+#: pebble/src/apps/system/toggle/motion_backlight.c:52
 msgid "Toggle Motion Backlight"
 msgstr "Otomatik Arka Işığı Aç/Kapat"
 
@@ -2274,24 +2249,24 @@ msgstr "Otomatik Arka Işığı Aç/Kapat"
 msgid "Toggle Quiet Time"
 msgstr "Sessiz Zamanı Aç/Kapat"
 
-#: pebble/src/apps/system/toggle/touch.c:24
+#: pebble/src/apps/system/toggle/touch.c:23
 msgid "Turn On Touch?"
 msgstr "Dokunma açılsın mı?"
 
-#: pebble/src/apps/system/toggle/touch.c:25
+#: pebble/src/apps/system/toggle/touch.c:24
 msgid "Turn Off Touch?"
 msgstr "Dokunma kapatılsın mı?"
 
-#: pebble/src/apps/system/toggle/touch.c:26
+#: pebble/src/apps/system/toggle/touch.c:25
 msgid "Touch On"
 msgstr "Dokunma Açık"
 
-#: pebble/src/apps/system/toggle/touch.c:27
+#: pebble/src/apps/system/toggle/touch.c:26
 msgid "Touch Off"
 msgstr "Dokunma Kapalı"
 
 #. / The Quick Launch action that turns the touchscreen on or off.
-#: pebble/src/apps/system/toggle/touch.c:51
+#: pebble/src/apps/system/toggle/touch.c:52
 msgid "Toggle Touch"
 msgstr "Dokunmayı Aç/Kapat"
 
@@ -2360,14 +2335,14 @@ msgid "Golden hr"
 msgstr "Altın sa"
 
 #: pebble/src/apps/system/weather/expanded_view.c:872
-#: pebble/src/apps/system/weather/globe_view.c:3730
-#: pebble/src/apps/system/weather/globe_view.c:3762
+#: pebble/src/apps/system/weather/globe_view.c:3732
+#: pebble/src/apps/system/weather/globe_view.c:3764
 msgid "SAVED LOCATIONS"
 msgstr "KAYITLI KONUMLAR"
 
 #: pebble/src/apps/system/weather/expanded_view.c:882
-#: pebble/src/apps/system/weather/globe_view.c:3662
-#: pebble/src/apps/system/weather/globe_view.c:3669
+#: pebble/src/apps/system/weather/globe_view.c:3664
+#: pebble/src/apps/system/weather/globe_view.c:3671
 msgid "CITY SELECT"
 msgstr "ŞEHİR SEÇ"
 
@@ -2387,13 +2362,13 @@ msgstr "YAĞIŞ"
 msgid "%a, %b %d"
 msgstr "%d %b, %a"
 
-#: pebble/src/apps/system/weather/globe_view.c:2389
+#: pebble/src/apps/system/weather/globe_view.c:2391
 msgid "Saved Location"
 msgstr "Kayıtlı Konum"
 
-#: pebble/src/apps/system/weather/globe_view.c:2393
-#: pebble/src/apps/system/weather/globe_view.c:4270
-#: pebble/src/apps/system/weather/globe_view.c:4323
+#: pebble/src/apps/system/weather/globe_view.c:2395
+#: pebble/src/apps/system/weather/globe_view.c:4272
+#: pebble/src/apps/system/weather/globe_view.c:4325
 #: pebble/src/apps/system/weather/saved_locations.c:170
 msgid "Current Location"
 msgstr "Geçerli Konum"
@@ -2410,61 +2385,21 @@ msgstr "Konum yok"
 msgid "Add them in the app"
 msgstr "Uygulamadan konum ekle"
 
-#: pebble/src/apps/system/weather/weather.c:111
-#: pebble/src/services/weather/weather_types.c:51
-msgid "Sunny"
-msgstr "Güneşli"
-
-#: pebble/src/apps/system/weather/weather.c:113
-#: pebble/src/services/weather/weather_types.c:53
-msgid "Partly Cloudy"
-msgstr "Parçalı bulutlu"
-
-#: pebble/src/apps/system/weather/weather.c:115
-#: pebble/src/services/weather/weather_types.c:55
-msgid "Cloudy"
-msgstr "Bulutlu"
-
-#: pebble/src/apps/system/weather/weather.c:117
-#: pebble/src/services/weather/weather_types.c:57
-msgid "Light Rain"
-msgstr "Hafif yağmur"
-
-#: pebble/src/apps/system/weather/weather.c:119
-#: pebble/src/services/weather/weather_types.c:59
-msgid "Rain"
-msgstr "Yağmurlu"
-
-#: pebble/src/apps/system/weather/weather.c:121
-#: pebble/src/services/weather/weather_types.c:61
-msgid "Light Snow"
-msgstr "Hafif kar yağışı"
-
-#: pebble/src/apps/system/weather/weather.c:123
-#: pebble/src/services/weather/weather_types.c:63
-msgid "Snow"
-msgstr "Kar yağışı"
-
-#: pebble/src/apps/system/weather/weather.c:125
-#: pebble/src/services/weather/weather_types.c:65
-msgid "Rain & Snow"
-msgstr "Karla karışık yağmur"
-
-#: pebble/src/apps/system/weather/weather.c:137
+#: pebble/src/apps/system/weather/weather.c:109
 msgid "Clear"
 msgstr "Açık"
 
-#: pebble/src/apps/system/weather/weather.c:160
+#: pebble/src/apps/system/weather/weather.c:135
 #: pebble/src/services/clock/service.c:782
 #: pebble/src/services/timeline/timeline_actions.c:1046
 msgid "Tomorrow"
 msgstr "Yarın"
 
-#: pebble/src/apps/system/weather/weather.c:409
+#: pebble/src/apps/system/weather/weather.c:384
 msgid "No location information available. To see weather, add locations in your Pebble mobile app."
 msgstr "Kullanılabilir konum bilgisi yok. Hava durumunu görmek için Pebble mobil uygulamasından konum ekle."
 
-#: pebble/src/apps/system/weather/weather.c:858
+#: pebble/src/apps/system/weather/weather.c:833
 #: pebble/src/services/timeline/timeline.c:931
 msgid "Weather"
 msgstr "Hava Durumu"
@@ -2949,12 +2884,12 @@ msgstr "%d"
 msgid "%B %e"
 msgstr "%e %B"
 
-#: pebble/src/popups/alarm_popup.c:59
+#: pebble/src/popups/alarm_popup.c:55
 #, c-format
 msgid "Snooze for %d minutes"
 msgstr "%d dakika ertele"
 
-#: pebble/src/popups/alarm_popup.c:78
+#: pebble/src/popups/alarm_popup.c:74
 msgid "Alarm dismissed"
 msgstr "Alarm kapatıldı"
 
@@ -2962,7 +2897,7 @@ msgstr "Alarm kapatıldı"
 msgid "Pair?"
 msgstr "Eşleştir?"
 
-#: pebble/src/popups/crashed_ui.c:91
+#: pebble/src/popups/crashed_ui.c:87
 #, c-format
 msgid ""
 "%s%.*s is not responding.\n"
@@ -2973,11 +2908,11 @@ msgstr ""
 "\n"
 "Uygulama açılsın mı?"
 
-#: pebble/src/popups/crashed_ui.c:147
+#: pebble/src/popups/crashed_ui.c:144
 msgid "A bug report has been captured. Please finish uploading the bug report using the Pebble phone app."
 msgstr "Bir hata raporu kaydedildi. Lütfen, Pebble mobil uygulamasını kullanarak hata raporunu yüklemeyi bitir."
 
-#: pebble/src/popups/health_tracking_ui.c:73
+#: pebble/src/popups/health_tracking_ui.c:68
 msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr "Bu özellik, Pebble Sağlık’ın çalışmasını gerektirir. Sürdürmek için Pebble mobil uygulamasında Sağlık’ı etkinleştir."
 
@@ -3059,20 +2994,20 @@ msgstr "Arka plan uygulaması olarak %s uygulaması, %s uygulamasının yerine �
 msgid "While your Pebble was off wakeup events occurred for:\n"
 msgstr "Pebble’ınız kapalıyken şunlar için uyanma etkinlikleri oluştu:\n"
 
-#: pebble/src/process_management/app_manager.c:544
+#: pebble/src/process_management/app_manager.c:535
 #, c-format
 msgid "%.*s is not responding"
 msgstr "%.*s yanıt vermiyor"
 
-#: pebble/src/process_management/process_manager.c:210
+#: pebble/src/process_management/process_manager.c:209
 msgid "This app requires a newer version of the Pebble firmware."
 msgstr "Bu uygulama, Pebble donanım yazılımının daha yeni bir sürümünü gerektiriyor."
 
-#: pebble/src/process_management/process_manager.c:334
+#: pebble/src/process_management/process_manager.c:333
 msgid "This app needs hardware this watch does not have."
 msgstr "Bu uygulama, bu saatte olmayan bir donanım gerektiriyor."
 
-#: pebble/src/process_management/process_manager.c:380
+#: pebble/src/process_management/process_manager.c:379
 msgid "This app uses RockyJS which is no longer supported."
 msgstr "Bu uygulama, artık desteklenmeyen RockyJS gerektiriyor."
 
@@ -3721,7 +3656,7 @@ msgstr "Cumartesileri"
 msgid "Edit"
 msgstr "Düzenle"
 
-#: pebble/src/services/alarms/alarm_tones.c:187
+#: pebble/src/services/alarms/alarm_tones.c:188
 msgid "Reveille"
 msgstr "Reveille"
 
@@ -3729,11 +3664,11 @@ msgstr "Reveille"
 msgid "Beacon"
 msgstr "Çakar"
 
-#: pebble/src/services/alarms/alarm_tones.c:193
+#: pebble/src/services/alarms/alarm_tones.c:191
 msgid "Bell"
 msgstr "Zil"
 
-#: pebble/src/services/alarms/alarm_tones.c:195
+#: pebble/src/services/alarms/alarm_tones.c:193
 msgid "Chime"
 msgstr "Çan"
 
@@ -4105,6 +4040,38 @@ msgstr "Gün batımı"
 msgid "Standard - Medium"
 msgstr "Standart — Orta"
 
+#: pebble/src/services/weather/weather_types.c:37
+msgid "Sunny"
+msgstr "Güneşli"
+
+#: pebble/src/services/weather/weather_types.c:39
+msgid "Partly Cloudy"
+msgstr "Parçalı bulutlu"
+
+#: pebble/src/services/weather/weather_types.c:41
+msgid "Cloudy"
+msgstr "Bulutlu"
+
+#: pebble/src/services/weather/weather_types.c:43
+msgid "Light Rain"
+msgstr "Hafif yağmur"
+
+#: pebble/src/services/weather/weather_types.c:45
+msgid "Rain"
+msgstr "Yağmurlu"
+
+#: pebble/src/services/weather/weather_types.c:47
+msgid "Light Snow"
+msgstr "Hafif kar yağışı"
+
+#: pebble/src/services/weather/weather_types.c:49
+msgid "Snow"
+msgstr "Kar yağışı"
+
+#: pebble/src/services/weather/weather_types.c:51
+msgid "Rain & Snow"
+msgstr "Karla karışık yağmur"
+
 #: pebble/src/shell/normal/battery_ui.c:356
 msgid "Fully Charged"
 msgstr "Şarj Dolu"
@@ -4163,6 +4130,16 @@ msgstr "Devre dışı"
 #: pebble/tests/unit/services/test_language_pack.c:190
 msgid "abcd"
 msgstr ""
+
+#~ msgid ": "
+#~ msgstr ": "
+
+#, c-format
+#~ msgid "%a: "
+#~ msgstr "%a: "
+
+#~ msgid "SMTWTFS"
+#~ msgstr "PPSÇPCC"
 
 #~ msgid "DURATION"
 #~ msgstr "SÜRE"
