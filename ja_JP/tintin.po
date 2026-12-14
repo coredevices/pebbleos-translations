@@ -1055,7 +1055,7 @@ msgstr "追加しました"
 
 #. / Banner title of reminders
 #: pebble/src/apps/system/reminders/reminder.c:304
-#: pebble/src/services/timeline/notification_layout.c:1013
+#: pebble/src/services/timeline/notification_layout.c:1031
 msgid "Reminder"
 msgstr "リマインダー"
 
@@ -3003,52 +3003,52 @@ msgstr "この機能にはPebble ヘルスが必要です。続けるにはス�
 msgid "Listening..."
 msgstr "聞き取り中…"
 
-#: pebble/src/popups/notifications/notification_window.c:925
+#: pebble/src/popups/notifications/notification_window.c:984
 msgid "Snoozed"
 msgstr "再通知を設定しました"
 
-#: pebble/src/popups/notifications/notification_window.c:958
+#: pebble/src/popups/notifications/notification_window.c:1017
 msgid "Muted"
 msgstr "ミュートしました"
 
-#: pebble/src/popups/notifications/notification_window.c:1128
+#: pebble/src/popups/notifications/notification_window.c:1187
 msgid "Snooze"
 msgstr "後で通知"
 
-#: pebble/src/popups/notifications/notification_window.c:1146
+#: pebble/src/popups/notifications/notification_window.c:1205
 #, c-format
 msgid "Mute %s"
 msgstr "%sをミュート"
 
-#: pebble/src/popups/notifications/notification_window.c:1164
+#: pebble/src/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
 msgstr "1時間ミュート"
 
-#: pebble/src/popups/notifications/notification_window.c:1167
+#: pebble/src/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
 msgstr "今日だけミュート"
 
-#: pebble/src/popups/notifications/notification_window.c:1170
+#: pebble/src/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
 msgstr "常にミュート"
 
-#: pebble/src/popups/notifications/notification_window.c:1173
+#: pebble/src/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
 msgstr "週末はミュート"
 
-#: pebble/src/popups/notifications/notification_window.c:1176
+#: pebble/src/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
 msgstr "平日はミュート"
 
-#: pebble/src/popups/notifications/notification_window.c:1184
+#: pebble/src/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
 msgstr "すべて閉じる"
 
-#: pebble/src/popups/notifications/notification_window.c:1190
+#: pebble/src/popups/notifications/notification_window.c:1249
 msgid "End Quiet Time"
 msgstr "集中モードを終了"
 
-#: pebble/src/popups/notifications/notification_window.c:1191
+#: pebble/src/popups/notifications/notification_window.c:1250
 msgid "Start Quiet Time"
 msgstr "集中モードを開始"
 

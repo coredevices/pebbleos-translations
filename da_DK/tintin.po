@@ -1055,7 +1055,7 @@ msgstr "Tilføjet"
 
 #. / Banner title of reminders
 #: pebble/src/apps/system/reminders/reminder.c:304
-#: pebble/src/services/timeline/notification_layout.c:1013
+#: pebble/src/services/timeline/notification_layout.c:1031
 msgid "Reminder"
 msgstr "Påmindelse"
 
@@ -2917,52 +2917,52 @@ msgstr "Denne funktion kræver Pebble Health for at fungere. Aktivér Health i P
 msgid "Listening..."
 msgstr "Lytter…"
 
-#: pebble/src/popups/notifications/notification_window.c:925
+#: pebble/src/popups/notifications/notification_window.c:984
 msgid "Snoozed"
 msgstr "Slumrer"
 
-#: pebble/src/popups/notifications/notification_window.c:958
+#: pebble/src/popups/notifications/notification_window.c:1017
 msgid "Muted"
 msgstr "Lyd slået fra"
 
-#: pebble/src/popups/notifications/notification_window.c:1128
+#: pebble/src/popups/notifications/notification_window.c:1187
 msgid "Snooze"
 msgstr "Slumring"
 
-#: pebble/src/popups/notifications/notification_window.c:1146
+#: pebble/src/popups/notifications/notification_window.c:1205
 #, c-format
 msgid "Mute %s"
 msgstr "Slå lyd fra %s"
 
-#: pebble/src/popups/notifications/notification_window.c:1164
+#: pebble/src/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
 msgstr "Slå lyd fra i 1 time"
 
-#: pebble/src/popups/notifications/notification_window.c:1167
+#: pebble/src/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
 msgstr "Slå lyd fra i dag"
 
-#: pebble/src/popups/notifications/notification_window.c:1170
+#: pebble/src/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
 msgstr "Slå lyd fra alle dage"
 
-#: pebble/src/popups/notifications/notification_window.c:1173
+#: pebble/src/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
 msgstr "Slå lyd fra i weekender"
 
-#: pebble/src/popups/notifications/notification_window.c:1176
+#: pebble/src/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
 msgstr "Slå lyd fra på hverdage"
 
-#: pebble/src/popups/notifications/notification_window.c:1184
+#: pebble/src/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
 msgstr "Afvis alle"
 
-#: pebble/src/popups/notifications/notification_window.c:1190
+#: pebble/src/popups/notifications/notification_window.c:1249
 msgid "End Quiet Time"
 msgstr "Afslut stilletid"
 
-#: pebble/src/popups/notifications/notification_window.c:1191
+#: pebble/src/popups/notifications/notification_window.c:1250
 msgid "Start Quiet Time"
 msgstr "Start stilletid"
 

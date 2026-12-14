@@ -1053,7 +1053,7 @@ msgstr "Pridané"
 
 #. / Banner title of reminders
 #: pebble/src/apps/system/reminders/reminder.c:304
-#: pebble/src/services/timeline/notification_layout.c:1013
+#: pebble/src/services/timeline/notification_layout.c:1031
 msgid "Reminder"
 msgstr "Pripomienka"
 
@@ -2919,52 +2919,52 @@ msgstr "Táto funkcia vyžaduje na svoje fungovanie službu Pebble Health. Ak ch
 msgid "Listening..."
 msgstr "Počúvam..."
 
-#: pebble/src/popups/notifications/notification_window.c:925
+#: pebble/src/popups/notifications/notification_window.c:984
 msgid "Snoozed"
 msgstr "Odložené"
 
-#: pebble/src/popups/notifications/notification_window.c:958
+#: pebble/src/popups/notifications/notification_window.c:1017
 msgid "Muted"
 msgstr "Stlmené"
 
-#: pebble/src/popups/notifications/notification_window.c:1128
+#: pebble/src/popups/notifications/notification_window.c:1187
 msgid "Snooze"
 msgstr "Odložiť"
 
-#: pebble/src/popups/notifications/notification_window.c:1146
+#: pebble/src/popups/notifications/notification_window.c:1205
 #, c-format
 msgid "Mute %s"
 msgstr "Stlmiť %s"
 
-#: pebble/src/popups/notifications/notification_window.c:1164
+#: pebble/src/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
 msgstr "Stlmiť na 1 hodinu"
 
-#: pebble/src/popups/notifications/notification_window.c:1167
+#: pebble/src/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
 msgstr "Stlmiť na dnes"
 
-#: pebble/src/popups/notifications/notification_window.c:1170
+#: pebble/src/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
 msgstr "Stlmiť na vždy"
 
-#: pebble/src/popups/notifications/notification_window.c:1173
+#: pebble/src/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
 msgstr "Stlmiť počas víkendov"
 
-#: pebble/src/popups/notifications/notification_window.c:1176
+#: pebble/src/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
 msgstr "Stlmiť počas pracovných dní"
 
-#: pebble/src/popups/notifications/notification_window.c:1184
+#: pebble/src/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
 msgstr "Zrušiť všetko"
 
-#: pebble/src/popups/notifications/notification_window.c:1190
+#: pebble/src/popups/notifications/notification_window.c:1249
 msgid "End Quiet Time"
 msgstr "Vypnúť tichý režim"
 
-#: pebble/src/popups/notifications/notification_window.c:1191
+#: pebble/src/popups/notifications/notification_window.c:1250
 msgid "Start Quiet Time"
 msgstr "Zapnúť tichý režim"
 

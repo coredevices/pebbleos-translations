@@ -1053,7 +1053,7 @@ msgstr "Додано"
 
 #. / Banner title of reminders
 #: pebble/src/apps/system/reminders/reminder.c:304
-#: pebble/src/services/timeline/notification_layout.c:1013
+#: pebble/src/services/timeline/notification_layout.c:1031
 msgid "Reminder"
 msgstr "Нагадування"
 
@@ -2919,52 +2919,52 @@ msgstr "Для роботи потрібна функція Pebble Health. Вв�
 msgid "Listening..."
 msgstr "Слухаю..."
 
-#: pebble/src/popups/notifications/notification_window.c:925
+#: pebble/src/popups/notifications/notification_window.c:984
 msgid "Snoozed"
 msgstr "Відкладено"
 
-#: pebble/src/popups/notifications/notification_window.c:958
+#: pebble/src/popups/notifications/notification_window.c:1017
 msgid "Muted"
 msgstr "Приглушено"
 
-#: pebble/src/popups/notifications/notification_window.c:1128
+#: pebble/src/popups/notifications/notification_window.c:1187
 msgid "Snooze"
 msgstr "Відкласти"
 
-#: pebble/src/popups/notifications/notification_window.c:1146
+#: pebble/src/popups/notifications/notification_window.c:1205
 #, c-format
 msgid "Mute %s"
 msgstr "Приглушити %s"
 
-#: pebble/src/popups/notifications/notification_window.c:1164
+#: pebble/src/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
 msgstr "Приглушити на 1 годину"
 
-#: pebble/src/popups/notifications/notification_window.c:1167
+#: pebble/src/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
 msgstr "Приглушити на сьогодні"
 
-#: pebble/src/popups/notifications/notification_window.c:1170
+#: pebble/src/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
 msgstr "Приглушити назавжди"
 
-#: pebble/src/popups/notifications/notification_window.c:1173
+#: pebble/src/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
 msgstr "Приглушити у вихідні дні"
 
-#: pebble/src/popups/notifications/notification_window.c:1176
+#: pebble/src/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
 msgstr "Приглушити у будні дні"
 
-#: pebble/src/popups/notifications/notification_window.c:1184
+#: pebble/src/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
 msgstr "Відхилити все"
 
-#: pebble/src/popups/notifications/notification_window.c:1190
+#: pebble/src/popups/notifications/notification_window.c:1249
 msgid "End Quiet Time"
 msgstr "Завершити Режим тиші"
 
-#: pebble/src/popups/notifications/notification_window.c:1191
+#: pebble/src/popups/notifications/notification_window.c:1250
 msgid "Start Quiet Time"
 msgstr "Розпочати Режим тиші"
 
