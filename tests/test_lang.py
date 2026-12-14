@@ -147,6 +147,17 @@ class LanguageTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             commands.firmware_catalog(catalog, version=65536)
 
+    def test_watch_locale_fits_firmware_buffer(self):
+        catalog = polib.POFile()
+        catalog.metadata = {"Language": "zh_Hant", "Name": "繁體中文"}
+        self.assertEqual(
+            commands.firmware_catalog(catalog).metadata["Language"], "zh_TW"
+        )
+        self.assertEqual(catalog.metadata["Language"], "zh_Hant")
+        catalog.metadata["Language"] = "sr@latin"
+        with self.assertRaisesRegex(ValueError, "too long"):
+            commands.firmware_catalog(catalog)
+
     def test_watch_language_name_does_not_split_utf8_or_overflow(self):
         catalog = polib.POFile()
         catalog.metadata = {"Language": "ru_RU", "Name": "Русский" * 10}

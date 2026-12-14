@@ -158,6 +158,13 @@ def compile_catalog(po, mo):
     return result.stderr.strip()
 
 
+# PBL_I18N_LOCALE_LEN in PebbleOS, including the terminating NUL. The size is part
+# of the watch protocol and SDK ABI, so longer locales are rejected by the watch.
+PBL_I18N_LOCALE_LEN = 6
+# Script-subtag locales the watch and watchapps know by their legacy names.
+FIRMWARE_LOCALES = {"zh_Hans": "zh_CN", "zh_Hant": "zh_TW"}
+
+
 class FirmwareCatalog(polib.POFile):
     def ordered_metadata(self):
         # The watch reads only the first 399 bytes of the gettext header.
@@ -191,9 +198,16 @@ def firmware_catalog(catalog, *, locale=None, version=None, builtin_fonts=False)
         # New Weblate catalogs inherit "PACKAGE VERSION" from the POT.
         raw_version = "1"
     result.metadata["Project-Id-Version"] = raw_version
-    result.metadata["Language"] = result.metadata.get("Language") or locale
-    if not result.metadata["Language"]:
+    language = result.metadata.get("Language") or locale
+    if not language:
         raise ValueError("A language pack requires a Language header or locale")
+    language = FIRMWARE_LOCALES.get(language, language)
+    if len(language.encode("utf-8")) >= PBL_I18N_LOCALE_LEN:
+        raise ValueError(
+            f"The watch stores locales in {PBL_I18N_LOCALE_LEN - 1} bytes; "
+            f"{language!r} is too long"
+        )
+    result.metadata["Language"] = language
     name = (
         result.metadata.get("Name")
         or re.sub(
