@@ -4,7 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-15 18:26+0000\nLast-Translator: Dominik Kozmáli <dominik.kozmali@gmail.com>\nLanguage-Team: Slovak <https://translate.repebble.com/projects/pebbleos/watch/sk/>\nLanguage: sk_SK\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\nX-Generator: Weblate 2026.9.1\n"
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-15 18:26+0000\n"
+"Last-Translator: Dominik Kozmáli <dominik.kozmali@gmail.com>\n"
+"Language-Team: Slovak <https://translate.repebble.com/projects/pebbleos/watch/sk/>\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.9.1\n"
 
 #: pebble/include/pebble/services/vibes/vibes.def:4
 msgctxt "NotifVibe"
@@ -171,37 +182,37 @@ msgid "December"
 msgstr "December"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1515
+#: pebble/src/services/alarms/alarm.c:1520
 msgid "Sun"
 msgstr "Ned"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1515
+#: pebble/src/services/alarms/alarm.c:1520
 msgid "Mon"
 msgstr "Pon"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1516
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Tue"
 msgstr "Ut"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1516
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Wed"
 msgstr "Str"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1517
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Thu"
 msgstr "Štv"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1517
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Fri"
 msgstr "Pia"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1518
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Sat"
 msgstr "Sob"
 
@@ -2873,7 +2884,7 @@ msgstr "Hlásenie o chybe bolo zaznamenané. Dokonči, prosím, nahrávanie hlá
 msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr "Táto funkcia vyžaduje na svoje fungovanie službu Pebble Health. Ak chceš pokračovať, povoľ službu Health v mobilnej aplikácii Pebble."
 
-#: pebble/src/popups/mic_banner.c:118
+#: pebble/src/popups/mic_banner.c:120
 msgid "Listening..."
 msgstr "Počúvam..."
 
@@ -3542,89 +3553,89 @@ msgstr "%d.%d"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1456
+#: pebble/src/services/alarms/alarm.c:1461
 msgid "EVERY DAY"
 msgstr "KAŽDÝ DEŇ"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1460 pebble/src/ui/day_picker.c:49
+#: pebble/src/services/alarms/alarm.c:1465 pebble/src/ui/day_picker.c:49
 msgid "Every Day"
 msgstr "Každý deň"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1466
+#: pebble/src/services/alarms/alarm.c:1471
 msgid "WEEKDAYS"
 msgstr "PRACOVNÉ DNI"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1470 pebble/src/ui/day_picker.c:50
+#: pebble/src/services/alarms/alarm.c:1475 pebble/src/ui/day_picker.c:50
 msgid "Weekdays"
 msgstr "Pracovné dni"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1476
+#: pebble/src/services/alarms/alarm.c:1481
 msgid "WEEKENDS"
 msgstr "VÍKENDY"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1480 pebble/src/ui/day_picker.c:51
+#: pebble/src/services/alarms/alarm.c:1485 pebble/src/ui/day_picker.c:51
 msgid "Weekends"
 msgstr "Víkendy"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1487
+#: pebble/src/services/alarms/alarm.c:1492
 msgid "ONCE"
 msgstr "RAZ"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1491
+#: pebble/src/services/alarms/alarm.c:1496
 msgid "Once"
 msgstr "Raz"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1498
+#: pebble/src/services/alarms/alarm.c:1503
 msgid "CUSTOM"
 msgstr "VLASTNÉ"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1502 pebble/src/ui/day_picker.c:52
+#: pebble/src/services/alarms/alarm.c:1507 pebble/src/ui/day_picker.c:52
 msgid "Custom"
 msgstr "Vlastné"
 
-#: pebble/src/services/alarms/alarm.c:1519
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Sundays"
 msgstr "Nedele"
 
-#: pebble/src/services/alarms/alarm.c:1519
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Mondays"
 msgstr "Pondelky"
 
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Tuesdays"
 msgstr "Utorky"
 
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Wednesdays"
 msgstr "Stredy"
 
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Thursdays"
 msgstr "Štvrtky"
 
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Fridays"
 msgstr "Piatky"
 
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Saturdays"
 msgstr "Soboty"
 

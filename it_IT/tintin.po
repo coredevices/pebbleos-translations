@@ -181,37 +181,37 @@ msgid "December"
 msgstr "Dicembre"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1515
+#: pebble/src/services/alarms/alarm.c:1520
 msgid "Sun"
 msgstr "Dom"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1515
+#: pebble/src/services/alarms/alarm.c:1520
 msgid "Mon"
 msgstr "Lun"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1516
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Tue"
 msgstr "Mar"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1516
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Wed"
 msgstr "Mer"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1517
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Thu"
 msgstr "Gio"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1517
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Fri"
 msgstr "Ven"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1518
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Sat"
 msgstr "Sab"
 
@@ -2885,7 +2885,7 @@ msgstr "Segnalazione bug acquisita. Completa il caricamento dall’app Pebble."
 msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr "Funzione disponibile con Pebble Health. Attivarlo nell'app mobile."
 
-#: pebble/src/popups/mic_banner.c:118
+#: pebble/src/popups/mic_banner.c:120
 msgid "Listening..."
 msgstr "In ascolto..."
 
@@ -3554,89 +3554,89 @@ msgstr "%d.%d"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1456
+#: pebble/src/services/alarms/alarm.c:1461
 msgid "EVERY DAY"
 msgstr "QUOTIDIANO"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1460 pebble/src/ui/day_picker.c:49
+#: pebble/src/services/alarms/alarm.c:1465 pebble/src/ui/day_picker.c:49
 msgid "Every Day"
 msgstr "Quotidiano"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1466
+#: pebble/src/services/alarms/alarm.c:1471
 msgid "WEEKDAYS"
 msgstr "FERIALI"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1470 pebble/src/ui/day_picker.c:50
+#: pebble/src/services/alarms/alarm.c:1475 pebble/src/ui/day_picker.c:50
 msgid "Weekdays"
 msgstr "Feriali"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1476
+#: pebble/src/services/alarms/alarm.c:1481
 msgid "WEEKENDS"
 msgstr "FINE SETTIMANA"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1480 pebble/src/ui/day_picker.c:51
+#: pebble/src/services/alarms/alarm.c:1485 pebble/src/ui/day_picker.c:51
 msgid "Weekends"
 msgstr "Weekend"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1487
+#: pebble/src/services/alarms/alarm.c:1492
 msgid "ONCE"
 msgstr "1 VOLTA"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1491
+#: pebble/src/services/alarms/alarm.c:1496
 msgid "Once"
 msgstr "1 volta"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1498
+#: pebble/src/services/alarms/alarm.c:1503
 msgid "CUSTOM"
 msgstr "SU MISURA"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1502 pebble/src/ui/day_picker.c:52
+#: pebble/src/services/alarms/alarm.c:1507 pebble/src/ui/day_picker.c:52
 msgid "Custom"
 msgstr "Su misura"
 
-#: pebble/src/services/alarms/alarm.c:1519
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Sundays"
 msgstr "Domeniche"
 
-#: pebble/src/services/alarms/alarm.c:1519
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Mondays"
 msgstr "Lunedì"
 
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Tuesdays"
 msgstr "Martedì"
 
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Wednesdays"
 msgstr "Mercoledì"
 
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Thursdays"
 msgstr "Giovedì"
 
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Fridays"
 msgstr "Venerdì"
 
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Saturdays"
 msgstr "Sabati"
 

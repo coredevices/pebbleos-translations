@@ -182,37 +182,37 @@ msgid "December"
 msgstr "12月"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1515
+#: pebble/src/services/alarms/alarm.c:1520
 msgid "Sun"
 msgstr "日"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1515
+#: pebble/src/services/alarms/alarm.c:1520
 msgid "Mon"
 msgstr "一"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1516
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Tue"
 msgstr "二"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1516
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Wed"
 msgstr "三"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1517
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Thu"
 msgstr "四"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1517
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Fri"
 msgstr "五"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1518
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Sat"
 msgstr "六"
 
@@ -2879,7 +2879,7 @@ msgstr "已擷取錯誤回報。請使用 Pebble 手機應用程式完成錯誤�
 msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr "此功能需要 Pebble Health 才能運作。請於 Pebble 手機應用程式中開啟 Health 並繼續"
 
-#: pebble/src/popups/mic_banner.c:118
+#: pebble/src/popups/mic_banner.c:120
 msgid "Listening..."
 msgstr "正在聆聽…"
 
@@ -3548,89 +3548,89 @@ msgstr "%d.%d"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1456
+#: pebble/src/services/alarms/alarm.c:1461
 msgid "EVERY DAY"
 msgstr "每天"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1460 pebble/src/ui/day_picker.c:49
+#: pebble/src/services/alarms/alarm.c:1465 pebble/src/ui/day_picker.c:49
 msgid "Every Day"
 msgstr "每日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1466
+#: pebble/src/services/alarms/alarm.c:1471
 msgid "WEEKDAYS"
 msgstr "平日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1470 pebble/src/ui/day_picker.c:50
+#: pebble/src/services/alarms/alarm.c:1475 pebble/src/ui/day_picker.c:50
 msgid "Weekdays"
 msgstr "工作日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1476
+#: pebble/src/services/alarms/alarm.c:1481
 msgid "WEEKENDS"
 msgstr "週末"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1480 pebble/src/ui/day_picker.c:51
+#: pebble/src/services/alarms/alarm.c:1485 pebble/src/ui/day_picker.c:51
 msgid "Weekends"
 msgstr "週末"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1487
+#: pebble/src/services/alarms/alarm.c:1492
 msgid "ONCE"
 msgstr "一次"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1491
+#: pebble/src/services/alarms/alarm.c:1496
 msgid "Once"
 msgstr "單次"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1498
+#: pebble/src/services/alarms/alarm.c:1503
 msgid "CUSTOM"
 msgstr "自訂"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1502 pebble/src/ui/day_picker.c:52
+#: pebble/src/services/alarms/alarm.c:1507 pebble/src/ui/day_picker.c:52
 msgid "Custom"
 msgstr "自訂"
 
-#: pebble/src/services/alarms/alarm.c:1519
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Sundays"
 msgstr "每週日"
 
-#: pebble/src/services/alarms/alarm.c:1519
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Mondays"
 msgstr "每週一"
 
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Tuesdays"
 msgstr "每週二"
 
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Wednesdays"
 msgstr "每週三"
 
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Thursdays"
 msgstr "每週四"
 
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Fridays"
 msgstr "每週五"
 
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Saturdays"
 msgstr "每週六"
 
