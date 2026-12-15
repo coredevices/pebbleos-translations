@@ -4,7 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-15 04:26+0000\nLast-Translator: dx3756 <dx3756@gmail.com>\nLanguage-Team: Russian <https://translate.repebble.com/projects/pebbleos/watch/ru/>\nLanguage: ru_RU\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\nX-Generator: Weblate 2026.9.1\n"
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-15 04:26+0000\n"
+"Last-Translator: dx3756 <dx3756@gmail.com>\n"
+"Language-Team: Russian <https://translate.repebble.com/projects/pebbleos/watch/ru/>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.9.1\n"
 
 #: pebble/include/pebble/services/vibes/vibes.def:4
 msgctxt "NotifVibe"
@@ -746,7 +757,7 @@ msgid "Incompatible JS"
 msgstr "Несовместимый JS"
 
 #: pebble/src/apps/system/app_fetch_ui.c:140
-#: pebble/src/services/timeline/timeline_actions.c:272
+#: pebble/src/services/timeline/timeline_actions.c:275
 msgid "Failed"
 msgstr "Не удалось"
 
@@ -2351,7 +2362,7 @@ msgstr "Чистое небо"
 
 #: pebble/src/apps/system/weather/weather.c:136
 #: pebble/src/services/clock/service.c:782
-#: pebble/src/services/timeline/timeline_actions.c:1046
+#: pebble/src/services/timeline/timeline_actions.c:1049
 msgid "Tomorrow"
 msgstr "Завтра"
 
@@ -3959,51 +3970,51 @@ msgstr "Напоминания"
 msgid "Intercom"
 msgstr "Интерком"
 
-#: pebble/src/services/timeline/timeline_actions.c:703
+#: pebble/src/services/timeline/timeline_actions.c:706
 msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
 msgstr "Быстро отклонить все уведомления удерживанием кнопки Центр на 2 секунды из любого уведомления."
 
-#: pebble/src/services/timeline/timeline_actions.c:791
+#: pebble/src/services/timeline/timeline_actions.c:794
 msgid "Ok"
 msgstr "Ок"
 
-#: pebble/src/services/timeline/timeline_actions.c:792
+#: pebble/src/services/timeline/timeline_actions.c:795
 msgid "Yes"
 msgstr "Да"
 
-#: pebble/src/services/timeline/timeline_actions.c:793
+#: pebble/src/services/timeline/timeline_actions.c:796
 msgid "No"
 msgstr "Нет"
 
-#: pebble/src/services/timeline/timeline_actions.c:794
+#: pebble/src/services/timeline/timeline_actions.c:797
 msgid "Call me"
 msgstr "Позвони мне"
 
-#: pebble/src/services/timeline/timeline_actions.c:795
+#: pebble/src/services/timeline/timeline_actions.c:798
 msgid "Call you later"
 msgstr "Перезвоню позже"
 
-#: pebble/src/services/timeline/timeline_actions.c:919
+#: pebble/src/services/timeline/timeline_actions.c:922
 msgid "Reply with Voice"
 msgstr "Ответить голосом"
 
-#: pebble/src/services/timeline/timeline_actions.c:920
+#: pebble/src/services/timeline/timeline_actions.c:923
 msgid "Voice"
 msgstr "Голос"
 
-#: pebble/src/services/timeline/timeline_actions.c:930
+#: pebble/src/services/timeline/timeline_actions.c:933
 msgid "Canned messages"
 msgstr "Готовые ответы"
 
-#: pebble/src/services/timeline/timeline_actions.c:934
+#: pebble/src/services/timeline/timeline_actions.c:937
 msgid "Emoji"
 msgstr "Эмодзи"
 
-#: pebble/src/services/timeline/timeline_actions.c:1038
+#: pebble/src/services/timeline/timeline_actions.c:1041
 msgid "In 15 minutes"
 msgstr "Через 15 минут"
 
-#: pebble/src/services/timeline/timeline_actions.c:1042
+#: pebble/src/services/timeline/timeline_actions.c:1045
 msgid "Later today"
 msgstr "Позже сегодня"
 
