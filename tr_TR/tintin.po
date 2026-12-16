@@ -182,37 +182,37 @@ msgid "December"
 msgstr "Aralık"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Sun"
 msgstr "Paz"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Mon"
 msgstr "Pzt"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Tue"
 msgstr "Sal"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Wed"
 msgstr "Çar"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Thu"
 msgstr "Per"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Fri"
 msgstr "Cum"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1523
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Sat"
 msgstr "Cts"
 
@@ -269,13 +269,13 @@ msgstr "%I.%M.%S %p"
 
 #: pebble/src/applib/pbl_std/timelocal.c:62
 #: pebble/src/apps/system/weather/expanded_view.c:134
-#: pebble/src/ui/date_time_selection_window_private.c:63
+#: pebble/src/ui/date_time_selection_window_private.c:66
 msgid "AM"
 msgstr "ÖÖ"
 
 #: pebble/src/applib/pbl_std/timelocal.c:63
 #: pebble/src/apps/system/weather/expanded_view.c:134
-#: pebble/src/ui/date_time_selection_window_private.c:65
+#: pebble/src/ui/date_time_selection_window_private.c:68
 msgid "PM"
 msgstr "ÖS"
 
@@ -735,7 +735,7 @@ msgstr "En hafif uykunda seni uyandıralım ki güne dinlenmiş başla. Akıllı
 
 #: pebble/src/apps/system/alarms/alarms.c:512
 #: pebble/src/apps/system/settings/vibe_patterns.c:66
-#: pebble/src/services/timeline/timeline.c:938
+#: pebble/src/services/timeline/timeline.c:939
 msgid "Alarms"
 msgstr "Alarmlar"
 
@@ -765,12 +765,12 @@ msgid "kcal"
 msgstr "kkal"
 
 #: pebble/src/apps/system/health/activity_detail_card.c:48
-#: pebble/src/services/activity/activity_insights.c:1837
+#: pebble/src/services/activity/activity_insights.c:1878
 msgid "mi"
 msgstr "mi"
 
 #: pebble/src/apps/system/health/activity_detail_card.c:48
-#: pebble/src/services/activity/activity_insights.c:1838
+#: pebble/src/services/activity/activity_insights.c:1879
 msgid "km"
 msgstr "km"
 
@@ -792,8 +792,8 @@ msgstr "TOPLAM"
 
 #: pebble/src/apps/system/health/detail_card.c:946
 #: pebble/src/apps/system/weather/weather.c:134
-#: pebble/src/services/clock/service.c:621
-#: pebble/src/services/clock/service.c:824
+#: pebble/src/services/clock/service.c:693
+#: pebble/src/services/clock/service.c:904
 msgid "Today"
 msgstr "Bugün"
 
@@ -811,7 +811,7 @@ msgstr "Sağlık verileri için zamanın eşzamanlanması gerekiyor. Lütfen tel
 
 #: pebble/src/apps/system/health/health.c:186
 #: pebble/src/apps/system/settings/health.c:303
-#: pebble/src/services/timeline/timeline.c:942
+#: pebble/src/services/timeline/timeline.c:943
 msgid "Health"
 msgstr "Sağlık"
 
@@ -834,17 +834,17 @@ msgid "%d–%d BPM"
 msgstr "%d–%d atım/dk"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:91
-#: pebble/src/services/activity/activity_insights.c:1943
+#: pebble/src/services/activity/activity_insights.c:1984
 msgid "Fat Burn"
 msgstr "Yağ Yakımı"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:94
-#: pebble/src/services/activity/activity_insights.c:1950
+#: pebble/src/services/activity/activity_insights.c:1991
 msgid "Endurance"
 msgstr "Dayanıklılık"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:97
-#: pebble/src/services/activity/activity_insights.c:1957
+#: pebble/src/services/activity/activity_insights.c:1998
 msgid "Performance"
 msgstr "Performans"
 
@@ -978,7 +978,7 @@ msgstr "Bildirim yok"
 #: pebble/src/apps/system/settings/quiet_time.c:542
 #: pebble/src/apps/system/settings/quiet_time.c:627
 #: pebble/src/apps/system/settings/vibe_patterns.c:62
-#: pebble/src/services/timeline/timeline.c:922
+#: pebble/src/services/timeline/timeline.c:923
 msgid "Notifications"
 msgstr "Bildirimler"
 
@@ -991,26 +991,26 @@ msgstr "Bildirim Geçmişini Temizle"
 msgid "Nothing"
 msgstr "Hiçbir şey"
 
-#: pebble/src/apps/system/reminders/reminder.c:59
+#: pebble/src/apps/system/reminders/reminder.c:60
 msgid "Completed"
 msgstr "Tamamlandı"
 
-#: pebble/src/apps/system/reminders/reminder.c:63
+#: pebble/src/apps/system/reminders/reminder.c:64
 msgid "Postpone"
 msgstr "Ertele"
 
-#: pebble/src/apps/system/reminders/reminder.c:67
-#: pebble/src/services/activity/activity_insights.c:470
-#: pebble/src/services/timeline/timeline.c:659
+#: pebble/src/apps/system/reminders/reminder.c:68
+#: pebble/src/services/activity/activity_insights.c:515
+#: pebble/src/services/timeline/timeline.c:660
 msgid "Remove"
 msgstr "Kaldır"
 
-#: pebble/src/apps/system/reminders/reminder.c:117
+#: pebble/src/apps/system/reminders/reminder.c:118
 msgid "Added"
 msgstr "Eklendi"
 
 #. / Banner title of reminders
-#: pebble/src/apps/system/reminders/reminder.c:296
+#: pebble/src/apps/system/reminders/reminder.c:298
 #: pebble/src/services/timeline/notification_layout.c:1033
 msgid "Reminder"
 msgstr "Anımsatıcı"
@@ -2361,8 +2361,8 @@ msgid "Clear"
 msgstr "Açık"
 
 #: pebble/src/apps/system/weather/weather.c:136
-#: pebble/src/services/clock/service.c:828
-#: pebble/src/services/timeline/timeline_actions.c:1049
+#: pebble/src/services/clock/service.c:908
+#: pebble/src/services/timeline/timeline_actions.c:1052
 msgid "Tomorrow"
 msgstr "Yarın"
 
@@ -2371,7 +2371,7 @@ msgid "No location information available. To see weather, add locations in your 
 msgstr "Kullanılabilir konum bilgisi yok. Hava durumunu görmek için Pebble mobil uygulamasından konum ekle."
 
 #: pebble/src/apps/system/weather/weather.c:832
-#: pebble/src/services/timeline/timeline.c:930
+#: pebble/src/services/timeline/timeline.c:931
 msgid "Weather"
 msgstr "Hava Durumu"
 
@@ -2745,7 +2745,7 @@ msgid "Still sweating? Your workout is active and will be ended soon. Open the w
 msgstr ""
 
 #: pebble/src/apps/system/workout/utils.c:32
-#: pebble/src/services/activity/activity_insights.c:1282
+#: pebble/src/services/activity/activity_insights.c:1324
 #: pebble/src/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "Kapat"
@@ -2761,19 +2761,19 @@ msgstr ""
 #. / Workout Label
 #: pebble/src/apps/system/workout/utils.c:95
 #: pebble/src/apps/system/workout/workout.c:278
-#: pebble/src/services/activity/activity_insights.c:1861
+#: pebble/src/services/activity/activity_insights.c:1902
 msgid "Workout"
 msgstr "Antrenman"
 
 #. / Walk Label
 #: pebble/src/apps/system/workout/utils.c:98
-#: pebble/src/services/activity/activity_insights.c:1859
+#: pebble/src/services/activity/activity_insights.c:1900
 msgid "Walk"
 msgstr "Yürüyüş"
 
 #. / Run Label
 #: pebble/src/apps/system/workout/utils.c:101
-#: pebble/src/services/activity/activity_insights.c:1857
+#: pebble/src/services/activity/activity_insights.c:1898
 msgid "Run"
 msgstr "Koşu"
 
@@ -2843,15 +2843,15 @@ msgstr "%d.%03d"
 #: pebble/src/apps/watch/kickstart/kickstart.c:483
 #: pebble/src/services/activity/health_util.c:93
 #: pebble/src/services/activity/health_util.c:110
-#: pebble/src/services/clock/service.c:1050
-#: pebble/tests/unit/support/fakes/fake_clock.c:102
+#: pebble/src/services/clock/service.c:1130
+#: pebble/tests/unit/support/fakes/fake_clock.c:107
 #, c-format
 msgid "%d"
 msgstr "%d"
 
 #: pebble/src/apps/watch/tictoc/bw/tictoc_bw.c:79
-#: pebble/src/services/clock/service.c:927
-#: pebble/src/services/clock/service.c:935
+#: pebble/src/services/clock/service.c:1007
+#: pebble/src/services/clock/service.c:1015
 msgid "%B %e"
 msgstr "%e %B"
 
@@ -2899,44 +2899,44 @@ msgstr "Ertelendi"
 msgid "Muted"
 msgstr "Sessize Alındı"
 
-#: pebble/src/popups/notifications/notification_window.c:1188
+#: pebble/src/popups/notifications/notification_window.c:1187
 msgid "Snooze"
 msgstr "Ertele"
 
-#: pebble/src/popups/notifications/notification_window.c:1206
+#: pebble/src/popups/notifications/notification_window.c:1205
 #, c-format
 msgid "Mute %s"
 msgstr "Sessize Al: %s"
 
-#: pebble/src/popups/notifications/notification_window.c:1224
+#: pebble/src/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
 msgstr "1 Saatliğine Sessize Al"
 
-#: pebble/src/popups/notifications/notification_window.c:1227
+#: pebble/src/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
 msgstr "Bugün için Sessize Al"
 
-#: pebble/src/popups/notifications/notification_window.c:1230
+#: pebble/src/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
 msgstr "Her Zaman Sessize Al"
 
-#: pebble/src/popups/notifications/notification_window.c:1233
+#: pebble/src/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
 msgstr "Hafta Sonları Sessize Al"
 
-#: pebble/src/popups/notifications/notification_window.c:1236
+#: pebble/src/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
 msgstr "Hafta İçi Sessize Al"
 
-#: pebble/src/popups/notifications/notification_window.c:1244
+#: pebble/src/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
 msgstr "Tümünü Kapat"
 
-#: pebble/src/popups/notifications/notification_window.c:1250
+#: pebble/src/popups/notifications/notification_window.c:1249
 msgid "End Quiet Time"
 msgstr "Sessiz Zamanı Bitir"
 
-#: pebble/src/popups/notifications/notification_window.c:1251
+#: pebble/src/popups/notifications/notification_window.c:1250
 msgid "Start Quiet Time"
 msgstr "Sessiz Zamanı Başlat"
 
@@ -2982,543 +2982,543 @@ msgstr "Bu uygulama, bu saatte olmayan bir donanım gerektiriyor."
 msgid "This app uses RockyJS which is no longer supported."
 msgstr "Bu uygulama, artık desteklenmeyen RockyJS gerektiriyor."
 
-#: pebble/src/services/activity/activity_insights.c:196
+#: pebble/src/services/activity/activity_insights.c:177
 msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
 msgstr "Nasıl hissediyorsun? Daha iyi odaklanma, daha iyi bir ruh hali ya da ekstra enerji fark ettin mi? Bu hafta uykun çok iyiydi! Böyle devam et!"
 
-#: pebble/src/services/activity/activity_insights.c:198
+#: pebble/src/services/activity/activity_insights.c:179
 msgid "I feel fabulous!"
 msgstr "Muhteşem hissediyorum!"
 
-#: pebble/src/services/activity/activity_insights.c:199
+#: pebble/src/services/activity/activity_insights.c:180
 msgid "About average"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:200
+#: pebble/src/services/activity/activity_insights.c:181
 msgid "I'm still tired"
 msgstr "Hâlâ yorgunum"
 
-#: pebble/src/services/activity/activity_insights.c:201
-#: pebble/src/services/activity/activity_insights.c:219
+#: pebble/src/services/activity/activity_insights.c:182
+#: pebble/src/services/activity/activity_insights.c:200
 msgid "Awesome!"
 msgstr "Harika!"
 
-#: pebble/src/services/activity/activity_insights.c:202
-#: pebble/src/services/activity/activity_insights.c:220
+#: pebble/src/services/activity/activity_insights.c:183
+#: pebble/src/services/activity/activity_insights.c:201
 msgid "Keep it up!"
 msgstr "Böyle devam!"
 
-#: pebble/src/services/activity/activity_insights.c:203
-#: pebble/src/services/activity/activity_insights.c:221
+#: pebble/src/services/activity/activity_insights.c:184
+#: pebble/src/services/activity/activity_insights.c:202
 msgid "We'll get there!"
 msgstr "Zamanla olacak!"
 
-#: pebble/src/services/activity/activity_insights.c:214
+#: pebble/src/services/activity/activity_insights.c:195
 msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
 msgstr "Tebrikler — bugün çok aktifsin! Hareket etmek daha odaklı ve yaratıcı olmana yardımcı olur. Nasıl hissediyorsun?"
 
-#: pebble/src/services/activity/activity_insights.c:216
-#: pebble/src/services/activity/activity_insights.c:999
+#: pebble/src/services/activity/activity_insights.c:197
+#: pebble/src/services/activity/activity_insights.c:1043
 msgid "I feel great!"
 msgstr "Harika hissediyorum!"
 
-#: pebble/src/services/activity/activity_insights.c:217
+#: pebble/src/services/activity/activity_insights.c:198
 msgid "About the same"
 msgstr "Aynı sayılır"
 
-#: pebble/src/services/activity/activity_insights.c:218
+#: pebble/src/services/activity/activity_insights.c:199
 msgid "Not feeling it"
 msgstr "Pek iyi değilim"
 
-#: pebble/src/services/activity/activity_insights.c:248
+#: pebble/src/services/activity/activity_insights.c:229
 msgid "Activity Summary"
 msgstr "Etkinlik Özeti"
 
-#: pebble/src/services/activity/activity_insights.c:257
+#: pebble/src/services/activity/activity_insights.c:238
 msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
 msgstr "Kendini daha enerjik, daha zinde veya daha iyimser hissediyor musun? Aktif olmak seni daha iyi yapar!"
 
-#: pebble/src/services/activity/activity_insights.c:258
+#: pebble/src/services/activity/activity_insights.c:239
 msgid "GREAT DAY TODAY"
 msgstr "BUGÜN ÇOK İYİYİZ"
 
-#: pebble/src/services/activity/activity_insights.c:262
+#: pebble/src/services/activity/activity_insights.c:243
 msgid "You're being consistent and that's important, keep at it!"
 msgstr "İstikrarlısın ve bu çok önemli. Böyle devam et!"
 
-#: pebble/src/services/activity/activity_insights.c:263
+#: pebble/src/services/activity/activity_insights.c:244
 msgid "CONSISTENT!"
 msgstr "İSTİKRARLI!"
 
-#: pebble/src/services/activity/activity_insights.c:267
-#: pebble/src/services/activity/activity_insights.c:272
+#: pebble/src/services/activity/activity_insights.c:248
+#: pebble/src/services/activity/activity_insights.c:253
 msgid "Resting is fine, but try to recover and step it up tomorrow!"
 msgstr "Dinlenmede sıkıntı yok; ancak toparlanıp yarın biraz daha hareket etmeye çalış!"
 
-#: pebble/src/services/activity/activity_insights.c:268
-#: pebble/src/services/activity/activity_insights.c:273
+#: pebble/src/services/activity/activity_insights.c:249
+#: pebble/src/services/activity/activity_insights.c:254
 msgid "NOT VERY ACTIVE"
 msgstr "PEK AKTİF DEĞİL"
 
-#: pebble/src/services/activity/activity_insights.c:281
+#: pebble/src/services/activity/activity_insights.c:262
 msgid "Sleep Summary"
 msgstr "Uyku Özeti"
 
-#: pebble/src/services/activity/activity_insights.c:290
+#: pebble/src/services/activity/activity_insights.c:271
 msgid "You had a good night! Feel the energy 😃"
 msgstr "Güzel bir gece geçirdin! İçindeki enerjiyi hisset! 😃"
 
-#: pebble/src/services/activity/activity_insights.c:294
+#: pebble/src/services/activity/activity_insights.c:275
 msgid "It's great that you're keeping a consistent sleep routine!"
 msgstr "Düzenli bir uyku alışkanlığına sahip olman çok güzel!"
 
-#: pebble/src/services/activity/activity_insights.c:298
-#: pebble/src/services/activity/activity_insights.c:302
+#: pebble/src/services/activity/activity_insights.c:279
+#: pebble/src/services/activity/activity_insights.c:283
 msgid "A good night's sleep goes a long way! Try to get more hours tonight."
 msgstr "İyi bir gece uykusu çok şey değiştirir. Bu gece biraz daha fazla uyumaya çalış."
 
-#: pebble/src/services/activity/activity_insights.c:452
+#: pebble/src/services/activity/activity_insights.c:497
 msgid "Open App"
 msgstr "Uygulamayı Aç"
 
-#: pebble/src/services/activity/activity_insights.c:558
-#: pebble/src/services/activity/activity_insights.c:564
+#: pebble/src/services/activity/activity_insights.c:603
+#: pebble/src/services/activity/activity_insights.c:609
 msgid "BELOW AVG"
 msgstr "ORTALAMANIN ALTI"
 
-#: pebble/src/services/activity/activity_insights.c:558
-#: pebble/src/services/activity/activity_insights.c:564
+#: pebble/src/services/activity/activity_insights.c:603
+#: pebble/src/services/activity/activity_insights.c:609
 msgid "Below avg"
 msgstr "Ortalamanın altı"
 
-#: pebble/src/services/activity/activity_insights.c:570
+#: pebble/src/services/activity/activity_insights.c:615
 msgid "ON AVG"
 msgstr "ORTALAMA"
 
-#: pebble/src/services/activity/activity_insights.c:570
+#: pebble/src/services/activity/activity_insights.c:615
 msgid "On avg"
 msgstr "Ortalama"
 
-#: pebble/src/services/activity/activity_insights.c:575
+#: pebble/src/services/activity/activity_insights.c:620
 msgid "ABOVE AVG"
 msgstr "ORTALAMANIN ÜSTÜ"
 
-#: pebble/src/services/activity/activity_insights.c:575
+#: pebble/src/services/activity/activity_insights.c:620
 msgid "Above avg"
 msgstr "Ortalamanın üstü"
 
-#: pebble/src/services/activity/activity_insights.c:856
+#: pebble/src/services/activity/activity_insights.c:900
 msgid "%H:%M"
 msgstr "%H.%M"
 
-#: pebble/src/services/activity/activity_insights.c:857
+#: pebble/src/services/activity/activity_insights.c:901
 msgid "%l:%M%p"
 msgstr "%l.%M %p"
 
-#: pebble/src/services/activity/activity_insights.c:881
+#: pebble/src/services/activity/activity_insights.c:925
 #, c-format
 msgid "%uH %uM Sleep"
 msgstr "%u sa %u dk uyku"
 
-#: pebble/src/services/activity/activity_insights.c:912
+#: pebble/src/services/activity/activity_insights.c:956
 msgid "New day, new you! An early night gets you back on track 💪"
 msgstr "Yeni bir gün, yeni bir sen. Erken yatmak düzene girmene yardımcı olur. 💪"
 
-#: pebble/src/services/activity/activity_insights.c:913
+#: pebble/src/services/activity/activity_insights.c:957
 msgid "Short night! Try going to bed a little earlier tonight."
 msgstr "Kısa bir gece! Bu gece yatağa biraz daha erken girmeye çalış."
 
-#: pebble/src/services/activity/activity_insights.c:917
+#: pebble/src/services/activity/activity_insights.c:961
 msgid "So close! A few more zzz's tonight and you're golden 😃"
 msgstr "Az kaldı! Bu gece biraz daha erken kay ve bu işi hallet! 😃"
 
-#: pebble/src/services/activity/activity_insights.c:918
+#: pebble/src/services/activity/activity_insights.c:962
 msgid "Almost there! A little more sleep tonight would help."
 msgstr "Neredeyse yaptın! Bu gece biraz daha uyku bu işi çözer."
 
-#: pebble/src/services/activity/activity_insights.c:924
+#: pebble/src/services/activity/activity_insights.c:968
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
 msgstr "Maşallah, iyi uyudun! Bu düzeni böyle devam ettir."
 
-#: pebble/src/services/activity/activity_insights.c:926
+#: pebble/src/services/activity/activity_insights.c:970
 msgid "A long night! Great for catching up; a steady routine helps most."
 msgstr "Uzun bir gece! Düzenli rutin bir uyku, seni çok daha güçlendirir."
 
-#: pebble/src/services/activity/activity_insights.c:959
+#: pebble/src/services/activity/activity_insights.c:1003
 msgid "Nap Time"
 msgstr "Kestirme Zamanı"
 
-#: pebble/src/services/activity/activity_insights.c:968
+#: pebble/src/services/activity/activity_insights.c:1012
 #, c-format
 msgid "%s of sleep"
 msgstr "%s uyku"
 
-#: pebble/src/services/activity/activity_insights.c:974
+#: pebble/src/services/activity/activity_insights.c:1018
 msgid "YOU NAPPED"
 msgstr "KESTİRDİN"
 
-#: pebble/src/services/activity/activity_insights.c:974
+#: pebble/src/services/activity/activity_insights.c:1018
 msgid "Of napping"
 msgstr "Kestirme"
 
-#: pebble/src/services/activity/activity_insights.c:982
+#: pebble/src/services/activity/activity_insights.c:1026
 #, c-format
 msgid "%s - %s"
 msgstr "%s–%s"
 
-#: pebble/src/services/activity/activity_insights.c:1003
+#: pebble/src/services/activity/activity_insights.c:1047
 msgid "I need more"
 msgstr "Biraz daha lazım"
 
-#: pebble/src/services/activity/activity_insights.c:1033
+#: pebble/src/services/activity/activity_insights.c:1077
 #, c-format
 msgid "Aren't naps great? You knocked out for %dH %dM!"
 msgstr "Kestirince ne güzel oluyor değil mi? %d sa %d dk uyudun!"
 
-#: pebble/src/services/activity/activity_insights.c:1049
+#: pebble/src/services/activity/activity_insights.c:1093
 msgid "I didn't nap!?"
 msgstr "Yok öyle bir şey, kim kestirmiş!?"
 
-#: pebble/src/services/activity/activity_insights.c:1290
+#: pebble/src/services/activity/activity_insights.c:1332
 msgid "Open Pin"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1376
+#: pebble/src/services/activity/activity_insights.c:1418
 #, c-format
 msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
 msgstr "Muhteşemsin! Bugün %d adım attın, bu da normalden %%%d daha fazla. Yarın da aynısını yaparsan senden kralı yok!"
 
-#: pebble/src/services/activity/activity_insights.c:1379
+#: pebble/src/services/activity/activity_insights.c:1421
 #, c-format
 msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
 msgstr "Bugün hareketliyiz! Bugün %d adım attın, bu da normalden %%%d daha fazla. Yarın da aynısını bekliyorum. 😀"
 
-#: pebble/src/services/activity/activity_insights.c:1381
+#: pebble/src/services/activity/activity_insights.c:1423
 #, c-format
 msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
 msgstr "Şampiyon! 💪 Bugün %d adım attın; bu da ortalamanın %%%d üzerinde. Harika gidiyorsun!"
 
-#: pebble/src/services/activity/activity_insights.c:1383
+#: pebble/src/services/activity/activity_insights.c:1425
 #, c-format
 msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
 msgstr "Sana yetişmekte zorlanıyoruz! Bugün %d adım attın, bu da normalden %%%d daha fazla. Harika gidiyorsun! 🔥"
 
-#: pebble/src/services/activity/activity_insights.c:1386
+#: pebble/src/services/activity/activity_insights.c:1428
 #, c-format
 msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
 msgstr "Bugün %d adım attın, bu da normalden %%%d daha fazla. Kendini aştın. Diyecek lafım sözüm yok."
 
-#: pebble/src/services/activity/activity_insights.c:1395
+#: pebble/src/services/activity/activity_insights.c:1437
 #, c-format
 msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
 msgstr "Bugün %d adım attın; böyle devam et! Aktif olmak, kendini harika hissetmenin anahtarıdır. Yarın normalden daha iyi bir performans sergilemeye çalış."
 
-#: pebble/src/services/activity/activity_insights.c:1398
+#: pebble/src/services/activity/activity_insights.c:1440
 #, c-format
 msgid "Good job! You walked %d steps today–do it again tomorrow."
 msgstr "Aferin! Bugün %d adım attın, yarın da aynısını yap."
 
-#: pebble/src/services/activity/activity_insights.c:1399
+#: pebble/src/services/activity/activity_insights.c:1441
 #, c-format
 msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
 msgstr "Birileri hareket halinde. 👊 Bugün %d adım attın; devam, devam!"
 
-#: pebble/src/services/activity/activity_insights.c:1402
+#: pebble/src/services/activity/activity_insights.c:1444
 #, c-format
 msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
 msgstr "Sen hareket etmeye devam et, biz de saymaya devam edelim! Bugün %d adım attın. Devam et böyle; harika!"
 
-#: pebble/src/services/activity/activity_insights.c:1411
+#: pebble/src/services/activity/activity_insights.c:1453
 #, c-format
 msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
 msgstr "Bugün %d adım attın, bu da normal temponun %%%d altında. Yarın daha aktif olmaya çalış, başarabilirsin!"
 
-#: pebble/src/services/activity/activity_insights.c:1414
+#: pebble/src/services/activity/activity_insights.c:1456
 #, c-format
 msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
 msgstr "%d adım attın, bu da normalden %%%d daha az. Aktif olmak iyidir; yarın biraz daha efor sarfetmeye çalış lütfen!"
 
-#: pebble/src/services/activity/activity_insights.c:1416
+#: pebble/src/services/activity/activity_insights.c:1458
 #, c-format
 msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
 msgstr "Bugün %d adım attın, bu da normal adım sayının %%%d altında. Hele dur bi’; yarın ola hayrola. 😀"
 
-#: pebble/src/services/activity/activity_insights.c:1418
+#: pebble/src/services/activity/activity_insights.c:1460
 #, c-format
 msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
 msgstr "%d adım attın, bu da normalden %%%d daha az; ama endişelenme. Yarınki performansının süper olacağını biliyorum. 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1425
+#: pebble/src/services/activity/activity_insights.c:1467
 #, c-format
 msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
 msgstr "Bugün %d adım attın. Üzülme, kısa sürede eski performansına dönebilirsin. 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1427
+#: pebble/src/services/activity/activity_insights.c:1469
 #, c-format
 msgid "You walked %d steps today. Good news is the sky's the limit!"
 msgstr "Bugün %d adım attın. Sınırları aşmak senin elinde!"
 
-#: pebble/src/services/activity/activity_insights.c:1428
+#: pebble/src/services/activity/activity_insights.c:1470
 #, c-format
 msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
 msgstr "Bugün %d adım attın. Yarın daha da fazla adım atmaya çalış; bize neler yapabileceğini göster!"
 
 #. / Sleep notification on wake up, slept under 6 hours
-#: pebble/src/services/activity/activity_insights.c:1479
+#: pebble/src/services/activity/activity_insights.c:1521
 #, c-format
 msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
 msgstr "Dinlendin mi? %d saat, %d dakika uyudun. Çoğu yetişkinin günde en az 7 saat uyuması gerekir, dolayısıyla bu gece yatağa daha erken girmeye çalış."
 
-#: pebble/src/services/activity/activity_insights.c:1481
+#: pebble/src/services/activity/activity_insights.c:1523
 #, c-format
 msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
 msgstr "%d saat, %d dakika uyudun. Uyku, gün boyunca senin enerjini sağlar; bu gece biraz daha uyu lütfen. 😉"
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
-#: pebble/src/services/activity/activity_insights.c:1489
+#: pebble/src/services/activity/activity_insights.c:1531
 #, c-format
 msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr "%d saat, %d dakika uyudun. Neredeyse hedefine varıyordun! Bu gece biraz daha fazla uyu."
 
-#: pebble/src/services/activity/activity_insights.c:1491
+#: pebble/src/services/activity/activity_insights.c:1533
 #, c-format
 msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
 msgstr "Günaydın! %d saat, %d dakika uyudun. Az biraz daha uyku, kendini olabileceğinin en iyisi gibi hissetmeni sağlar."
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
-#: pebble/src/services/activity/activity_insights.c:1499
+#: pebble/src/services/activity/activity_insights.c:1541
 #, c-format
 msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
 msgstr "%d saat, %d dakika uyudun. Düzenli bir rutin, her şeyden önemlidir."
 
-#: pebble/src/services/activity/activity_insights.c:1501
+#: pebble/src/services/activity/activity_insights.c:1543
 #, c-format
 msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr "İyice dinlendin mi? %d saat, %d dakika uyudun. Ekstra uyku sana iyi gelir; ancak çoğu yetişkin en az 7–9 saat arası uyumalıdır."
 
-#: pebble/src/services/activity/activity_insights.c:1510
+#: pebble/src/services/activity/activity_insights.c:1552
 #, c-format
 msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
 msgstr "%d saat, %d dakika uyudun. Uzun bir gece geçirmişsin! Dinlenip toparlanman için harika, ancak kendini en iyi şekilde hissetmek için düzenli saatlerde yatıp uyanmaya özen göster."
 
-#: pebble/src/services/activity/activity_insights.c:1513
+#: pebble/src/services/activity/activity_insights.c:1555
 #, c-format
 msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
 msgstr "%d saat, %d dakika uyudun; bu süre çoğu yetişkinin ihtiyaç duyduğundan daha uzun. Ara sıra uzun uyuyarak dinlenmekte sorun yok, ancak düzenli bir uyku rutini oluşturmaya çalış."
 
 #. / Playful sleep notification on wake up, slept under 6 hours
-#: pebble/src/services/activity/activity_insights.c:1522
+#: pebble/src/services/activity/activity_insights.c:1564
 #, c-format
 msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
 msgstr "Yeni bir gün, yeni bir sen! %d saat, %d dakika uyudun. Bu gece 7 saatten fazla uyumak için yeni bir fırsatın var. Hadi, başarabilirsin! 💪"
 
-#: pebble/src/services/activity/activity_insights.c:1524
+#: pebble/src/services/activity/activity_insights.c:1566
 #, c-format
 msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
 msgstr "Günaydın! %d saat, %d dakika uyudun. Yetişkinlerin çoğunun en az 7 saat uykuya ihtiyacı var. Bu gece erken yat, yarın enerjinle herkesi kendine hayran bırak! 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
-#: pebble/src/services/activity/activity_insights.c:1532
+#: pebble/src/services/activity/activity_insights.c:1574
 #, c-format
 msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
 msgstr "Depoyu neredeyse doldurdun! %d saat, %d dakika uyudun. Bu gece biraz daha fazla uyuyarak enerjini tazele. 😴"
 
-#: pebble/src/services/activity/activity_insights.c:1534
+#: pebble/src/services/activity/activity_insights.c:1576
 #, c-format
 msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
 msgstr "Az kaldı! %d saat, %d dakika uyudun. Bu gece biraz daha fazla uyumaya çalış, hedefine ulaşacaksın! 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
-#: pebble/src/services/activity/activity_insights.c:1542
+#: pebble/src/services/activity/activity_insights.c:1584
 #, c-format
 msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
 msgstr "İyi bir uyku çekmişsin! %d saat, %d dakika uyudun. Uykunu telafi etmek için harika! Bu düzeni korumaya devam et."
 
-#: pebble/src/services/activity/activity_insights.c:1544
+#: pebble/src/services/activity/activity_insights.c:1586
 #, c-format
 msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr "Oh, ne güzel bir gece geçirmişsin! %d saat, %d dakika uyudun. Fazladan uyumak toparlanmana yardımcı olur, ancak yetişkinlerin çoğu için ideal uyku süresi 7–9 saattir."
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
-#: pebble/src/services/activity/activity_insights.c:1552
+#: pebble/src/services/activity/activity_insights.c:1594
 #, c-format
 msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
 msgstr "Vay canına, harika bir uyku çekmişsin! %d saat, %d dakika uyudun. Eksik uykunu telafi etmek güzel, ancak kendini en iyi hissetmek için düzenli saatlerde yatıp uyanmaya özen göster."
 
-#: pebble/src/services/activity/activity_insights.c:1554
+#: pebble/src/services/activity/activity_insights.c:1596
 #, c-format
 msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
 msgstr "Bayağı koyun saymışsın! %d saat, %d dakika uyudun; bu süre çoğu yetişkinin ihtiyaç duyduğundan daha uzun. Ara sıra uzun uyuyarak dinlenmekte sorun yok, ancak düzenli bir uyku rutini oluşturmaya çalış."
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1565
+#: pebble/src/services/activity/activity_insights.c:1607
 #, c-format
 msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
 msgstr "Dinlenmiş hissediyor musun? %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d üzerinde. Hadi, şimdi güne enerjik bir başlangıç yap! 😃"
 
-#: pebble/src/services/activity/activity_insights.c:1568
+#: pebble/src/services/activity/activity_insights.c:1610
 #, c-format
 msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
 msgstr "Harika bir uyku çekmişsin! %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d üzerinde. Böyle devam et!"
 
-#: pebble/src/services/activity/activity_insights.c:1571
+#: pebble/src/services/activity/activity_insights.c:1613
 #, c-format
 msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
 msgstr "Günaydın! %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d üzerinde. Bu gece de aynı güzellikte bir uyku çek, uyku ustası!"
 
-#: pebble/src/services/activity/activity_insights.c:1574
+#: pebble/src/services/activity/activity_insights.c:1616
 #, c-format
 msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
 msgstr "Oh, ne güzel bir gece geçirmişsin! %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d üzerinde. İyi dinlenmiş olmalısın!"
 
-#: pebble/src/services/activity/activity_insights.c:1577
+#: pebble/src/services/activity/activity_insights.c:1619
 #, c-format
 msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
 msgstr "Bayağı koyun saymışsın! %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d üzerinde. İşte budur! Ya ya ye koko cambo."
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1587
+#: pebble/src/services/activity/activity_insights.c:1629
 #, c-format
 msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
 msgstr "Günaydın! %d saat, %d dakika uyudun. Güzel bir günün başlangıcı, iyi bir gece uykusudur… Tıpkı bu geceki gibi 😉 Böyle devam et!"
 
-#: pebble/src/services/activity/activity_insights.c:1590
+#: pebble/src/services/activity/activity_insights.c:1632
 #, c-format
 msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
 msgstr "Günaydın! %d saat, %d dakika uyudun. Önemli olan düzenli uyumak. Aynı şekilde devam et! 😃"
 
-#: pebble/src/services/activity/activity_insights.c:1593
+#: pebble/src/services/activity/activity_insights.c:1635
 #, c-format
 msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
 msgstr "Uyku düzenin harika gidiyor! %d saat, %d dakika uyudun. Bunu her gece alışkanlık hâline getir. Kendine bu iyiliği yapmayı hak ediyorsun."
 
-#: pebble/src/services/activity/activity_insights.c:1595
+#: pebble/src/services/activity/activity_insights.c:1637
 #, c-format
 msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
 msgstr "Kendini iyi hissediyor musun? %d saat, %d dakika uyudun. Artık seni kimse durduramaz! 👊"
 
 #. / Sleep notification on wake up, slept below their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1604
+#: pebble/src/services/activity/activity_insights.c:1646
 #, c-format
 msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
 msgstr "Hey uykucu! %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d altında. Bu gece biraz daha fazla uyumaya çalış!"
 
-#: pebble/src/services/activity/activity_insights.c:1607
+#: pebble/src/services/activity/activity_insights.c:1649
 #, c-format
 msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
 msgstr "Hâlâ uykulu musun? %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d altında. Uyku, gün boyunca yaptığın her şey için önemli. Bu gece biraz daha fazla uyumaya çalış!"
 
-#: pebble/src/services/activity/activity_insights.c:1610
+#: pebble/src/services/activity/activity_insights.c:1652
 #, c-format
 msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
 msgstr "Yeni bir gün başladı! %d saat, %d dakika uyudun. Bu, normal uyku sürenin %%%d altında. Bugün pek iyi uyuyamamış olabilirsin ama bu gece kendini telafi edebilirsin!"
 
-#: pebble/src/services/activity/activity_insights.c:1613
+#: pebble/src/services/activity/activity_insights.c:1655
 #, c-format
 msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1620
+#: pebble/src/services/activity/activity_insights.c:1662
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1622
+#: pebble/src/services/activity/activity_insights.c:1664
 #, c-format
 msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1624
+#: pebble/src/services/activity/activity_insights.c:1666
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1711
+#: pebble/src/services/activity/activity_insights.c:1753
 #, c-format
 msgid "%u Steps"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1790
+#: pebble/src/services/activity/activity_insights.c:1831
 msgid "Didn’t that walk feel good?"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1791
+#: pebble/src/services/activity/activity_insights.c:1832
 msgid "Way to keep it active!"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1792
+#: pebble/src/services/activity/activity_insights.c:1833
 msgid "You got the moves!"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1793
+#: pebble/src/services/activity/activity_insights.c:1834
 msgid "Gettin' your step on?"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1803
+#: pebble/src/services/activity/activity_insights.c:1844
 msgid "Feelin' hot? Cause you're on 🔥"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1804
+#: pebble/src/services/activity/activity_insights.c:1845
 msgid "Hey lightning bolt, way to go!"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1805
+#: pebble/src/services/activity/activity_insights.c:1846
 msgid "You're a machine!"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1806
+#: pebble/src/services/activity/activity_insights.c:1847
 msgid "Hey speedster, we can barely keep up!"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1807
+#: pebble/src/services/activity/activity_insights.c:1848
 msgid "Way to show us what you're made of 👊"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1817
+#: pebble/src/services/activity/activity_insights.c:1858
 msgid "Workin' up a sweat?"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1818
+#: pebble/src/services/activity/activity_insights.c:1859
 msgid "Well done 💪"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1819
+#: pebble/src/services/activity/activity_insights.c:1860
 msgid "Endorphin rush?"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1820
+#: pebble/src/services/activity/activity_insights.c:1861
 msgid "Can't stop, won't stop 👊"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1821
+#: pebble/src/services/activity/activity_insights.c:1862
 msgid "Keepin' that heart healthy! ❤"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1850
-#: pebble/src/services/activity/activity_insights.c:1942
-#: pebble/src/services/activity/activity_insights.c:1949
-#: pebble/src/services/activity/activity_insights.c:1956
+#: pebble/src/services/activity/activity_insights.c:1891
+#: pebble/src/services/activity/activity_insights.c:1983
+#: pebble/src/services/activity/activity_insights.c:1990
+#: pebble/src/services/activity/activity_insights.c:1997
 #, c-format
 msgid "%d Min"
 msgstr "%d dak"
 
-#: pebble/src/services/activity/activity_insights.c:1879
+#: pebble/src/services/activity/activity_insights.c:1920
 msgid "Avg Pace"
 msgstr "Ortalama Hız"
 
-#: pebble/src/services/activity/activity_insights.c:1895
+#: pebble/src/services/activity/activity_insights.c:1936
 msgid "Distance"
 msgstr "Uzaklık"
 
-#: pebble/src/services/activity/activity_insights.c:1907
+#: pebble/src/services/activity/activity_insights.c:1948
 msgid "Steps"
 msgstr "Adımlar"
 
-#: pebble/src/services/activity/activity_insights.c:1921
+#: pebble/src/services/activity/activity_insights.c:1962
 msgid "Active Calories"
 msgstr "Aktif Kaloriler"
 
-#: pebble/src/services/activity/activity_insights.c:1934
+#: pebble/src/services/activity/activity_insights.c:1975
 msgid "Avg HR"
 msgstr "Ortalama Kalp Atışı"
 
@@ -3556,89 +3556,89 @@ msgstr "%d.%d"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1461
+#: pebble/src/services/alarms/alarm.c:1462
 msgid "EVERY DAY"
 msgstr "HER GÜN"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1465 pebble/src/ui/day_picker.c:49
+#: pebble/src/services/alarms/alarm.c:1466 pebble/src/ui/day_picker.c:49
 msgid "Every Day"
 msgstr "Her gün"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1471
+#: pebble/src/services/alarms/alarm.c:1472
 msgid "WEEKDAYS"
 msgstr "HAFTA İÇİ"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1475 pebble/src/ui/day_picker.c:50
+#: pebble/src/services/alarms/alarm.c:1476 pebble/src/ui/day_picker.c:50
 msgid "Weekdays"
 msgstr "Hafta içi"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1481
+#: pebble/src/services/alarms/alarm.c:1482
 msgid "WEEKENDS"
 msgstr "HAFTA SONU"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1485 pebble/src/ui/day_picker.c:51
+#: pebble/src/services/alarms/alarm.c:1486 pebble/src/ui/day_picker.c:51
 msgid "Weekends"
 msgstr "Hafta sonu"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1492
+#: pebble/src/services/alarms/alarm.c:1493
 msgid "ONCE"
 msgstr "BİR KEZ"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1496
+#: pebble/src/services/alarms/alarm.c:1497
 msgid "Once"
 msgstr "Bir kez"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1503
+#: pebble/src/services/alarms/alarm.c:1504
 msgid "CUSTOM"
 msgstr "ÖZEL"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1507 pebble/src/ui/day_picker.c:52
+#: pebble/src/services/alarms/alarm.c:1508 pebble/src/ui/day_picker.c:52
 msgid "Custom"
 msgstr "Özel"
 
-#: pebble/src/services/alarms/alarm.c:1524
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Sundays"
 msgstr "Pazarları"
 
-#: pebble/src/services/alarms/alarm.c:1524
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Mondays"
 msgstr "Pazartesileri"
 
-#: pebble/src/services/alarms/alarm.c:1525
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Tuesdays"
 msgstr "Salıları"
 
-#: pebble/src/services/alarms/alarm.c:1525
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Wednesdays"
 msgstr ""
 
-#: pebble/src/services/alarms/alarm.c:1526
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Thursdays"
 msgstr ""
 
-#: pebble/src/services/alarms/alarm.c:1526
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Fridays"
 msgstr ""
 
-#: pebble/src/services/alarms/alarm.c:1527
+#: pebble/src/services/alarms/alarm.c:1528
 msgid "Saturdays"
 msgstr "Cumartesileri"
 
@@ -3666,205 +3666,205 @@ msgstr "Zil"
 msgid "Chime"
 msgstr "Çan"
 
-#: pebble/src/services/clock/service.c:595
-#: pebble/src/services/clock/service.c:898
-#: pebble/tests/unit/support/fakes/fake_clock.c:47
+#: pebble/src/services/clock/service.c:667
+#: pebble/src/services/clock/service.c:978
+#: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%R"
 msgstr "%R"
 
-#: pebble/src/services/clock/service.c:595
-#: pebble/tests/unit/support/fakes/fake_clock.c:47
+#: pebble/src/services/clock/service.c:667
+#: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%l:%M"
 msgstr "%l.%M"
 
-#: pebble/src/services/clock/service.c:607
-#: pebble/tests/unit/support/fakes/fake_clock.c:59
+#: pebble/src/services/clock/service.c:679
+#: pebble/tests/unit/support/fakes/fake_clock.c:64
 #, c-format
 msgid "%p"
 msgstr "%p"
 
-#: pebble/src/services/clock/service.c:623
+#: pebble/src/services/clock/service.c:695
 #: pebble/src/services/timeline/timeline_layout.c:439
 msgid "All day"
 msgstr "Tüm gün"
 
-#: pebble/src/services/clock/service.c:636
-#: pebble/src/services/clock/service.c:648
-#: pebble/src/services/clock/service.c:1004
+#: pebble/src/services/clock/service.c:708
+#: pebble/src/services/clock/service.c:720
+#: pebble/src/services/clock/service.c:1084
 msgid "Now"
 msgstr "Şimdi"
 
-#: pebble/src/services/clock/service.c:640
+#: pebble/src/services/clock/service.c:712
 msgid " MIN. TO"
 msgstr " DK"
 
-#: pebble/src/services/clock/service.c:826
-#: pebble/src/services/clock/service.c:908
-#: pebble/src/services/clock/service.c:916
+#: pebble/src/services/clock/service.c:906
+#: pebble/src/services/clock/service.c:988
+#: pebble/src/services/clock/service.c:996
 msgid "Yesterday"
 msgstr "Dün"
 
-#: pebble/src/services/clock/service.c:831
-#: pebble/src/services/clock/service.c:946
-#: pebble/src/services/clock/service.c:954
+#: pebble/src/services/clock/service.c:911
+#: pebble/src/services/clock/service.c:1026
+#: pebble/src/services/clock/service.c:1034
 #, c-format
 msgid "%A"
 msgstr "%A"
 
-#: pebble/src/services/clock/service.c:834
+#: pebble/src/services/clock/service.c:914
 msgid "%B %d"
 msgstr "%d %B"
 
-#: pebble/src/services/clock/service.c:894
+#: pebble/src/services/clock/service.c:974
 msgid "%l:%M %p"
 msgstr "%l.%M %p"
 
-#: pebble/src/services/clock/service.c:906
+#: pebble/src/services/clock/service.c:986
 msgid "Yesterday, %l:%M %p"
 msgstr "Dün %l.%M %p"
 
-#: pebble/src/services/clock/service.c:914
+#: pebble/src/services/clock/service.c:994
 msgid "Yesterday, %R"
 msgstr "Dün %R"
 
-#: pebble/src/services/clock/service.c:925
+#: pebble/src/services/clock/service.c:1005
 msgid "%b %e, %l:%M %p"
 msgstr "%e %b, %I.%M %p"
 
-#: pebble/src/services/clock/service.c:933
+#: pebble/src/services/clock/service.c:1013
 msgid "%b %e, %R"
 msgstr "%e %b, %R"
 
-#: pebble/src/services/clock/service.c:944
+#: pebble/src/services/clock/service.c:1024
 msgid "%a, %l:%M %p"
 msgstr "%a, %l.%M %p"
 
-#: pebble/src/services/clock/service.c:952
+#: pebble/src/services/clock/service.c:1032
 msgid "%a, %R"
 msgstr "%a, %R"
 
-#: pebble/src/services/clock/service.c:981
+#: pebble/src/services/clock/service.c:1061
 #, c-format
 msgid "%lu H AGO"
 msgstr "%lu SA ÖNCE"
 
-#: pebble/src/services/clock/service.c:983
+#: pebble/src/services/clock/service.c:1063
 msgid "An hour ago"
 msgstr "Bir saat önce"
 
-#: pebble/src/services/clock/service.c:985
+#: pebble/src/services/clock/service.c:1065
 #, c-format
 msgid "%lu hours ago"
 msgstr "%lu saat önce"
 
-#: pebble/src/services/clock/service.c:995
+#: pebble/src/services/clock/service.c:1075
 #, c-format
 msgid "%lu MIN AGO"
 msgstr "%lu DAK ÖNCE"
 
-#: pebble/src/services/clock/service.c:997
+#: pebble/src/services/clock/service.c:1077
 #, c-format
 msgid "%lu minute ago"
 msgstr "%lu dakika önce"
 
-#: pebble/src/services/clock/service.c:999
+#: pebble/src/services/clock/service.c:1079
 #, c-format
 msgid "%lu minutes ago"
 msgstr "%lu dakika önce"
 
-#: pebble/src/services/clock/service.c:1004
+#: pebble/src/services/clock/service.c:1084
 msgid "NOW"
 msgstr "ŞİMDİ"
 
-#: pebble/src/services/clock/service.c:1013
+#: pebble/src/services/clock/service.c:1093
 #, c-format
 msgid "IN %lu MIN"
 msgstr "%lu DAK İÇİNDE"
 
-#: pebble/src/services/clock/service.c:1015
+#: pebble/src/services/clock/service.c:1095
 #, c-format
 msgid "In %lu minute"
 msgstr "%lu dakika içinde"
 
-#: pebble/src/services/clock/service.c:1017
+#: pebble/src/services/clock/service.c:1097
 #, c-format
 msgid "In %lu minutes"
 msgstr "%lu dakika içinde"
 
-#: pebble/src/services/clock/service.c:1027
+#: pebble/src/services/clock/service.c:1107
 #, c-format
 msgid "IN %lu H"
 msgstr "%lu SA İÇİNDE"
 
-#: pebble/src/services/clock/service.c:1029
+#: pebble/src/services/clock/service.c:1109
 #, c-format
 msgid "In %lu hour"
 msgstr "%lu saat içinde"
 
-#: pebble/src/services/clock/service.c:1031
+#: pebble/src/services/clock/service.c:1111
 #, c-format
 msgid "In %lu hours"
 msgstr "%lu saat içinde"
 
-#: pebble/src/services/clock/service.c:1042
-#: pebble/src/services/clock/service.c:1046
-#: pebble/tests/unit/support/fakes/fake_clock.c:98
+#: pebble/src/services/clock/service.c:1122
+#: pebble/src/services/clock/service.c:1126
+#: pebble/tests/unit/support/fakes/fake_clock.c:103
 #, c-format
 msgid "%m/%d"
 msgstr "%d/%m"
 
-#: pebble/src/services/clock/service.c:1055
+#: pebble/src/services/clock/service.c:1135
 #, c-format
 msgid "%b "
 msgstr "%b "
 
-#: pebble/src/services/clock/service.c:1055
+#: pebble/src/services/clock/service.c:1135
 msgid "%B "
 msgstr "%B "
 
-#: pebble/src/services/clock/service.c:1059
+#: pebble/src/services/clock/service.c:1139
 #, c-format
 msgid "%e"
 msgstr "%e"
 
-#: pebble/src/services/clock/service.c:1110
+#: pebble/src/services/clock/service.c:1190
 msgid "this morning"
 msgstr "bu sabah"
 
-#: pebble/src/services/clock/service.c:1111
+#: pebble/src/services/clock/service.c:1191
 msgid "this afternoon"
 msgstr "bu öğleden sonra"
 
-#: pebble/src/services/clock/service.c:1112
+#: pebble/src/services/clock/service.c:1192
 msgid "this evening"
 msgstr "bu akşam"
 
-#: pebble/src/services/clock/service.c:1113
+#: pebble/src/services/clock/service.c:1193
 msgid "tonight"
 msgstr "bu gece"
 
-#: pebble/src/services/clock/service.c:1114
+#: pebble/src/services/clock/service.c:1194
 msgid "tomorrow morning"
 msgstr "yarın sabah"
 
-#: pebble/src/services/clock/service.c:1115
+#: pebble/src/services/clock/service.c:1195
 msgid "tomorrow afternoon"
 msgstr "yarın öğleden sonra"
 
-#: pebble/src/services/clock/service.c:1116
+#: pebble/src/services/clock/service.c:1196
 msgid "tomorrow evening"
 msgstr "yarın akşam"
 
-#: pebble/src/services/clock/service.c:1117
+#: pebble/src/services/clock/service.c:1197
 msgid "tomorrow night"
 msgstr "yarın gece"
 
-#: pebble/src/services/clock/service.c:1118
-#: pebble/src/services/clock/service.c:1119
+#: pebble/src/services/clock/service.c:1198
+#: pebble/src/services/clock/service.c:1199
 msgid "the day after tomorrow"
 msgstr "yarından sonraki gün"
 
-#: pebble/src/services/clock/service.c:1120
+#: pebble/src/services/clock/service.c:1200
 msgid "the foreseeable future"
 msgstr "yakın gelecekte"
 
@@ -3936,84 +3936,84 @@ msgstr "BAŞLAR: "
 msgid "Broadcaster"
 msgstr "Yayıncı"
 
-#: pebble/src/services/timeline/timeline.c:700
+#: pebble/src/services/timeline/timeline.c:701
 msgid "Can't connect. Relaunch Pebble Time app on phone."
 msgstr "Bağlanamıyor. Telefonunda, Pebble Time uygulamasını yeniden aç."
 
-#: pebble/src/services/timeline/timeline.c:712
+#: pebble/src/services/timeline/timeline.c:713
 msgid "Removed"
 msgstr "Kaldırıldı"
 
-#: pebble/src/services/timeline/timeline.c:722
-#: pebble/src/services/timeline/timeline.c:741
+#: pebble/src/services/timeline/timeline.c:723
+#: pebble/src/services/timeline/timeline.c:742
 msgid "Dismissed"
 msgstr "Kapatıldı"
 
-#: pebble/src/services/timeline/timeline.c:745
+#: pebble/src/services/timeline/timeline.c:746
 msgid "Deleted"
 msgstr "Silindi"
 
-#: pebble/src/services/timeline/timeline.c:772
+#: pebble/src/services/timeline/timeline.c:773
 msgid "Thanks!"
 msgstr "Teşekkürler!"
 
-#: pebble/src/services/timeline/timeline.c:926
+#: pebble/src/services/timeline/timeline.c:927
 msgid "Calendar"
 msgstr "Takvim"
 
-#: pebble/src/services/timeline/timeline.c:934
+#: pebble/src/services/timeline/timeline.c:935
 msgid "Reminders"
 msgstr "Anımsatıcılar"
 
-#: pebble/src/services/timeline/timeline.c:946
+#: pebble/src/services/timeline/timeline.c:947
 msgid "Intercom"
 msgstr "Diyafon"
 
-#: pebble/src/services/timeline/timeline_actions.c:711
+#: pebble/src/services/timeline/timeline_actions.c:713
 msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
 msgstr ""
 
-#: pebble/src/services/timeline/timeline_actions.c:799
+#: pebble/src/services/timeline/timeline_actions.c:802
 msgid "Ok"
 msgstr "Tamam"
 
-#: pebble/src/services/timeline/timeline_actions.c:800
+#: pebble/src/services/timeline/timeline_actions.c:803
 msgid "Yes"
 msgstr "Evet"
 
-#: pebble/src/services/timeline/timeline_actions.c:801
+#: pebble/src/services/timeline/timeline_actions.c:804
 msgid "No"
 msgstr "Hayır"
 
-#: pebble/src/services/timeline/timeline_actions.c:802
+#: pebble/src/services/timeline/timeline_actions.c:805
 msgid "Call me"
 msgstr "Beni ara"
 
-#: pebble/src/services/timeline/timeline_actions.c:803
+#: pebble/src/services/timeline/timeline_actions.c:806
 msgid "Call you later"
 msgstr "Seni sonra arayacağım"
 
-#: pebble/src/services/timeline/timeline_actions.c:922
+#: pebble/src/services/timeline/timeline_actions.c:925
 msgid "Reply with Voice"
 msgstr "Sesle Yanıtla"
 
-#: pebble/src/services/timeline/timeline_actions.c:923
+#: pebble/src/services/timeline/timeline_actions.c:926
 msgid "Voice"
 msgstr "Ses"
 
-#: pebble/src/services/timeline/timeline_actions.c:933
+#: pebble/src/services/timeline/timeline_actions.c:936
 msgid "Canned messages"
 msgstr "Hazır mesajlar"
 
-#: pebble/src/services/timeline/timeline_actions.c:937
+#: pebble/src/services/timeline/timeline_actions.c:940
 msgid "Emoji"
 msgstr "Emoji"
 
-#: pebble/src/services/timeline/timeline_actions.c:1041
+#: pebble/src/services/timeline/timeline_actions.c:1044
 msgid "In 15 minutes"
 msgstr "15 dakika içinde"
 
-#: pebble/src/services/timeline/timeline_actions.c:1045
+#: pebble/src/services/timeline/timeline_actions.c:1048
 msgid "Later today"
 msgstr "Bugün daha sonra"
 

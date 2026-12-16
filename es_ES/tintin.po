@@ -180,37 +180,37 @@ msgid "December"
 msgstr "diciembre"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Sun"
 msgstr "do"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Mon"
 msgstr "lu"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Tue"
 msgstr "ma"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Wed"
 msgstr "mi"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Thu"
 msgstr "ju"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Fri"
 msgstr "vi"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1523
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Sat"
 msgstr "sá"
 
@@ -267,13 +267,13 @@ msgstr "%I:%M:%S %p"
 
 #: pebble/src/applib/pbl_std/timelocal.c:62
 #: pebble/src/apps/system/weather/expanded_view.c:134
-#: pebble/src/ui/date_time_selection_window_private.c:63
+#: pebble/src/ui/date_time_selection_window_private.c:66
 msgid "AM"
 msgstr "AM"
 
 #: pebble/src/applib/pbl_std/timelocal.c:63
 #: pebble/src/apps/system/weather/expanded_view.c:134
-#: pebble/src/ui/date_time_selection_window_private.c:65
+#: pebble/src/ui/date_time_selection_window_private.c:68
 msgid "PM"
 msgstr "PM"
 
@@ -733,7 +733,7 @@ msgstr "¡Deja que te despertemos en tu sueño más ligero para que estés total
 
 #: pebble/src/apps/system/alarms/alarms.c:512
 #: pebble/src/apps/system/settings/vibe_patterns.c:66
-#: pebble/src/services/timeline/timeline.c:938
+#: pebble/src/services/timeline/timeline.c:939
 msgid "Alarms"
 msgstr "Alarmas"
 
@@ -763,12 +763,12 @@ msgid "kcal"
 msgstr "kcal"
 
 #: pebble/src/apps/system/health/activity_detail_card.c:48
-#: pebble/src/services/activity/activity_insights.c:1837
+#: pebble/src/services/activity/activity_insights.c:1878
 msgid "mi"
 msgstr "mi"
 
 #: pebble/src/apps/system/health/activity_detail_card.c:48
-#: pebble/src/services/activity/activity_insights.c:1838
+#: pebble/src/services/activity/activity_insights.c:1879
 msgid "km"
 msgstr "km"
 
@@ -790,8 +790,8 @@ msgstr "TOTAL"
 
 #: pebble/src/apps/system/health/detail_card.c:946
 #: pebble/src/apps/system/weather/weather.c:134
-#: pebble/src/services/clock/service.c:621
-#: pebble/src/services/clock/service.c:824
+#: pebble/src/services/clock/service.c:693
+#: pebble/src/services/clock/service.c:904
 msgid "Today"
 msgstr "Hoy"
 
@@ -809,7 +809,7 @@ msgstr "Health necesita que la hora esté sincronizada. Conecta tu teléfono."
 
 #: pebble/src/apps/system/health/health.c:186
 #: pebble/src/apps/system/settings/health.c:303
-#: pebble/src/services/timeline/timeline.c:942
+#: pebble/src/services/timeline/timeline.c:943
 msgid "Health"
 msgstr "Health"
 
@@ -832,17 +832,17 @@ msgid "%d–%d BPM"
 msgstr "%d–%d PPM"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:91
-#: pebble/src/services/activity/activity_insights.c:1943
+#: pebble/src/services/activity/activity_insights.c:1984
 msgid "Fat Burn"
 msgstr "Quema calorías"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:94
-#: pebble/src/services/activity/activity_insights.c:1950
+#: pebble/src/services/activity/activity_insights.c:1991
 msgid "Endurance"
 msgstr "Resistencia"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:97
-#: pebble/src/services/activity/activity_insights.c:1957
+#: pebble/src/services/activity/activity_insights.c:1998
 msgid "Performance"
 msgstr "Rendimiento"
 
@@ -977,7 +977,7 @@ msgstr "Sin notificaciones"
 #: pebble/src/apps/system/settings/quiet_time.c:542
 #: pebble/src/apps/system/settings/quiet_time.c:627
 #: pebble/src/apps/system/settings/vibe_patterns.c:62
-#: pebble/src/services/timeline/timeline.c:922
+#: pebble/src/services/timeline/timeline.c:923
 msgid "Notifications"
 msgstr "Notificaciones"
 
@@ -990,26 +990,26 @@ msgstr "Borrar historial de notificaciones"
 msgid "Nothing"
 msgstr "Nada"
 
-#: pebble/src/apps/system/reminders/reminder.c:59
+#: pebble/src/apps/system/reminders/reminder.c:60
 msgid "Completed"
 msgstr "Completado"
 
-#: pebble/src/apps/system/reminders/reminder.c:63
+#: pebble/src/apps/system/reminders/reminder.c:64
 msgid "Postpone"
 msgstr "Posponer"
 
-#: pebble/src/apps/system/reminders/reminder.c:67
-#: pebble/src/services/activity/activity_insights.c:470
-#: pebble/src/services/timeline/timeline.c:659
+#: pebble/src/apps/system/reminders/reminder.c:68
+#: pebble/src/services/activity/activity_insights.c:515
+#: pebble/src/services/timeline/timeline.c:660
 msgid "Remove"
 msgstr "Eliminar"
 
-#: pebble/src/apps/system/reminders/reminder.c:117
+#: pebble/src/apps/system/reminders/reminder.c:118
 msgid "Added"
 msgstr "Añadido"
 
 #. / Banner title of reminders
-#: pebble/src/apps/system/reminders/reminder.c:296
+#: pebble/src/apps/system/reminders/reminder.c:298
 #: pebble/src/services/timeline/notification_layout.c:1033
 msgid "Reminder"
 msgstr "Recordatorio"
@@ -2374,8 +2374,8 @@ msgid "Clear"
 msgstr "Borrar todas"
 
 #: pebble/src/apps/system/weather/weather.c:136
-#: pebble/src/services/clock/service.c:828
-#: pebble/src/services/timeline/timeline_actions.c:1049
+#: pebble/src/services/clock/service.c:908
+#: pebble/src/services/timeline/timeline_actions.c:1052
 msgid "Tomorrow"
 msgstr "Mañana"
 
@@ -2384,7 +2384,7 @@ msgid "No location information available. To see weather, add locations in your 
 msgstr "No existen ubicaciones. Para ver el tiempo, añade ubicaciones en tu app móvil Pebble."
 
 #: pebble/src/apps/system/weather/weather.c:832
-#: pebble/src/services/timeline/timeline.c:930
+#: pebble/src/services/timeline/timeline.c:931
 msgid "Weather"
 msgstr "Tiempo"
 
@@ -2822,7 +2822,7 @@ msgid "Still sweating? Your workout is active and will be ended soon. Open the w
 msgstr "¿Sigues sudando? Tu entrenamiento sigue activo y finalizará pronto. Abre el entrenamiento para mantenerlo en marcha."
 
 #: pebble/src/apps/system/workout/utils.c:32
-#: pebble/src/services/activity/activity_insights.c:1282
+#: pebble/src/services/activity/activity_insights.c:1324
 #: pebble/src/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "Descartar"
@@ -2838,19 +2838,19 @@ msgstr "Ejercicio libre"
 #. / Workout Label
 #: pebble/src/apps/system/workout/utils.c:95
 #: pebble/src/apps/system/workout/workout.c:278
-#: pebble/src/services/activity/activity_insights.c:1861
+#: pebble/src/services/activity/activity_insights.c:1902
 msgid "Workout"
 msgstr "Entrenamiento"
 
 #. / Walk Label
 #: pebble/src/apps/system/workout/utils.c:98
-#: pebble/src/services/activity/activity_insights.c:1859
+#: pebble/src/services/activity/activity_insights.c:1900
 msgid "Walk"
 msgstr "Paseo"
 
 #. / Run Label
 #: pebble/src/apps/system/workout/utils.c:101
-#: pebble/src/services/activity/activity_insights.c:1857
+#: pebble/src/services/activity/activity_insights.c:1898
 msgid "Run"
 msgstr "Carrera"
 
@@ -2920,15 +2920,15 @@ msgstr "%d.%03d"
 #: pebble/src/apps/watch/kickstart/kickstart.c:483
 #: pebble/src/services/activity/health_util.c:93
 #: pebble/src/services/activity/health_util.c:110
-#: pebble/src/services/clock/service.c:1050
-#: pebble/tests/unit/support/fakes/fake_clock.c:102
+#: pebble/src/services/clock/service.c:1130
+#: pebble/tests/unit/support/fakes/fake_clock.c:107
 #, c-format
 msgid "%d"
 msgstr "%d"
 
 #: pebble/src/apps/watch/tictoc/bw/tictoc_bw.c:79
-#: pebble/src/services/clock/service.c:927
-#: pebble/src/services/clock/service.c:935
+#: pebble/src/services/clock/service.c:1007
+#: pebble/src/services/clock/service.c:1015
 msgid "%B %e"
 msgstr "%e %B"
 
@@ -2978,44 +2978,44 @@ msgstr "Pospuesta"
 msgid "Muted"
 msgstr "Silenciada"
 
-#: pebble/src/popups/notifications/notification_window.c:1188
+#: pebble/src/popups/notifications/notification_window.c:1187
 msgid "Snooze"
 msgstr "Posponer"
 
-#: pebble/src/popups/notifications/notification_window.c:1206
+#: pebble/src/popups/notifications/notification_window.c:1205
 #, c-format
 msgid "Mute %s"
 msgstr "Silenciar %s"
 
-#: pebble/src/popups/notifications/notification_window.c:1224
+#: pebble/src/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
 msgstr "Silenciar 1 hora"
 
-#: pebble/src/popups/notifications/notification_window.c:1227
+#: pebble/src/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
 msgstr "Silenciar hoy"
 
-#: pebble/src/popups/notifications/notification_window.c:1230
+#: pebble/src/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
 msgstr "Silenciar siempre"
 
-#: pebble/src/popups/notifications/notification_window.c:1233
+#: pebble/src/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
 msgstr "Silenciar findes"
 
-#: pebble/src/popups/notifications/notification_window.c:1236
+#: pebble/src/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
 msgstr "Silenciar laborables"
 
-#: pebble/src/popups/notifications/notification_window.c:1244
+#: pebble/src/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
 msgstr "Descartar todas"
 
-#: pebble/src/popups/notifications/notification_window.c:1250
+#: pebble/src/popups/notifications/notification_window.c:1249
 msgid "End Quiet Time"
 msgstr "Finalizar modo discreto"
 
-#: pebble/src/popups/notifications/notification_window.c:1251
+#: pebble/src/popups/notifications/notification_window.c:1250
 msgid "Start Quiet Time"
 msgstr "Empezar modo discreto"
 
@@ -3061,547 +3061,547 @@ msgstr "Esta aplicación requiere un hardware del que este reloj no dispone."
 msgid "This app uses RockyJS which is no longer supported."
 msgstr "Esta app usa RockyJS, que ya no es compatible."
 
-#: pebble/src/services/activity/activity_insights.c:196
+#: pebble/src/services/activity/activity_insights.c:177
 msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
 msgstr "¿Cómo estás? ¿Crees que estás más atento, de mejor ánimo o con más energía? ¡Has dormido como un bebe esta semana! ¡Sigue así!"
 
-#: pebble/src/services/activity/activity_insights.c:198
+#: pebble/src/services/activity/activity_insights.c:179
 msgid "I feel fabulous!"
 msgstr "¡Me siento genial!"
 
-#: pebble/src/services/activity/activity_insights.c:199
+#: pebble/src/services/activity/activity_insights.c:180
 msgid "About average"
 msgstr "Más o menos igual"
 
-#: pebble/src/services/activity/activity_insights.c:200
+#: pebble/src/services/activity/activity_insights.c:181
 msgid "I'm still tired"
 msgstr "Sigo cansado"
 
-#: pebble/src/services/activity/activity_insights.c:201
-#: pebble/src/services/activity/activity_insights.c:219
+#: pebble/src/services/activity/activity_insights.c:182
+#: pebble/src/services/activity/activity_insights.c:200
 msgid "Awesome!"
 msgstr "¡Genial!"
 
-#: pebble/src/services/activity/activity_insights.c:202
-#: pebble/src/services/activity/activity_insights.c:220
+#: pebble/src/services/activity/activity_insights.c:183
+#: pebble/src/services/activity/activity_insights.c:201
 msgid "Keep it up!"
 msgstr "¡Sigue así!"
 
-#: pebble/src/services/activity/activity_insights.c:203
-#: pebble/src/services/activity/activity_insights.c:221
+#: pebble/src/services/activity/activity_insights.c:184
+#: pebble/src/services/activity/activity_insights.c:202
 msgid "We'll get there!"
 msgstr "¡Lo conseguiremos!"
 
-#: pebble/src/services/activity/activity_insights.c:214
+#: pebble/src/services/activity/activity_insights.c:195
 msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
 msgstr "¡Felicidades!, ¡tienes un día muy activo! Ser activo te hace estar más atento y creativo. ¿Cómo te sientes?"
 
-#: pebble/src/services/activity/activity_insights.c:216
-#: pebble/src/services/activity/activity_insights.c:999
+#: pebble/src/services/activity/activity_insights.c:197
+#: pebble/src/services/activity/activity_insights.c:1043
 msgid "I feel great!"
 msgstr "¡Genial!"
 
-#: pebble/src/services/activity/activity_insights.c:217
+#: pebble/src/services/activity/activity_insights.c:198
 msgid "About the same"
 msgstr "Más o menos igual"
 
-#: pebble/src/services/activity/activity_insights.c:218
+#: pebble/src/services/activity/activity_insights.c:199
 msgid "Not feeling it"
 msgstr "No del todo bien"
 
-#: pebble/src/services/activity/activity_insights.c:248
+#: pebble/src/services/activity/activity_insights.c:229
 msgid "Activity Summary"
 msgstr "Resumen actividad"
 
-#: pebble/src/services/activity/activity_insights.c:257
+#: pebble/src/services/activity/activity_insights.c:238
 msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
 msgstr "¿Te sientes con más energía, enfocado o optimista? ¡Ser activo ayuda!"
 
-#: pebble/src/services/activity/activity_insights.c:258
+#: pebble/src/services/activity/activity_insights.c:239
 msgid "GREAT DAY TODAY"
 msgstr "HOY ES UN GRAN DÍA"
 
-#: pebble/src/services/activity/activity_insights.c:262
+#: pebble/src/services/activity/activity_insights.c:243
 msgid "You're being consistent and that's important, keep at it!"
 msgstr "Estás siendo constante y eso es lo importante, ¡sigue igual!"
 
-#: pebble/src/services/activity/activity_insights.c:263
+#: pebble/src/services/activity/activity_insights.c:244
 msgid "CONSISTENT!"
 msgstr "¡CONSTANTE!"
 
-#: pebble/src/services/activity/activity_insights.c:267
-#: pebble/src/services/activity/activity_insights.c:272
+#: pebble/src/services/activity/activity_insights.c:248
+#: pebble/src/services/activity/activity_insights.c:253
 msgid "Resting is fine, but try to recover and step it up tomorrow!"
 msgstr "Descansar es importante, pero ¡intenta esforzarte y mejorar mañana!"
 
-#: pebble/src/services/activity/activity_insights.c:268
-#: pebble/src/services/activity/activity_insights.c:273
+#: pebble/src/services/activity/activity_insights.c:249
+#: pebble/src/services/activity/activity_insights.c:254
 msgid "NOT VERY ACTIVE"
 msgstr "NO MUY ACTIVO"
 
-#: pebble/src/services/activity/activity_insights.c:281
+#: pebble/src/services/activity/activity_insights.c:262
 msgid "Sleep Summary"
 msgstr "Resumen sueño"
 
-#: pebble/src/services/activity/activity_insights.c:290
+#: pebble/src/services/activity/activity_insights.c:271
 msgid "You had a good night! Feel the energy 😃"
 msgstr "¡Una noche genial! Siente la energía 😃"
 
-#: pebble/src/services/activity/activity_insights.c:294
+#: pebble/src/services/activity/activity_insights.c:275
 msgid "It's great that you're keeping a consistent sleep routine!"
 msgstr "¡Es genial que mantengas patrones consistentes de sueño!"
 
-#: pebble/src/services/activity/activity_insights.c:298
-#: pebble/src/services/activity/activity_insights.c:302
+#: pebble/src/services/activity/activity_insights.c:279
+#: pebble/src/services/activity/activity_insights.c:283
 msgid "A good night's sleep goes a long way! Try to get more hours tonight."
 msgstr "¡Una buena noche de sueño puede ayudarte! Intenta dormir más horas esta noche."
 
-#: pebble/src/services/activity/activity_insights.c:452
+#: pebble/src/services/activity/activity_insights.c:497
 msgid "Open App"
 msgstr "Abrir app"
 
-#: pebble/src/services/activity/activity_insights.c:558
-#: pebble/src/services/activity/activity_insights.c:564
+#: pebble/src/services/activity/activity_insights.c:603
+#: pebble/src/services/activity/activity_insights.c:609
 msgid "BELOW AVG"
 msgstr "INFERIOR MEDIA"
 
-#: pebble/src/services/activity/activity_insights.c:558
-#: pebble/src/services/activity/activity_insights.c:564
+#: pebble/src/services/activity/activity_insights.c:603
+#: pebble/src/services/activity/activity_insights.c:609
 msgid "Below avg"
 msgstr "Inferior media"
 
-#: pebble/src/services/activity/activity_insights.c:570
+#: pebble/src/services/activity/activity_insights.c:615
 msgid "ON AVG"
 msgstr "EN LA MEDIA"
 
-#: pebble/src/services/activity/activity_insights.c:570
+#: pebble/src/services/activity/activity_insights.c:615
 msgid "On avg"
 msgstr "En la media"
 
-#: pebble/src/services/activity/activity_insights.c:575
+#: pebble/src/services/activity/activity_insights.c:620
 msgid "ABOVE AVG"
 msgstr "SUPERIOR MEDIA"
 
-#: pebble/src/services/activity/activity_insights.c:575
+#: pebble/src/services/activity/activity_insights.c:620
 msgid "Above avg"
 msgstr "Superior media"
 
-#: pebble/src/services/activity/activity_insights.c:856
+#: pebble/src/services/activity/activity_insights.c:900
 msgid "%H:%M"
 msgstr "%H:%M"
 
-#: pebble/src/services/activity/activity_insights.c:857
+#: pebble/src/services/activity/activity_insights.c:901
 msgid "%l:%M%p"
 msgstr "%I:%M%p"
 
-#: pebble/src/services/activity/activity_insights.c:881
+#: pebble/src/services/activity/activity_insights.c:925
 #, c-format
 msgid "%uH %uM Sleep"
 msgstr "%uH %uM sueño"
 
-#: pebble/src/services/activity/activity_insights.c:912
+#: pebble/src/services/activity/activity_insights.c:956
 msgid "New day, new you! An early night gets you back on track 💪"
 msgstr "¡Nuevo día, nueva versión de ti! Acostarse temprano te ayuda a retomar el buen camino 💪"
 
-#: pebble/src/services/activity/activity_insights.c:913
+#: pebble/src/services/activity/activity_insights.c:957
 msgid "Short night! Try going to bed a little earlier tonight."
 msgstr "¡Noche corta! Intenta acostarte un poco más temprano esta noche."
 
-#: pebble/src/services/activity/activity_insights.c:917
+#: pebble/src/services/activity/activity_insights.c:961
 msgid "So close! A few more zzz's tonight and you're golden 😃"
 msgstr "¡Ya casi! Unas cuantas horas más de sueño esta noche y listo, ¡quedarás como nuevo! 😃"
 
-#: pebble/src/services/activity/activity_insights.c:918
+#: pebble/src/services/activity/activity_insights.c:962
 msgid "Almost there! A little more sleep tonight would help."
 msgstr "¡Ya casi estamos! Dormir un poco más esta noche ayudaría."
 
-#: pebble/src/services/activity/activity_insights.c:924
+#: pebble/src/services/activity/activity_insights.c:968
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
 msgstr "¡Un sueño reparador! Es ideal para recuperar horas de descanso; mantén una rutina constante."
 
-#: pebble/src/services/activity/activity_insights.c:926
+#: pebble/src/services/activity/activity_insights.c:970
 msgid "A long night! Great for catching up; a steady routine helps most."
 msgstr "¡Una noche larga! Viene muy bien para ponerse al día; una rutina constante suele ser de gran ayuda."
 
-#: pebble/src/services/activity/activity_insights.c:959
+#: pebble/src/services/activity/activity_insights.c:1003
 msgid "Nap Time"
 msgstr "Duración siesta"
 
-#: pebble/src/services/activity/activity_insights.c:968
+#: pebble/src/services/activity/activity_insights.c:1012
 #, c-format
 msgid "%s of sleep"
 msgstr "%s de sueño"
 
-#: pebble/src/services/activity/activity_insights.c:974
+#: pebble/src/services/activity/activity_insights.c:1018
 msgid "YOU NAPPED"
 msgstr "SIESTA"
 
-#: pebble/src/services/activity/activity_insights.c:974
+#: pebble/src/services/activity/activity_insights.c:1018
 msgid "Of napping"
 msgstr "de siesta"
 
-#: pebble/src/services/activity/activity_insights.c:982
+#: pebble/src/services/activity/activity_insights.c:1026
 #, c-format
 msgid "%s - %s"
 msgstr "%s - %s"
 
-#: pebble/src/services/activity/activity_insights.c:1003
+#: pebble/src/services/activity/activity_insights.c:1047
 msgid "I need more"
 msgstr "Necesito más"
 
-#: pebble/src/services/activity/activity_insights.c:1033
+#: pebble/src/services/activity/activity_insights.c:1077
 #, c-format
 msgid "Aren't naps great? You knocked out for %dH %dM!"
 msgstr "¿No son geniales las siestas? ¡Te has pegado una de %02d:%02d!"
 
-#: pebble/src/services/activity/activity_insights.c:1049
+#: pebble/src/services/activity/activity_insights.c:1093
 msgid "I didn't nap!?"
 msgstr "¿¡Qué siesta!?"
 
-#: pebble/src/services/activity/activity_insights.c:1290
+#: pebble/src/services/activity/activity_insights.c:1332
 msgid "Open Pin"
 msgstr "Abrir evento"
 
-#: pebble/src/services/activity/activity_insights.c:1376
+#: pebble/src/services/activity/activity_insights.c:1418
 #, c-format
 msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
 msgstr "¡Genial! Hoy has dado %d pasos, que es %d%% más que los que típicamente das. ¡Hazlo otra vez mañana y estarás en la cima del mundo!"
 
-#: pebble/src/services/activity/activity_insights.c:1379
+#: pebble/src/services/activity/activity_insights.c:1421
 #, c-format
 msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
 msgstr "¡Fenomenal! Hoy has dado %d pasos, que es %d%% más que los que típicamente das. Destroza el record mañana."
 
-#: pebble/src/services/activity/activity_insights.c:1381
+#: pebble/src/services/activity/activity_insights.c:1423
 #, c-format
 msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
 msgstr "¡Campeón 👏! Has dado %d pasos hoy, que es %d%% más que los que típicamente das. ¡Nadie te puede parar!"
 
-#: pebble/src/services/activity/activity_insights.c:1383
+#: pebble/src/services/activity/activity_insights.c:1425
 #, c-format
 msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
 msgstr "¡Casi no te podemos seguir! Has dado %d pasos hoy que es %d%% más que los que típicamente das. Estás que no paras 😤."
 
-#: pebble/src/services/activity/activity_insights.c:1386
+#: pebble/src/services/activity/activity_insights.c:1428
 #, c-format
 msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
 msgstr "Has dado %d pasos hoy, que es %d%% más que los que típicamente das. Te has superado a ti mismo. Nos quitamos el sombrero."
 
-#: pebble/src/services/activity/activity_insights.c:1395
+#: pebble/src/services/activity/activity_insights.c:1437
 #, c-format
 msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
 msgstr "Hoy has dado %d pasos. ¡Sigue así! Ser activo es la clave para sentirte mucho mejor. Intenta superar tu media mañana."
 
-#: pebble/src/services/activity/activity_insights.c:1398
+#: pebble/src/services/activity/activity_insights.c:1440
 #, c-format
 msgid "Good job! You walked %d steps today–do it again tomorrow."
 msgstr "¡Buen trabajo! Hoy has dado %d pasos. Sigue así mañana."
 
-#: pebble/src/services/activity/activity_insights.c:1399
+#: pebble/src/services/activity/activity_insights.c:1441
 #, c-format
 msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
 msgstr "A alguien le gusta moverse 👊 Has dado %d pasos hoy. ¡Sigue así!"
 
-#: pebble/src/services/activity/activity_insights.c:1402
+#: pebble/src/services/activity/activity_insights.c:1444
 #, c-format
 msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
 msgstr "Si tu te sigues moviendo, ¡nosotros seguimos contando! Has dado %d pasos hoy. No detengas esos preciosos pies."
 
-#: pebble/src/services/activity/activity_insights.c:1411
+#: pebble/src/services/activity/activity_insights.c:1453
 #, c-format
 msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
 msgstr "Hoy has dado %d pasos que es %d%% menos que los que típicamente das. Intenta ser más activo mañana, ¡tu puedes hacerlo!"
 
-#: pebble/src/services/activity/activity_insights.c:1414
+#: pebble/src/services/activity/activity_insights.c:1456
 #, c-format
 msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
 msgstr "Has dado %d pasos, que es %d%% por debajo de los que típicamente das. Ser activo te ayuda a sentirte mejor. Intenta recuperar tu ritmo mañana."
 
-#: pebble/src/services/activity/activity_insights.c:1416
+#: pebble/src/services/activity/activity_insights.c:1458
 #, c-format
 msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
 msgstr "Has dado %d pasos, que es %d%% por debajo de los que típicamente das. Pero no te preocupes, mañana está a la vuelta de la esquina 😀"
 
-#: pebble/src/services/activity/activity_insights.c:1418
+#: pebble/src/services/activity/activity_insights.c:1460
 #, c-format
 msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
 msgstr "Has dado %d pasos, que es %d%% por debajo de los que típicamente das. Pero no te preocupes, lo petarás mañana 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1425
+#: pebble/src/services/activity/activity_insights.c:1467
 #, c-format
 msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
 msgstr "Has dado %d pasos hoy. No te preocupes, puedes encarrilar tus planes en poco tiempo 😃"
 
-#: pebble/src/services/activity/activity_insights.c:1427
+#: pebble/src/services/activity/activity_insights.c:1469
 #, c-format
 msgid "You walked %d steps today. Good news is the sky's the limit!"
 msgstr "Has dado %d pasos hoy. La buena noticia es que no hay límites a lo que puedes hacer."
 
-#: pebble/src/services/activity/activity_insights.c:1428
+#: pebble/src/services/activity/activity_insights.c:1470
 #, c-format
 msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
 msgstr "Has dado %d pasos hoy. Intenta dar más pasos mañana. ¡Demuestra de lo que estás hecho!"
 
 #. / Sleep notification on wake up, slept under 6 hours
-#: pebble/src/services/activity/activity_insights.c:1479
+#: pebble/src/services/activity/activity_insights.c:1521
 #, c-format
 msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
 msgstr "¿Noche corta? Has dormido %dH %dM. La mayoría de los adultos necesitan al menos 7 horas; intenta acostarte más temprano esta noche."
 
-#: pebble/src/services/activity/activity_insights.c:1481
+#: pebble/src/services/activity/activity_insights.c:1523
 #, c-format
 msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
 msgstr "Dormiste %dH %dM. El sueño impulsa todo lo que haces; ¡intentemos dormir más esta noche! 😉"
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
-#: pebble/src/services/activity/activity_insights.c:1489
+#: pebble/src/services/activity/activity_insights.c:1531
 #, c-format
 msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr "Dormiste %dH %dM. ¡Ya casi lo logras! Un poco más esta noche marcará una gran diferencia."
 
-#: pebble/src/services/activity/activity_insights.c:1491
+#: pebble/src/services/activity/activity_insights.c:1533
 #, fuzzy, c-format
 #| msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
 msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
 msgstr "¡Buenos días! Has dormido %02d:%02d. La consistencia es la clave. Sigue así 😃."
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
-#: pebble/src/services/activity/activity_insights.c:1499
+#: pebble/src/services/activity/activity_insights.c:1541
 #, c-format
 msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
 msgstr "Dormiste %dH %dM. Una noche larga puede ayudarte a recuperar el sueño tras noches más breves; lo que realmente importa es mantener una rutina constante."
 
-#: pebble/src/services/activity/activity_insights.c:1501
+#: pebble/src/services/activity/activity_insights.c:1543
 #, c-format
 msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr "¿Has descansado bien? Has dormido %dH %dM. Dormir más ayuda a recuperarse, pero la mayoría de los adultos obtienen mejores resultados con entre 7 y 9 horas de sueño."
 
-#: pebble/src/services/activity/activity_insights.c:1510
+#: pebble/src/services/activity/activity_insights.c:1552
 #, c-format
 msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
 msgstr "Dormiste %dH %dM. ¡Ha sido una noche larga! Es excelente para recuperarse, pero mantener un horario regular para acostarte y despertarte te ayudará a sentirte lo mejor posible."
 
-#: pebble/src/services/activity/activity_insights.c:1513
+#: pebble/src/services/activity/activity_insights.c:1555
 #, c-format
 msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
 msgstr "Dormiste %dH %dM, más de lo que necesitan la mayoría de los adultos. Recuperar el sueño de vez en cuando está bien; intenta mantener una rutina constante."
 
 #. / Playful sleep notification on wake up, slept under 6 hours
-#: pebble/src/services/activity/activity_insights.c:1522
+#: pebble/src/services/activity/activity_insights.c:1564
 #, c-format
 msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
 msgstr "¡Nuevo día, nueva versión de ti! Dormiste %dH %dM. Esta noche tienes una nueva oportunidad para alcanzar más de 7 horas; ¡a por ello! 💪"
 
-#: pebble/src/services/activity/activity_insights.c:1524
+#: pebble/src/services/activity/activity_insights.c:1566
 #, c-format
 msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
 msgstr "¡Buenos días! Has dormido %dH %dM. La mayoría de los adultos necesitan al menos 7 horas; acuéstate temprano esta noche y serás imparable 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
-#: pebble/src/services/activity/activity_insights.c:1532
+#: pebble/src/services/activity/activity_insights.c:1574
 #, c-format
 msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
 msgstr "¡Casi a tope de energía! Has dormido %dH %dM. ¡Intenta descansar un poco más esta noche! 😴"
 
-#: pebble/src/services/activity/activity_insights.c:1534
+#: pebble/src/services/activity/activity_insights.c:1576
 #, c-format
 msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
 msgstr "¡Casi lo logras! Dormiste %dH %dM. ¡Intenta dormir un poquito más esta noche y estarás perfecto! 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
-#: pebble/src/services/activity/activity_insights.c:1542
+#: pebble/src/services/activity/activity_insights.c:1584
 #, fuzzy, c-format
 #| msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
 msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
 msgstr "¡Menudos ronquidos! Has dormido %02d:%02d que es %d%% más de lo que típicamente duermes. ¡Sigue así!"
 
-#: pebble/src/services/activity/activity_insights.c:1544
+#: pebble/src/services/activity/activity_insights.c:1586
 #, fuzzy, c-format
 #| msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your average. That's gotta feel good!"
 msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr "Vaya nochecita. Has dormido %02d:%02d, %d%% por encima de tu media. ¡Eso tiene que sentar genial!"
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
-#: pebble/src/services/activity/activity_insights.c:1552
+#: pebble/src/services/activity/activity_insights.c:1594
 #, c-format
 msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
 msgstr "¡Vaya, qué siesta épica! Has dormido %dH %dM. Recuperar el sueño está bien; mantener un horario regular para acostarte y levantarte te ayuda a rendir al máximo."
 
-#: pebble/src/services/activity/activity_insights.c:1554
+#: pebble/src/services/activity/activity_insights.c:1596
 #, fuzzy, c-format
 #| msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
 msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
 msgstr "¡Has tenido que contar un montón de ovejitas! Has dormido %02d:%02d, que es %d%% por encima de lo que típicamente duermes. ¡Brrrrrrrrrrrrr!"
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1565
+#: pebble/src/services/activity/activity_insights.c:1607
 #, c-format
 msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
 msgstr "¿Fresco? Has dormido %02d:%02d que es %d%% más que lo que típicamente duermes. Empieza el día con energía 😃."
 
-#: pebble/src/services/activity/activity_insights.c:1568
+#: pebble/src/services/activity/activity_insights.c:1610
 #, c-format
 msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
 msgstr "¡Menudos ronquidos! Has dormido %02d:%02d que es %d%% más de lo que típicamente duermes. ¡Sigue así!"
 
-#: pebble/src/services/activity/activity_insights.c:1571
+#: pebble/src/services/activity/activity_insights.c:1613
 #, c-format
 msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
 msgstr "¡Levante y empieza el día con energía! Has dormido %02d:%02d, o %d%% por encima de lo que típicamente duermes. Repítelo esta noche, Morfeo."
 
-#: pebble/src/services/activity/activity_insights.c:1574
+#: pebble/src/services/activity/activity_insights.c:1616
 #, c-format
 msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
 msgstr "Vaya nochecita. Has dormido %02d:%02d, %d%% por encima de lo que típicamente duermes. ¡Eso tiene que sentar genial!"
 
-#: pebble/src/services/activity/activity_insights.c:1577
+#: pebble/src/services/activity/activity_insights.c:1619
 #, c-format
 msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
 msgstr "¡Has tenido que contar un montón de ovejitas! Has dormido %02d:%02d, que es %d%% por encima de lo que típicamente duermes. ¡Brrrrrrrrrrrrr!"
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1587
+#: pebble/src/services/activity/activity_insights.c:1629
 #, c-format
 msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
 msgstr "Buenos días. Has dormido %02d:%02d. Un buen día empieza con una buena noche… como esta 😉 ¡Sigue así!"
 
-#: pebble/src/services/activity/activity_insights.c:1590
+#: pebble/src/services/activity/activity_insights.c:1632
 #, c-format
 msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
 msgstr "¡Buenos días! Has dormido %02d:%02d. La consistencia es la clave. Sigue así 😃."
 
-#: pebble/src/services/activity/activity_insights.c:1593
+#: pebble/src/services/activity/activity_insights.c:1635
 #, c-format
 msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
 msgstr "¡Te sientan genial esos ojos cerrados! Has dormido durante %02d:%02d. Conviertelo en tu ritual nocturno. Te lo mereces."
 
-#: pebble/src/services/activity/activity_insights.c:1595
+#: pebble/src/services/activity/activity_insights.c:1637
 #, c-format
 msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
 msgstr "¿Te ha sentado bien? Has dormido %02d:%02d. Nada puede pararte hoy 👊"
 
 #. / Sleep notification on wake up, slept below their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1604
+#: pebble/src/services/activity/activity_insights.c:1646
 #, c-format
 msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
 msgstr "¡Soñolientas mañanas!. Has dormido %02d:%02d, que es %d%% por debajo de lo que típicamente duermes. ¡Intenta dormir más esta noche!"
 
-#: pebble/src/services/activity/activity_insights.c:1607
+#: pebble/src/services/activity/activity_insights.c:1649
 #, c-format
 msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
 msgstr "¿Groggy? Has dormido %02d:%02d que es %d%% por debajo de lo que típicamente duermes. Dormir es importante para todo lo que haces, ¡intenta cerrar los ojos más esta noche!"
 
-#: pebble/src/services/activity/activity_insights.c:1610
+#: pebble/src/services/activity/activity_insights.c:1652
 #, c-format
 msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
 msgstr "¡Es un nuevo día! Has dormido %02d:%02d, que es %d%% por debajo de lo que típicamente duermes. No es tu mejor marca, pero siempre se puede mejorar esta noche."
 
-#: pebble/src/services/activity/activity_insights.c:1613
+#: pebble/src/services/activity/activity_insights.c:1655
 #, c-format
 msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
 msgstr "¡Buenoooos días! Has dormido %02d:%02d, que es %d%% por debajo de lo que típicamente duermes. Termina el día rápido hoy y vuélvete a la cama 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1620
+#: pebble/src/services/activity/activity_insights.c:1662
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
 msgstr "Has dormido %02d:%02d, %d%% por debajo de lo que típicamente duermes. Dormir es esencial para todas tus grandes ideas. ¿Qué te parece dormir un poco más hoy?"
 
-#: pebble/src/services/activity/activity_insights.c:1622
+#: pebble/src/services/activity/activity_insights.c:1664
 #, c-format
 msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
 msgstr "Sólo has dormido %02d:%02d, o %d%% por debajo de lo que típicamente duermes. Eres una persona ocupada, pero intenta dormir un poco más esta noche. Confiamos en ti 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1624
+#: pebble/src/services/activity/activity_insights.c:1666
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
 msgstr "Sólo has dormido %02d:%02d, o %d%% por debajo de lo que típicamente duermes. Estas cosas pasan. Inténtalo de nuevo esta noche."
 
-#: pebble/src/services/activity/activity_insights.c:1711
+#: pebble/src/services/activity/activity_insights.c:1753
 #, c-format
 msgid "%u Steps"
 msgstr "%u pasos"
 
-#: pebble/src/services/activity/activity_insights.c:1790
+#: pebble/src/services/activity/activity_insights.c:1831
 msgid "Didn’t that walk feel good?"
 msgstr "¿A qué te ha sentado bien ese paseo?"
 
-#: pebble/src/services/activity/activity_insights.c:1791
+#: pebble/src/services/activity/activity_insights.c:1832
 msgid "Way to keep it active!"
 msgstr "¡Así es como se mantiene uno/a activo/a!"
 
-#: pebble/src/services/activity/activity_insights.c:1792
+#: pebble/src/services/activity/activity_insights.c:1833
 msgid "You got the moves!"
 msgstr "¡Vaya cuerpazo!"
 
-#: pebble/src/services/activity/activity_insights.c:1793
+#: pebble/src/services/activity/activity_insights.c:1834
 msgid "Gettin' your step on?"
 msgstr "¿Intentando romper tu record de pasos?"
 
-#: pebble/src/services/activity/activity_insights.c:1803
+#: pebble/src/services/activity/activity_insights.c:1844
 msgid "Feelin' hot? Cause you're on 🔥"
 msgstr "¿A dónde vas? ¡Porque estás a tope 😎!"
 
-#: pebble/src/services/activity/activity_insights.c:1804
+#: pebble/src/services/activity/activity_insights.c:1845
 msgid "Hey lightning bolt, way to go!"
 msgstr "¡Vaya relampago! ¡Así se hace!"
 
-#: pebble/src/services/activity/activity_insights.c:1805
+#: pebble/src/services/activity/activity_insights.c:1846
 msgid "You're a machine!"
 msgstr "¡Eres un máquina!"
 
-#: pebble/src/services/activity/activity_insights.c:1806
+#: pebble/src/services/activity/activity_insights.c:1847
 msgid "Hey speedster, we can barely keep up!"
 msgstr "¡Pedazo bólido! ¡Casi no te podemos seguir!"
 
-#: pebble/src/services/activity/activity_insights.c:1807
+#: pebble/src/services/activity/activity_insights.c:1848
 msgid "Way to show us what you're made of 👊"
 msgstr "Así les demuestras de lo que estás hecho 👊"
 
-#: pebble/src/services/activity/activity_insights.c:1817
+#: pebble/src/services/activity/activity_insights.c:1858
 msgid "Workin' up a sweat?"
 msgstr "¿Sudando la camiseta?"
 
-#: pebble/src/services/activity/activity_insights.c:1818
+#: pebble/src/services/activity/activity_insights.c:1859
 msgid "Well done 💪"
 msgstr "Así se hace 💪"
 
-#: pebble/src/services/activity/activity_insights.c:1819
+#: pebble/src/services/activity/activity_insights.c:1860
 msgid "Endorphin rush?"
 msgstr "¿Subidón de endorfinas?"
 
-#: pebble/src/services/activity/activity_insights.c:1820
+#: pebble/src/services/activity/activity_insights.c:1861
 msgid "Can't stop, won't stop 👊"
 msgstr "No puedes parar. No vas a parar. 👊"
 
-#: pebble/src/services/activity/activity_insights.c:1821
+#: pebble/src/services/activity/activity_insights.c:1862
 msgid "Keepin' that heart healthy! ❤"
 msgstr "¡Mantén ese ❤ sano!"
 
-#: pebble/src/services/activity/activity_insights.c:1850
-#: pebble/src/services/activity/activity_insights.c:1942
-#: pebble/src/services/activity/activity_insights.c:1949
-#: pebble/src/services/activity/activity_insights.c:1956
+#: pebble/src/services/activity/activity_insights.c:1891
+#: pebble/src/services/activity/activity_insights.c:1983
+#: pebble/src/services/activity/activity_insights.c:1990
+#: pebble/src/services/activity/activity_insights.c:1997
 #, c-format
 msgid "%d Min"
 msgstr "%d min"
 
-#: pebble/src/services/activity/activity_insights.c:1879
+#: pebble/src/services/activity/activity_insights.c:1920
 msgid "Avg Pace"
 msgstr "Ritmo medio"
 
-#: pebble/src/services/activity/activity_insights.c:1895
+#: pebble/src/services/activity/activity_insights.c:1936
 msgid "Distance"
 msgstr "Distancia"
 
-#: pebble/src/services/activity/activity_insights.c:1907
+#: pebble/src/services/activity/activity_insights.c:1948
 msgid "Steps"
 msgstr "Pasos"
 
-#: pebble/src/services/activity/activity_insights.c:1921
+#: pebble/src/services/activity/activity_insights.c:1962
 msgid "Active Calories"
 msgstr "Calorias activas"
 
-#: pebble/src/services/activity/activity_insights.c:1934
+#: pebble/src/services/activity/activity_insights.c:1975
 msgid "Avg HR"
 msgstr "❤ medio"
 
@@ -3639,89 +3639,89 @@ msgstr "%d,%d"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1461
+#: pebble/src/services/alarms/alarm.c:1462
 msgid "EVERY DAY"
 msgstr "A DIARIO"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1465 pebble/src/ui/day_picker.c:49
+#: pebble/src/services/alarms/alarm.c:1466 pebble/src/ui/day_picker.c:49
 msgid "Every Day"
 msgstr "Todos los días"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1471
+#: pebble/src/services/alarms/alarm.c:1472
 msgid "WEEKDAYS"
 msgstr "LABORABLES"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1475 pebble/src/ui/day_picker.c:50
+#: pebble/src/services/alarms/alarm.c:1476 pebble/src/ui/day_picker.c:50
 msgid "Weekdays"
 msgstr "Entre semana"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1481
+#: pebble/src/services/alarms/alarm.c:1482
 msgid "WEEKENDS"
 msgstr "FINDES"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1485 pebble/src/ui/day_picker.c:51
+#: pebble/src/services/alarms/alarm.c:1486 pebble/src/ui/day_picker.c:51
 msgid "Weekends"
 msgstr "Fines de semana"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1492
+#: pebble/src/services/alarms/alarm.c:1493
 msgid "ONCE"
 msgstr "UNA VEZ"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1496
+#: pebble/src/services/alarms/alarm.c:1497
 msgid "Once"
 msgstr "Una vez"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1503
+#: pebble/src/services/alarms/alarm.c:1504
 msgid "CUSTOM"
 msgstr "PERSONALIZADA"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1507 pebble/src/ui/day_picker.c:52
+#: pebble/src/services/alarms/alarm.c:1508 pebble/src/ui/day_picker.c:52
 msgid "Custom"
 msgstr "Otro"
 
-#: pebble/src/services/alarms/alarm.c:1524
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Sundays"
 msgstr "Domingos"
 
-#: pebble/src/services/alarms/alarm.c:1524
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Mondays"
 msgstr "Lunes"
 
-#: pebble/src/services/alarms/alarm.c:1525
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Tuesdays"
 msgstr "Martes"
 
-#: pebble/src/services/alarms/alarm.c:1525
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Wednesdays"
 msgstr "Miércoles"
 
-#: pebble/src/services/alarms/alarm.c:1526
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Thursdays"
 msgstr "Jueves"
 
-#: pebble/src/services/alarms/alarm.c:1526
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Fridays"
 msgstr "Viernes"
 
-#: pebble/src/services/alarms/alarm.c:1527
+#: pebble/src/services/alarms/alarm.c:1528
 msgid "Saturdays"
 msgstr "Sábados"
 
@@ -3749,205 +3749,205 @@ msgstr "Campana"
 msgid "Chime"
 msgstr "Carillón"
 
-#: pebble/src/services/clock/service.c:595
-#: pebble/src/services/clock/service.c:898
-#: pebble/tests/unit/support/fakes/fake_clock.c:47
+#: pebble/src/services/clock/service.c:667
+#: pebble/src/services/clock/service.c:978
+#: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%R"
 msgstr "%R"
 
-#: pebble/src/services/clock/service.c:595
-#: pebble/tests/unit/support/fakes/fake_clock.c:47
+#: pebble/src/services/clock/service.c:667
+#: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%l:%M"
 msgstr "%l:%M"
 
-#: pebble/src/services/clock/service.c:607
-#: pebble/tests/unit/support/fakes/fake_clock.c:59
+#: pebble/src/services/clock/service.c:679
+#: pebble/tests/unit/support/fakes/fake_clock.c:64
 #, c-format
 msgid "%p"
 msgstr "%p"
 
-#: pebble/src/services/clock/service.c:623
+#: pebble/src/services/clock/service.c:695
 #: pebble/src/services/timeline/timeline_layout.c:439
 msgid "All day"
 msgstr "Todo el día"
 
-#: pebble/src/services/clock/service.c:636
-#: pebble/src/services/clock/service.c:648
-#: pebble/src/services/clock/service.c:1004
+#: pebble/src/services/clock/service.c:708
+#: pebble/src/services/clock/service.c:720
+#: pebble/src/services/clock/service.c:1084
 msgid "Now"
 msgstr "Ahora"
 
-#: pebble/src/services/clock/service.c:640
+#: pebble/src/services/clock/service.c:712
 msgid " MIN. TO"
 msgstr " MIN. HASTA"
 
-#: pebble/src/services/clock/service.c:826
-#: pebble/src/services/clock/service.c:908
-#: pebble/src/services/clock/service.c:916
+#: pebble/src/services/clock/service.c:906
+#: pebble/src/services/clock/service.c:988
+#: pebble/src/services/clock/service.c:996
 msgid "Yesterday"
 msgstr "Ayer"
 
-#: pebble/src/services/clock/service.c:831
-#: pebble/src/services/clock/service.c:946
-#: pebble/src/services/clock/service.c:954
+#: pebble/src/services/clock/service.c:911
+#: pebble/src/services/clock/service.c:1026
+#: pebble/src/services/clock/service.c:1034
 #, c-format
 msgid "%A"
 msgstr "%A"
 
-#: pebble/src/services/clock/service.c:834
+#: pebble/src/services/clock/service.c:914
 msgid "%B %d"
 msgstr "%d %B"
 
-#: pebble/src/services/clock/service.c:894
+#: pebble/src/services/clock/service.c:974
 msgid "%l:%M %p"
 msgstr "%I:%M %p"
 
-#: pebble/src/services/clock/service.c:906
+#: pebble/src/services/clock/service.c:986
 msgid "Yesterday, %l:%M %p"
 msgstr "Ayer, %I:%M %p"
 
-#: pebble/src/services/clock/service.c:914
+#: pebble/src/services/clock/service.c:994
 msgid "Yesterday, %R"
 msgstr "Ayer, %R"
 
-#: pebble/src/services/clock/service.c:925
+#: pebble/src/services/clock/service.c:1005
 msgid "%b %e, %l:%M %p"
 msgstr "%e %b, %I:%M %p"
 
-#: pebble/src/services/clock/service.c:933
+#: pebble/src/services/clock/service.c:1013
 msgid "%b %e, %R"
 msgstr "%e %b, %R"
 
-#: pebble/src/services/clock/service.c:944
+#: pebble/src/services/clock/service.c:1024
 msgid "%a, %l:%M %p"
 msgstr "%a, %I:%M %p"
 
-#: pebble/src/services/clock/service.c:952
+#: pebble/src/services/clock/service.c:1032
 msgid "%a, %R"
 msgstr "%a, %R"
 
-#: pebble/src/services/clock/service.c:981
+#: pebble/src/services/clock/service.c:1061
 #, c-format
 msgid "%lu H AGO"
 msgstr "HACE %lu H"
 
-#: pebble/src/services/clock/service.c:983
+#: pebble/src/services/clock/service.c:1063
 msgid "An hour ago"
 msgstr "Hace una hora"
 
-#: pebble/src/services/clock/service.c:985
+#: pebble/src/services/clock/service.c:1065
 #, c-format
 msgid "%lu hours ago"
 msgstr "Hace %lu horas"
 
-#: pebble/src/services/clock/service.c:995
+#: pebble/src/services/clock/service.c:1075
 #, c-format
 msgid "%lu MIN AGO"
 msgstr "HACE %lu MIN"
 
-#: pebble/src/services/clock/service.c:997
+#: pebble/src/services/clock/service.c:1077
 #, c-format
 msgid "%lu minute ago"
 msgstr "Hace %lu minuto"
 
-#: pebble/src/services/clock/service.c:999
+#: pebble/src/services/clock/service.c:1079
 #, c-format
 msgid "%lu minutes ago"
 msgstr "Hace %lu minutos"
 
-#: pebble/src/services/clock/service.c:1004
+#: pebble/src/services/clock/service.c:1084
 msgid "NOW"
 msgstr "AHORA"
 
-#: pebble/src/services/clock/service.c:1013
+#: pebble/src/services/clock/service.c:1093
 #, c-format
 msgid "IN %lu MIN"
 msgstr "DENTRO DE %lu MIN"
 
-#: pebble/src/services/clock/service.c:1015
+#: pebble/src/services/clock/service.c:1095
 #, c-format
 msgid "In %lu minute"
 msgstr "Dentro de %lu minuto"
 
-#: pebble/src/services/clock/service.c:1017
+#: pebble/src/services/clock/service.c:1097
 #, c-format
 msgid "In %lu minutes"
 msgstr "Dentro de %lu minutes"
 
-#: pebble/src/services/clock/service.c:1027
+#: pebble/src/services/clock/service.c:1107
 #, c-format
 msgid "IN %lu H"
 msgstr "DENTRO DE %lu H"
 
-#: pebble/src/services/clock/service.c:1029
+#: pebble/src/services/clock/service.c:1109
 #, c-format
 msgid "In %lu hour"
 msgstr "Dentro de %lu hora"
 
-#: pebble/src/services/clock/service.c:1031
+#: pebble/src/services/clock/service.c:1111
 #, c-format
 msgid "In %lu hours"
 msgstr "Dentro de %lu horas"
 
-#: pebble/src/services/clock/service.c:1042
-#: pebble/src/services/clock/service.c:1046
-#: pebble/tests/unit/support/fakes/fake_clock.c:98
+#: pebble/src/services/clock/service.c:1122
+#: pebble/src/services/clock/service.c:1126
+#: pebble/tests/unit/support/fakes/fake_clock.c:103
 #, c-format
 msgid "%m/%d"
 msgstr "%d/%m"
 
-#: pebble/src/services/clock/service.c:1055
+#: pebble/src/services/clock/service.c:1135
 #, c-format
 msgid "%b "
 msgstr "%b "
 
-#: pebble/src/services/clock/service.c:1055
+#: pebble/src/services/clock/service.c:1135
 msgid "%B "
 msgstr "%B "
 
-#: pebble/src/services/clock/service.c:1059
+#: pebble/src/services/clock/service.c:1139
 #, c-format
 msgid "%e"
 msgstr "%e"
 
-#: pebble/src/services/clock/service.c:1110
+#: pebble/src/services/clock/service.c:1190
 msgid "this morning"
 msgstr "esta mañana"
 
-#: pebble/src/services/clock/service.c:1111
+#: pebble/src/services/clock/service.c:1191
 msgid "this afternoon"
 msgstr "esta tarde"
 
-#: pebble/src/services/clock/service.c:1112
+#: pebble/src/services/clock/service.c:1192
 msgid "this evening"
 msgstr "esta tarde"
 
-#: pebble/src/services/clock/service.c:1113
+#: pebble/src/services/clock/service.c:1193
 msgid "tonight"
 msgstr "esta noche"
 
-#: pebble/src/services/clock/service.c:1114
+#: pebble/src/services/clock/service.c:1194
 msgid "tomorrow morning"
 msgstr "mañana por la mañana"
 
-#: pebble/src/services/clock/service.c:1115
+#: pebble/src/services/clock/service.c:1195
 msgid "tomorrow afternoon"
 msgstr "mañana por la tarde"
 
-#: pebble/src/services/clock/service.c:1116
+#: pebble/src/services/clock/service.c:1196
 msgid "tomorrow evening"
 msgstr "mañana por la tarde"
 
-#: pebble/src/services/clock/service.c:1117
+#: pebble/src/services/clock/service.c:1197
 msgid "tomorrow night"
 msgstr "mañana por la noche"
 
-#: pebble/src/services/clock/service.c:1118
-#: pebble/src/services/clock/service.c:1119
+#: pebble/src/services/clock/service.c:1198
+#: pebble/src/services/clock/service.c:1199
 msgid "the day after tomorrow"
 msgstr "pasado mañana"
 
-#: pebble/src/services/clock/service.c:1120
+#: pebble/src/services/clock/service.c:1200
 msgid "the foreseeable future"
 msgstr "los próximos días"
 
@@ -4015,84 +4015,84 @@ msgstr "COMIENZA EN "
 msgid "Broadcaster"
 msgstr "Cadena"
 
-#: pebble/src/services/timeline/timeline.c:700
+#: pebble/src/services/timeline/timeline.c:701
 msgid "Can't connect. Relaunch Pebble Time app on phone."
 msgstr "No se puede conectar. Reinicia Pebble Time en tu móvil."
 
-#: pebble/src/services/timeline/timeline.c:712
+#: pebble/src/services/timeline/timeline.c:713
 msgid "Removed"
 msgstr "Eliminado"
 
-#: pebble/src/services/timeline/timeline.c:722
-#: pebble/src/services/timeline/timeline.c:741
+#: pebble/src/services/timeline/timeline.c:723
+#: pebble/src/services/timeline/timeline.c:742
 msgid "Dismissed"
 msgstr "Descartada"
 
-#: pebble/src/services/timeline/timeline.c:745
+#: pebble/src/services/timeline/timeline.c:746
 msgid "Deleted"
 msgstr "Borrada"
 
-#: pebble/src/services/timeline/timeline.c:772
+#: pebble/src/services/timeline/timeline.c:773
 msgid "Thanks!"
 msgstr "¡Gracias!"
 
-#: pebble/src/services/timeline/timeline.c:926
+#: pebble/src/services/timeline/timeline.c:927
 msgid "Calendar"
 msgstr "Calendario"
 
-#: pebble/src/services/timeline/timeline.c:934
+#: pebble/src/services/timeline/timeline.c:935
 msgid "Reminders"
 msgstr "Recordatorios"
 
-#: pebble/src/services/timeline/timeline.c:946
+#: pebble/src/services/timeline/timeline.c:947
 msgid "Intercom"
 msgstr "Intercom"
 
-#: pebble/src/services/timeline/timeline_actions.c:711
+#: pebble/src/services/timeline/timeline_actions.c:713
 msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
 msgstr "Borra todas las notificaciones rápidamente pulsando el botón central 2 segundos desde cualquier notificación."
 
-#: pebble/src/services/timeline/timeline_actions.c:799
+#: pebble/src/services/timeline/timeline_actions.c:802
 msgid "Ok"
 msgstr "Ok"
 
-#: pebble/src/services/timeline/timeline_actions.c:800
+#: pebble/src/services/timeline/timeline_actions.c:803
 msgid "Yes"
 msgstr "Sí"
 
-#: pebble/src/services/timeline/timeline_actions.c:801
+#: pebble/src/services/timeline/timeline_actions.c:804
 msgid "No"
 msgstr "No"
 
-#: pebble/src/services/timeline/timeline_actions.c:802
+#: pebble/src/services/timeline/timeline_actions.c:805
 msgid "Call me"
 msgstr "Llámame"
 
-#: pebble/src/services/timeline/timeline_actions.c:803
+#: pebble/src/services/timeline/timeline_actions.c:806
 msgid "Call you later"
 msgstr "Luego te llamo"
 
-#: pebble/src/services/timeline/timeline_actions.c:922
+#: pebble/src/services/timeline/timeline_actions.c:925
 msgid "Reply with Voice"
 msgstr "Responder con voz"
 
-#: pebble/src/services/timeline/timeline_actions.c:923
+#: pebble/src/services/timeline/timeline_actions.c:926
 msgid "Voice"
 msgstr "Voz"
 
-#: pebble/src/services/timeline/timeline_actions.c:933
+#: pebble/src/services/timeline/timeline_actions.c:936
 msgid "Canned messages"
 msgstr "Respuestas predefinidas"
 
-#: pebble/src/services/timeline/timeline_actions.c:937
+#: pebble/src/services/timeline/timeline_actions.c:940
 msgid "Emoji"
 msgstr "Emoji"
 
-#: pebble/src/services/timeline/timeline_actions.c:1041
+#: pebble/src/services/timeline/timeline_actions.c:1044
 msgid "In 15 minutes"
 msgstr "15 minutos"
 
-#: pebble/src/services/timeline/timeline_actions.c:1045
+#: pebble/src/services/timeline/timeline_actions.c:1048
 msgid "Later today"
 msgstr "Más tarde"
 

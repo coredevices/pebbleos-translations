@@ -182,37 +182,37 @@ msgid "December"
 msgstr "12月"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Sun"
 msgstr "日"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1520
+#: pebble/src/services/alarms/alarm.c:1521
 msgid "Mon"
 msgstr "一"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Tue"
 msgstr "二"
 
 #: pebble/src/applib/pbl_std/timelocal.c:48
-#: pebble/src/services/alarms/alarm.c:1521
+#: pebble/src/services/alarms/alarm.c:1522
 msgid "Wed"
 msgstr "三"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Thu"
 msgstr "四"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1522
+#: pebble/src/services/alarms/alarm.c:1523
 msgid "Fri"
 msgstr "五"
 
 #: pebble/src/applib/pbl_std/timelocal.c:49
-#: pebble/src/services/alarms/alarm.c:1523
+#: pebble/src/services/alarms/alarm.c:1524
 msgid "Sat"
 msgstr "六"
 
@@ -269,13 +269,13 @@ msgstr "%I:%M:%S %p"
 
 #: pebble/src/applib/pbl_std/timelocal.c:62
 #: pebble/src/apps/system/weather/expanded_view.c:134
-#: pebble/src/ui/date_time_selection_window_private.c:63
+#: pebble/src/ui/date_time_selection_window_private.c:66
 msgid "AM"
 msgstr "AM"
 
 #: pebble/src/applib/pbl_std/timelocal.c:63
 #: pebble/src/apps/system/weather/expanded_view.c:134
-#: pebble/src/ui/date_time_selection_window_private.c:65
+#: pebble/src/ui/date_time_selection_window_private.c:68
 msgid "PM"
 msgstr "PM"
 
@@ -735,7 +735,7 @@ msgstr "讓我們在你最淺眠的時候喚醒你，讓你醒來時神清氣爽
 
 #: pebble/src/apps/system/alarms/alarms.c:512
 #: pebble/src/apps/system/settings/vibe_patterns.c:66
-#: pebble/src/services/timeline/timeline.c:938
+#: pebble/src/services/timeline/timeline.c:939
 msgid "Alarms"
 msgstr "鬧鐘"
 
@@ -763,12 +763,12 @@ msgid "kcal"
 msgstr "kcal"
 
 #: pebble/src/apps/system/health/activity_detail_card.c:48
-#: pebble/src/services/activity/activity_insights.c:1837
+#: pebble/src/services/activity/activity_insights.c:1878
 msgid "mi"
 msgstr "mi"
 
 #: pebble/src/apps/system/health/activity_detail_card.c:48
-#: pebble/src/services/activity/activity_insights.c:1838
+#: pebble/src/services/activity/activity_insights.c:1879
 msgid "km"
 msgstr "km"
 
@@ -790,8 +790,8 @@ msgstr "總共"
 
 #: pebble/src/apps/system/health/detail_card.c:946
 #: pebble/src/apps/system/weather/weather.c:134
-#: pebble/src/services/clock/service.c:621
-#: pebble/src/services/clock/service.c:824
+#: pebble/src/services/clock/service.c:693
+#: pebble/src/services/clock/service.c:904
 msgid "Today"
 msgstr "今天"
 
@@ -809,7 +809,7 @@ msgstr "健康功能需要先同步時間，請連接手機"
 
 #: pebble/src/apps/system/health/health.c:186
 #: pebble/src/apps/system/settings/health.c:303
-#: pebble/src/services/timeline/timeline.c:942
+#: pebble/src/services/timeline/timeline.c:943
 msgid "Health"
 msgstr "健康"
 
@@ -832,17 +832,17 @@ msgid "%d–%d BPM"
 msgstr "%d–%d BPM"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:91
-#: pebble/src/services/activity/activity_insights.c:1943
+#: pebble/src/services/activity/activity_insights.c:1984
 msgid "Fat Burn"
 msgstr "脂肪燃燒"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:94
-#: pebble/src/services/activity/activity_insights.c:1950
+#: pebble/src/services/activity/activity_insights.c:1991
 msgid "Endurance"
 msgstr "耐力強化"
 
 #: pebble/src/apps/system/health/hr_detail_card.c:97
-#: pebble/src/services/activity/activity_insights.c:1957
+#: pebble/src/services/activity/activity_insights.c:1998
 msgid "Performance"
 msgstr "極限訓練"
 
@@ -976,7 +976,7 @@ msgstr "無通知"
 #: pebble/src/apps/system/settings/quiet_time.c:542
 #: pebble/src/apps/system/settings/quiet_time.c:627
 #: pebble/src/apps/system/settings/vibe_patterns.c:62
-#: pebble/src/services/timeline/timeline.c:922
+#: pebble/src/services/timeline/timeline.c:923
 msgid "Notifications"
 msgstr "通知"
 
@@ -989,26 +989,26 @@ msgstr "清除通知記錄"
 msgid "Nothing"
 msgstr "無動作"
 
-#: pebble/src/apps/system/reminders/reminder.c:59
+#: pebble/src/apps/system/reminders/reminder.c:60
 msgid "Completed"
 msgstr "已完成"
 
-#: pebble/src/apps/system/reminders/reminder.c:63
+#: pebble/src/apps/system/reminders/reminder.c:64
 msgid "Postpone"
 msgstr "推遲"
 
-#: pebble/src/apps/system/reminders/reminder.c:67
-#: pebble/src/services/activity/activity_insights.c:470
-#: pebble/src/services/timeline/timeline.c:659
+#: pebble/src/apps/system/reminders/reminder.c:68
+#: pebble/src/services/activity/activity_insights.c:515
+#: pebble/src/services/timeline/timeline.c:660
 msgid "Remove"
 msgstr "移除"
 
-#: pebble/src/apps/system/reminders/reminder.c:117
+#: pebble/src/apps/system/reminders/reminder.c:118
 msgid "Added"
 msgstr "已加入"
 
 #. / Banner title of reminders
-#: pebble/src/apps/system/reminders/reminder.c:296
+#: pebble/src/apps/system/reminders/reminder.c:298
 #: pebble/src/services/timeline/notification_layout.c:1033
 msgid "Reminder"
 msgstr "提醒"
@@ -2355,8 +2355,8 @@ msgid "Clear"
 msgstr "晴朗"
 
 #: pebble/src/apps/system/weather/weather.c:136
-#: pebble/src/services/clock/service.c:828
-#: pebble/src/services/timeline/timeline_actions.c:1049
+#: pebble/src/services/clock/service.c:908
+#: pebble/src/services/timeline/timeline_actions.c:1052
 msgid "Tomorrow"
 msgstr "明天"
 
@@ -2365,7 +2365,7 @@ msgid "No location information available. To see weather, add locations in your 
 msgstr "無法取得地點資訊。要查看天氣請在 Pebble 手機應用程式加入您的所在地"
 
 #: pebble/src/apps/system/weather/weather.c:832
-#: pebble/src/services/timeline/timeline.c:930
+#: pebble/src/services/timeline/timeline.c:931
 msgid "Weather"
 msgstr "天氣"
 
@@ -2739,7 +2739,7 @@ msgid "Still sweating? Your workout is active and will be ended soon. Open the w
 msgstr "還在流汗嗎？你的鍛練目前仍在進行中，打開鍛練程式可以選擇繼續鍛練"
 
 #: pebble/src/apps/system/workout/utils.c:32
-#: pebble/src/services/activity/activity_insights.c:1282
+#: pebble/src/services/activity/activity_insights.c:1324
 #: pebble/src/services/notifications/ancs/ancs_item.c:158
 msgid "Dismiss"
 msgstr "略過"
@@ -2755,19 +2755,19 @@ msgstr "開啟鍛練"
 #. / Workout Label
 #: pebble/src/apps/system/workout/utils.c:95
 #: pebble/src/apps/system/workout/workout.c:278
-#: pebble/src/services/activity/activity_insights.c:1861
+#: pebble/src/services/activity/activity_insights.c:1902
 msgid "Workout"
 msgstr "鍛練"
 
 #. / Walk Label
 #: pebble/src/apps/system/workout/utils.c:98
-#: pebble/src/services/activity/activity_insights.c:1859
+#: pebble/src/services/activity/activity_insights.c:1900
 msgid "Walk"
 msgstr "步行"
 
 #. / Run Label
 #: pebble/src/apps/system/workout/utils.c:101
-#: pebble/src/services/activity/activity_insights.c:1857
+#: pebble/src/services/activity/activity_insights.c:1898
 msgid "Run"
 msgstr "跑步"
 
@@ -2835,15 +2835,15 @@ msgstr "%d,%03d"
 #: pebble/src/apps/watch/kickstart/kickstart.c:483
 #: pebble/src/services/activity/health_util.c:93
 #: pebble/src/services/activity/health_util.c:110
-#: pebble/src/services/clock/service.c:1050
-#: pebble/tests/unit/support/fakes/fake_clock.c:102
+#: pebble/src/services/clock/service.c:1130
+#: pebble/tests/unit/support/fakes/fake_clock.c:107
 #, c-format
 msgid "%d"
 msgstr "%d"
 
 #: pebble/src/apps/watch/tictoc/bw/tictoc_bw.c:79
-#: pebble/src/services/clock/service.c:927
-#: pebble/src/services/clock/service.c:935
+#: pebble/src/services/clock/service.c:1007
+#: pebble/src/services/clock/service.c:1015
 msgid "%B %e"
 msgstr "%B %e"
 
@@ -2891,44 +2891,44 @@ msgstr "稍候喚醒"
 msgid "Muted"
 msgstr "靜音"
 
-#: pebble/src/popups/notifications/notification_window.c:1188
+#: pebble/src/popups/notifications/notification_window.c:1187
 msgid "Snooze"
 msgstr "貪睡"
 
-#: pebble/src/popups/notifications/notification_window.c:1206
+#: pebble/src/popups/notifications/notification_window.c:1205
 #, c-format
 msgid "Mute %s"
 msgstr "靜音 %s"
 
-#: pebble/src/popups/notifications/notification_window.c:1224
+#: pebble/src/popups/notifications/notification_window.c:1223
 msgid "Mute 1 Hour"
 msgstr "靜音 1 小時"
 
-#: pebble/src/popups/notifications/notification_window.c:1227
+#: pebble/src/popups/notifications/notification_window.c:1226
 msgid "Mute Today"
 msgstr "今天靜音"
 
-#: pebble/src/popups/notifications/notification_window.c:1230
+#: pebble/src/popups/notifications/notification_window.c:1229
 msgid "Mute Always"
 msgstr "永遠靜音"
 
-#: pebble/src/popups/notifications/notification_window.c:1233
+#: pebble/src/popups/notifications/notification_window.c:1232
 msgid "Mute Weekends"
 msgstr "週末靜音"
 
-#: pebble/src/popups/notifications/notification_window.c:1236
+#: pebble/src/popups/notifications/notification_window.c:1235
 msgid "Mute Weekdays"
 msgstr "工作日靜音"
 
-#: pebble/src/popups/notifications/notification_window.c:1244
+#: pebble/src/popups/notifications/notification_window.c:1243
 msgid "Dismiss All"
 msgstr "全部略過"
 
-#: pebble/src/popups/notifications/notification_window.c:1250
+#: pebble/src/popups/notifications/notification_window.c:1249
 msgid "End Quiet Time"
 msgstr "結束勿擾模式"
 
-#: pebble/src/popups/notifications/notification_window.c:1251
+#: pebble/src/popups/notifications/notification_window.c:1250
 msgid "Start Quiet Time"
 msgstr "啟用勿擾模式"
 
@@ -2974,543 +2974,543 @@ msgstr "此程式需要的硬體這支手錶不支援"
 msgid "This app uses RockyJS which is no longer supported."
 msgstr "此程式使用的 RockyJS 已不再支援"
 
-#: pebble/src/services/activity/activity_insights.c:196
+#: pebble/src/services/activity/activity_insights.c:177
 msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
 msgstr "你感覺怎麼樣？有沒有發現自己更專注、心情更好或更有活力？你這週的睡眠狀況一直很棒！繼續保持下去！"
 
-#: pebble/src/services/activity/activity_insights.c:198
+#: pebble/src/services/activity/activity_insights.c:179
 msgid "I feel fabulous!"
 msgstr "我覺得超棒的！"
 
-#: pebble/src/services/activity/activity_insights.c:199
+#: pebble/src/services/activity/activity_insights.c:180
 msgid "About average"
 msgstr "與平均相當"
 
-#: pebble/src/services/activity/activity_insights.c:200
+#: pebble/src/services/activity/activity_insights.c:181
 msgid "I'm still tired"
 msgstr "我還是好累"
 
-#: pebble/src/services/activity/activity_insights.c:201
-#: pebble/src/services/activity/activity_insights.c:219
+#: pebble/src/services/activity/activity_insights.c:182
+#: pebble/src/services/activity/activity_insights.c:200
 msgid "Awesome!"
 msgstr "真棒！"
 
-#: pebble/src/services/activity/activity_insights.c:202
-#: pebble/src/services/activity/activity_insights.c:220
+#: pebble/src/services/activity/activity_insights.c:183
+#: pebble/src/services/activity/activity_insights.c:201
 msgid "Keep it up!"
 msgstr "繼續保持！"
 
-#: pebble/src/services/activity/activity_insights.c:203
-#: pebble/src/services/activity/activity_insights.c:221
+#: pebble/src/services/activity/activity_insights.c:184
+#: pebble/src/services/activity/activity_insights.c:202
 msgid "We'll get there!"
 msgstr "我們會做到的！"
 
-#: pebble/src/services/activity/activity_insights.c:214
+#: pebble/src/services/activity/activity_insights.c:195
 msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
 msgstr "恭喜你 - 今天的活動量超高！運動能讓你更專注、更有創意。你現在感覺如何？"
 
-#: pebble/src/services/activity/activity_insights.c:216
-#: pebble/src/services/activity/activity_insights.c:999
+#: pebble/src/services/activity/activity_insights.c:197
+#: pebble/src/services/activity/activity_insights.c:1043
 msgid "I feel great!"
 msgstr "我覺得不錯！"
 
-#: pebble/src/services/activity/activity_insights.c:217
+#: pebble/src/services/activity/activity_insights.c:198
 msgid "About the same"
 msgstr "差不多"
 
-#: pebble/src/services/activity/activity_insights.c:218
+#: pebble/src/services/activity/activity_insights.c:199
 msgid "Not feeling it"
 msgstr "沒感覺"
 
-#: pebble/src/services/activity/activity_insights.c:248
+#: pebble/src/services/activity/activity_insights.c:229
 msgid "Activity Summary"
 msgstr "活動總結"
 
-#: pebble/src/services/activity/activity_insights.c:257
+#: pebble/src/services/activity/activity_insights.c:238
 msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
 msgstr "你是不是感覺更有活力、更敏銳或更樂觀了？多運動有幫助！"
 
-#: pebble/src/services/activity/activity_insights.c:258
+#: pebble/src/services/activity/activity_insights.c:239
 msgid "GREAT DAY TODAY"
 msgstr "今天是個好日子"
 
-#: pebble/src/services/activity/activity_insights.c:262
+#: pebble/src/services/activity/activity_insights.c:243
 msgid "You're being consistent and that's important, keep at it!"
 msgstr "持續保持好習慣很重要，繼續加油！"
 
-#: pebble/src/services/activity/activity_insights.c:263
+#: pebble/src/services/activity/activity_insights.c:244
 msgid "CONSISTENT!"
 msgstr "持之以恆！"
 
-#: pebble/src/services/activity/activity_insights.c:267
-#: pebble/src/services/activity/activity_insights.c:272
+#: pebble/src/services/activity/activity_insights.c:248
+#: pebble/src/services/activity/activity_insights.c:253
 msgid "Resting is fine, but try to recover and step it up tomorrow!"
 msgstr "休息一下沒關係，但記得好好恢復，明天再加把勁！"
 
-#: pebble/src/services/activity/activity_insights.c:268
-#: pebble/src/services/activity/activity_insights.c:273
+#: pebble/src/services/activity/activity_insights.c:249
+#: pebble/src/services/activity/activity_insights.c:254
 msgid "NOT VERY ACTIVE"
 msgstr "不是很活躍"
 
-#: pebble/src/services/activity/activity_insights.c:281
+#: pebble/src/services/activity/activity_insights.c:262
 msgid "Sleep Summary"
 msgstr "睡眠總結"
 
-#: pebble/src/services/activity/activity_insights.c:290
+#: pebble/src/services/activity/activity_insights.c:271
 msgid "You had a good night! Feel the energy 😃"
 msgstr "你昨晚睡得不錯！感受一下滿滿的活力吧 😃"
 
-#: pebble/src/services/activity/activity_insights.c:294
+#: pebble/src/services/activity/activity_insights.c:275
 msgid "It's great that you're keeping a consistent sleep routine!"
 msgstr "保持規律的睡眠作息很棒！"
 
-#: pebble/src/services/activity/activity_insights.c:298
-#: pebble/src/services/activity/activity_insights.c:302
+#: pebble/src/services/activity/activity_insights.c:279
+#: pebble/src/services/activity/activity_insights.c:283
 msgid "A good night's sleep goes a long way! Try to get more hours tonight."
 msgstr "好好睡一晚，會讓你受益良多！今晚試著多睡幾個小時吧"
 
-#: pebble/src/services/activity/activity_insights.c:452
+#: pebble/src/services/activity/activity_insights.c:497
 msgid "Open App"
 msgstr "開啟程式"
 
-#: pebble/src/services/activity/activity_insights.c:558
-#: pebble/src/services/activity/activity_insights.c:564
+#: pebble/src/services/activity/activity_insights.c:603
+#: pebble/src/services/activity/activity_insights.c:609
 msgid "BELOW AVG"
 msgstr "低於平均"
 
-#: pebble/src/services/activity/activity_insights.c:558
-#: pebble/src/services/activity/activity_insights.c:564
+#: pebble/src/services/activity/activity_insights.c:603
+#: pebble/src/services/activity/activity_insights.c:609
 msgid "Below avg"
 msgstr "低於平均"
 
-#: pebble/src/services/activity/activity_insights.c:570
+#: pebble/src/services/activity/activity_insights.c:615
 msgid "ON AVG"
 msgstr "等於平均"
 
-#: pebble/src/services/activity/activity_insights.c:570
+#: pebble/src/services/activity/activity_insights.c:615
 msgid "On avg"
 msgstr "等於平均"
 
-#: pebble/src/services/activity/activity_insights.c:575
+#: pebble/src/services/activity/activity_insights.c:620
 msgid "ABOVE AVG"
 msgstr "高於平均"
 
-#: pebble/src/services/activity/activity_insights.c:575
+#: pebble/src/services/activity/activity_insights.c:620
 msgid "Above avg"
 msgstr "高於平均"
 
-#: pebble/src/services/activity/activity_insights.c:856
+#: pebble/src/services/activity/activity_insights.c:900
 msgid "%H:%M"
 msgstr "%H:%M"
 
-#: pebble/src/services/activity/activity_insights.c:857
+#: pebble/src/services/activity/activity_insights.c:901
 msgid "%l:%M%p"
 msgstr "%l:%M%p"
 
-#: pebble/src/services/activity/activity_insights.c:881
+#: pebble/src/services/activity/activity_insights.c:925
 #, c-format
 msgid "%uH %uM Sleep"
 msgstr "睡眠 %u時 %u分"
 
-#: pebble/src/services/activity/activity_insights.c:912
+#: pebble/src/services/activity/activity_insights.c:956
 msgid "New day, new you! An early night gets you back on track 💪"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:913
+#: pebble/src/services/activity/activity_insights.c:957
 msgid "Short night! Try going to bed a little earlier tonight."
 msgstr "昨晚睡不夠喔！今晚試著早點睡吧"
 
-#: pebble/src/services/activity/activity_insights.c:917
+#: pebble/src/services/activity/activity_insights.c:961
 msgid "So close! A few more zzz's tonight and you're golden 😃"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:918
+#: pebble/src/services/activity/activity_insights.c:962
 msgid "Almost there! A little more sleep tonight would help."
 msgstr "就差一點了！今晚再多睡一會兒吧"
 
-#: pebble/src/services/activity/activity_insights.c:924
+#: pebble/src/services/activity/activity_insights.c:968
 msgid "Serious zzz's! Great for catching up; keep that routine steady."
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:926
+#: pebble/src/services/activity/activity_insights.c:970
 msgid "A long night! Great for catching up; a steady routine helps most."
 msgstr "昨晚睡得很充足！趁機補補眠也不錯，但規律作息才是最重要的"
 
-#: pebble/src/services/activity/activity_insights.c:959
+#: pebble/src/services/activity/activity_insights.c:1003
 msgid "Nap Time"
 msgstr "小睡時間"
 
-#: pebble/src/services/activity/activity_insights.c:968
+#: pebble/src/services/activity/activity_insights.c:1012
 #, c-format
 msgid "%s of sleep"
 msgstr "%s 睡眠"
 
-#: pebble/src/services/activity/activity_insights.c:974
+#: pebble/src/services/activity/activity_insights.c:1018
 msgid "YOU NAPPED"
 msgstr "您已小睡"
 
-#: pebble/src/services/activity/activity_insights.c:974
+#: pebble/src/services/activity/activity_insights.c:1018
 msgid "Of napping"
 msgstr "小睡"
 
-#: pebble/src/services/activity/activity_insights.c:982
+#: pebble/src/services/activity/activity_insights.c:1026
 #, c-format
 msgid "%s - %s"
 msgstr "%s - %s"
 
-#: pebble/src/services/activity/activity_insights.c:1003
+#: pebble/src/services/activity/activity_insights.c:1047
 msgid "I need more"
 msgstr "我需要更多"
 
-#: pebble/src/services/activity/activity_insights.c:1033
+#: pebble/src/services/activity/activity_insights.c:1077
 #, c-format
 msgid "Aren't naps great? You knocked out for %dH %dM!"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1049
+#: pebble/src/services/activity/activity_insights.c:1093
 msgid "I didn't nap!?"
 msgstr "我根本沒小睡！？"
 
-#: pebble/src/services/activity/activity_insights.c:1290
+#: pebble/src/services/activity/activity_insights.c:1332
 msgid "Open Pin"
 msgstr "開啟圖釘"
 
-#: pebble/src/services/activity/activity_insights.c:1376
+#: pebble/src/services/activity/activity_insights.c:1418
 #, c-format
 msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
 msgstr "太猛了！你今天走了 %d 步，比平常多了 %d%%。明天再接再厲，你就能稱霸全世界！"
 
-#: pebble/src/services/activity/activity_insights.c:1379
+#: pebble/src/services/activity/activity_insights.c:1421
 #, c-format
 msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
 msgstr "動得真棒！你今天走了 %d 步，比平常多了 %d%%。明天再接再厲，繼續大放異彩吧 😀"
 
-#: pebble/src/services/activity/activity_insights.c:1381
+#: pebble/src/services/activity/activity_insights.c:1423
 #, c-format
 msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
 msgstr "嘿，大明星 🎤！你今天走了 %d 步，比平常多了 %d%%。沒什麼能阻止你！"
 
-#: pebble/src/services/activity/activity_insights.c:1383
+#: pebble/src/services/activity/activity_insights.c:1425
 #, c-format
 msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
 msgstr "我們都快跟不上你了！你今天走了 %d 步，比平常多了 %d%%。你現在正火力全開 🔥"
 
-#: pebble/src/services/activity/activity_insights.c:1386
+#: pebble/src/services/activity/activity_insights.c:1428
 #, c-format
 msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
 msgstr "你今天走了 %d 步，比平常多了 %d%%。你竟然超越了自己！帥到掉麥"
 
-#: pebble/src/services/activity/activity_insights.c:1395
+#: pebble/src/services/activity/activity_insights.c:1437
 #, c-format
 msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
 msgstr "你今天走了 %d 步；繼續保持下去！多動一動，整個人都會更有精神。明天再試著超越平常的步數吧"
 
-#: pebble/src/services/activity/activity_insights.c:1398
+#: pebble/src/services/activity/activity_insights.c:1440
 #, c-format
 msgid "Good job! You walked %d steps today–do it again tomorrow."
 msgstr "做得好！你今天走了 %d 步 - 明天再接再厲吧"
 
-#: pebble/src/services/activity/activity_insights.c:1399
+#: pebble/src/services/activity/activity_insights.c:1441
 #, c-format
 msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
 msgstr "有人動起來啦 👊 你今天走了 %d 步，繼續保持現在的狀態！"
 
-#: pebble/src/services/activity/activity_insights.c:1402
+#: pebble/src/services/activity/activity_insights.c:1444
 #, c-format
 msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
 msgstr "你繼續走，我們就繼續幫你記錄！你今天已經走了 %d 步。繼續保持這股勁，火力全開！"
 
-#: pebble/src/services/activity/activity_insights.c:1411
+#: pebble/src/services/activity/activity_insights.c:1453
 #, c-format
 msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
 msgstr "你今天走了 %d 步，比平常少了 %d%%。明天試著多動一動吧 - 你一定做得到！"
 
-#: pebble/src/services/activity/activity_insights.c:1414
+#: pebble/src/services/activity/activity_insights.c:1456
 #, c-format
 msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
 msgstr "你今天走了 %d 步，比平常少了 %d%%。多動一動，整個人會超有活力 - 明天再接再厲，回到平常的步調吧！"
 
-#: pebble/src/services/activity/activity_insights.c:1416
+#: pebble/src/services/activity/activity_insights.c:1458
 #, c-format
 msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
 msgstr "你今天走了 %d 步，比平常少了 %d%%。別擔心，明天很快就到了 😀"
 
-#: pebble/src/services/activity/activity_insights.c:1418
+#: pebble/src/services/activity/activity_insights.c:1460
 #, c-format
 msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
 msgstr "你今天走了 %d 步，比平常少了 %d%%，別給自己太大壓力。明天再接再厲，一定能突破自己 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1425
+#: pebble/src/services/activity/activity_insights.c:1467
 #, c-format
 msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
 msgstr "你今天走了 %d 步。別擔心，很快就能恢復步調了 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1427
+#: pebble/src/services/activity/activity_insights.c:1469
 #, c-format
 msgid "You walked %d steps today. Good news is the sky's the limit!"
 msgstr "你今天走了 %d 步。好消息是，你還有無限進步的空間！"
 
-#: pebble/src/services/activity/activity_insights.c:1428
+#: pebble/src/services/activity/activity_insights.c:1470
 #, c-format
 msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
 msgstr "你今天走了 %d 步。明天試著再多走幾步吧 - 讓我們看看你的實力！"
 
 #. / Sleep notification on wake up, slept under 6 hours
-#: pebble/src/services/activity/activity_insights.c:1479
+#: pebble/src/services/activity/activity_insights.c:1521
 #, c-format
 msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
 msgstr "昨晚睡不夠嗎？你只睡了 %d 小時 %d 分鐘。大多數成年人至少需要睡 7 小時，今晚試著早點睡吧！"
 
-#: pebble/src/services/activity/activity_insights.c:1481
+#: pebble/src/services/activity/activity_insights.c:1523
 #, c-format
 msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
 msgstr "你昨晚睡了 %d 小時 %d 分鐘。充足的睡眠讓你每天更有活力，今晚再多睡一點吧 😉"
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
-#: pebble/src/services/activity/activity_insights.c:1489
+#: pebble/src/services/activity/activity_insights.c:1531
 #, c-format
 msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr "你昨晚睡了 %d 小時 %d 分鐘。就差一點了！今晚再多睡一下就更好了"
 
-#: pebble/src/services/activity/activity_insights.c:1491
+#: pebble/src/services/activity/activity_insights.c:1533
 #, c-format
 msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
 msgstr "早安！你昨晚睡了 %d 小時 %d 分鐘。如果能再多睡一點，精神會更好喔！"
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
-#: pebble/src/services/activity/activity_insights.c:1499
+#: pebble/src/services/activity/activity_insights.c:1541
 #, c-format
 msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
 msgstr "你昨晚睡了 %d 小時 %d 分鐘。之前睡不夠的話，偶爾多睡一點也不錯，不過最重要的還是養成規律的睡眠習慣"
 
-#: pebble/src/services/activity/activity_insights.c:1501
+#: pebble/src/services/activity/activity_insights.c:1543
 #, c-format
 msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr "昨晚睡得不錯吧？你睡了 %d 小時 %d 分鐘。充足的睡眠有助於身體恢復，不過大多數成年人睡 7 到 9 小時就很足夠了"
 
-#: pebble/src/services/activity/activity_insights.c:1510
+#: pebble/src/services/activity/activity_insights.c:1552
 #, c-format
 msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
 msgstr "你昨晚睡了 %d 小時 %d 分鐘。這次睡得很久呢！補充睡眠有助於身體恢復，但養成固定的睡覺和起床時間，精神會更好喔！"
 
-#: pebble/src/services/activity/activity_insights.c:1513
+#: pebble/src/services/activity/activity_insights.c:1555
 #, c-format
 msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
 msgstr "你昨晚睡了 %d 小時 %d 分鐘，比一般成年人需要的時間還久。偶爾多睡一點沒關係，但記得保持規律作息喔！"
 
 #. / Playful sleep notification on wake up, slept under 6 hours
-#: pebble/src/services/activity/activity_insights.c:1522
+#: pebble/src/services/activity/activity_insights.c:1564
 #, c-format
 msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1524
+#: pebble/src/services/activity/activity_insights.c:1566
 #, c-format
 msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
-#: pebble/src/services/activity/activity_insights.c:1532
+#: pebble/src/services/activity/activity_insights.c:1574
 #, c-format
 msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1534
+#: pebble/src/services/activity/activity_insights.c:1576
 #, c-format
 msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
-#: pebble/src/services/activity/activity_insights.c:1542
+#: pebble/src/services/activity/activity_insights.c:1584
 #, c-format
 msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1544
+#: pebble/src/services/activity/activity_insights.c:1586
 #, c-format
 msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
-#: pebble/src/services/activity/activity_insights.c:1552
+#: pebble/src/services/activity/activity_insights.c:1594
 #, c-format
 msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
 msgstr ""
 
-#: pebble/src/services/activity/activity_insights.c:1554
+#: pebble/src/services/activity/activity_insights.c:1596
 #, c-format
 msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
 msgstr ""
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1565
+#: pebble/src/services/activity/activity_insights.c:1607
 #, c-format
 msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
 msgstr "神清氣爽嗎？你睡了 %d 小時 %d 分鐘，比平常多了 %d%%。精神滿滿地迎接今天吧 😃"
 
-#: pebble/src/services/activity/activity_insights.c:1568
+#: pebble/src/services/activity/activity_insights.c:1610
 #, c-format
 msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
 msgstr "你昨晚睡得超棒！你睡了 %d 小時 %d 分鐘，比平常多了 %d%%。繼續保持"
 
-#: pebble/src/services/activity/activity_insights.c:1571
+#: pebble/src/services/activity/activity_insights.c:1613
 #, c-format
 msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
 msgstr "起床囉！你睡了 %d 小時 %d 分鐘，比平常多了 %d%%。今晚再來一次吧，睡眠達人！"
 
-#: pebble/src/services/activity/activity_insights.c:1574
+#: pebble/src/services/activity/activity_insights.c:1616
 #, c-format
 msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
 msgstr "嗯... 昨晚睡得真不錯。你睡了 %d 小時 %d 分鐘，比平常多了 %d%%。一定感覺很棒吧！"
 
-#: pebble/src/services/activity/activity_insights.c:1577
+#: pebble/src/services/activity/activity_insights.c:1619
 #, c-format
 msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
 msgstr "你剛剛數了超多隻羊！你睡了 %d 小時 %d 分鐘，比平常多了 %d%%。太讚啦！"
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1587
+#: pebble/src/services/activity/activity_insights.c:1629
 #, c-format
 msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
 msgstr "早安～你睡了 %d 小時 %d 分鐘。每個美好的一天，都從一夜好眠開始... 就像昨晚這樣 😉 繼續保持下去！"
 
-#: pebble/src/services/activity/activity_insights.c:1590
+#: pebble/src/services/activity/activity_insights.c:1632
 #, c-format
 msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
 msgstr "早安！你睡了 %d 小時 %d 分鐘。持之以恆是關鍵，繼續保持現在的好習慣吧 😃"
 
-#: pebble/src/services/activity/activity_insights.c:1593
+#: pebble/src/services/activity/activity_insights.c:1635
 #, c-format
 msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
 msgstr "你的睡眠表現超棒！你睡了 %d 小時 %d 分鐘。把好好睡覺變成每天晚上的習慣吧，你值得擁有這樣的好眠"
 
-#: pebble/src/services/activity/activity_insights.c:1595
+#: pebble/src/services/activity/activity_insights.c:1637
 #, c-format
 msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
 msgstr "感覺不錯嗎？你睡了 %d 小時 %d 分鐘。現在沒什麼能阻止你了 👊"
 
 #. / Sleep notification on wake up, slept below their typical sleep duration
-#: pebble/src/services/activity/activity_insights.c:1604
+#: pebble/src/services/activity/activity_insights.c:1646
 #, c-format
 msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
 msgstr "嘿，瞌睡蟲。你睡了 %d 小時 %d 分鐘，比平常少了 %d%%。今晚試著多睡一點吧！"
 
-#: pebble/src/services/activity/activity_insights.c:1607
+#: pebble/src/services/activity/activity_insights.c:1649
 #, c-format
 msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
 msgstr "還有點昏昏沉沉嗎？你睡了 %d 小時 %d 分鐘，比平常少了 %d%%。睡眠對你做的每件事都很重要 - 今晚試著多睡一點吧！"
 
-#: pebble/src/services/activity/activity_insights.c:1610
+#: pebble/src/services/activity/activity_insights.c:1652
 #, c-format
 msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
 msgstr "新的一天開始了！你睡了 %d 小時 %d 分鐘，比平常少了 %d%%。不算太理想，但今晚還有機會好好補回來"
 
-#: pebble/src/services/activity/activity_insights.c:1613
+#: pebble/src/services/activity/activity_insights.c:1655
 #, c-format
 msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
 msgstr "早～安！你睡了 %d 小時 %d 分鐘，比平常少了 %d%%。今天就放手一搏，然後再回床上好好補眠吧 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1620
+#: pebble/src/services/activity/activity_insights.c:1662
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
 msgstr "你睡了 %d 小時 %d 分鐘，比平常少了 %d%%。充足的睡眠才能讓好點子源源不絕 - 今晚多睡一點，怎麼樣？"
 
-#: pebble/src/services/activity/activity_insights.c:1622
+#: pebble/src/services/activity/activity_insights.c:1664
 #, c-format
 msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
 msgstr "你只睡了 %d 小時 %d 分鐘，比平常少了 %d%%。我們知道你很忙，但今晚試著多睡一點吧。我們相信你 😉"
 
-#: pebble/src/services/activity/activity_insights.c:1624
+#: pebble/src/services/activity/activity_insights.c:1666
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
 msgstr "你睡了 %d 小時 %d 分鐘，比平常少了 %d%%。我們知道偶爾會有狀況；今晚再接再厲，好好睡一覺吧"
 
-#: pebble/src/services/activity/activity_insights.c:1711
+#: pebble/src/services/activity/activity_insights.c:1753
 #, c-format
 msgid "%u Steps"
 msgstr "%u 步"
 
-#: pebble/src/services/activity/activity_insights.c:1790
+#: pebble/src/services/activity/activity_insights.c:1831
 msgid "Didn’t that walk feel good?"
 msgstr "剛才那段散步感覺很棒吧？"
 
-#: pebble/src/services/activity/activity_insights.c:1791
+#: pebble/src/services/activity/activity_insights.c:1832
 msgid "Way to keep it active!"
 msgstr "繼續保持活力，做得好！"
 
-#: pebble/src/services/activity/activity_insights.c:1792
+#: pebble/src/services/activity/activity_insights.c:1833
 msgid "You got the moves!"
 msgstr "你太會動了！"
 
-#: pebble/src/services/activity/activity_insights.c:1793
+#: pebble/src/services/activity/activity_insights.c:1834
 msgid "Gettin' your step on?"
 msgstr "走起來了嗎？"
 
-#: pebble/src/services/activity/activity_insights.c:1803
+#: pebble/src/services/activity/activity_insights.c:1844
 msgid "Feelin' hot? Cause you're on 🔥"
 msgstr "全身發燙嗎？因為你現在火力全開 🔥"
 
-#: pebble/src/services/activity/activity_insights.c:1804
+#: pebble/src/services/activity/activity_insights.c:1845
 msgid "Hey lightning bolt, way to go!"
 msgstr "嘿，閃電俠，幹得漂亮！"
 
-#: pebble/src/services/activity/activity_insights.c:1805
+#: pebble/src/services/activity/activity_insights.c:1846
 msgid "You're a machine!"
 msgstr "你根本就是台永動機！"
 
-#: pebble/src/services/activity/activity_insights.c:1806
+#: pebble/src/services/activity/activity_insights.c:1847
 msgid "Hey speedster, we can barely keep up!"
 msgstr "嘿，飛毛腿，我們都快跟不上你了！"
 
-#: pebble/src/services/activity/activity_insights.c:1807
+#: pebble/src/services/activity/activity_insights.c:1848
 msgid "Way to show us what you're made of 👊"
 msgstr "展現你的實力給我們看吧 👊"
 
-#: pebble/src/services/activity/activity_insights.c:1817
+#: pebble/src/services/activity/activity_insights.c:1858
 msgid "Workin' up a sweat?"
 msgstr "正在揮汗如雨嗎？"
 
-#: pebble/src/services/activity/activity_insights.c:1818
+#: pebble/src/services/activity/activity_insights.c:1859
 msgid "Well done 💪"
 msgstr "做得好 💪"
 
-#: pebble/src/services/activity/activity_insights.c:1819
+#: pebble/src/services/activity/activity_insights.c:1860
 msgid "Endorphin rush?"
 msgstr "腦內啡爆表？"
 
-#: pebble/src/services/activity/activity_insights.c:1820
+#: pebble/src/services/activity/activity_insights.c:1861
 msgid "Can't stop, won't stop 👊"
 msgstr "停不下來，也絕不停止 👊"
 
-#: pebble/src/services/activity/activity_insights.c:1821
+#: pebble/src/services/activity/activity_insights.c:1862
 msgid "Keepin' that heart healthy! ❤"
 msgstr "持續保持心臟健康！❤"
 
-#: pebble/src/services/activity/activity_insights.c:1850
-#: pebble/src/services/activity/activity_insights.c:1942
-#: pebble/src/services/activity/activity_insights.c:1949
-#: pebble/src/services/activity/activity_insights.c:1956
+#: pebble/src/services/activity/activity_insights.c:1891
+#: pebble/src/services/activity/activity_insights.c:1983
+#: pebble/src/services/activity/activity_insights.c:1990
+#: pebble/src/services/activity/activity_insights.c:1997
 #, c-format
 msgid "%d Min"
 msgstr "%d 分鐘"
 
-#: pebble/src/services/activity/activity_insights.c:1879
+#: pebble/src/services/activity/activity_insights.c:1920
 msgid "Avg Pace"
 msgstr "平均配速"
 
-#: pebble/src/services/activity/activity_insights.c:1895
+#: pebble/src/services/activity/activity_insights.c:1936
 msgid "Distance"
 msgstr "距離"
 
-#: pebble/src/services/activity/activity_insights.c:1907
+#: pebble/src/services/activity/activity_insights.c:1948
 msgid "Steps"
 msgstr "步數"
 
-#: pebble/src/services/activity/activity_insights.c:1921
+#: pebble/src/services/activity/activity_insights.c:1962
 msgid "Active Calories"
 msgstr "消耗卡路里"
 
-#: pebble/src/services/activity/activity_insights.c:1934
+#: pebble/src/services/activity/activity_insights.c:1975
 msgid "Avg HR"
 msgstr "平均心跳"
 
@@ -3548,89 +3548,89 @@ msgstr "%d.%d"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1461
+#: pebble/src/services/alarms/alarm.c:1462
 msgid "EVERY DAY"
 msgstr "每天"
 
 #. / A frequency option for alarms, i.e. the alarm would go off every
 #. / day. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1465 pebble/src/ui/day_picker.c:49
+#: pebble/src/services/alarms/alarm.c:1466 pebble/src/ui/day_picker.c:49
 msgid "Every Day"
 msgstr "每日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1471
+#: pebble/src/services/alarms/alarm.c:1472
 msgid "WEEKDAYS"
 msgstr "平日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / every weekday. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1475 pebble/src/ui/day_picker.c:50
+#: pebble/src/services/alarms/alarm.c:1476 pebble/src/ui/day_picker.c:50
 msgid "Weekdays"
 msgstr "工作日"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1481
+#: pebble/src/services/alarms/alarm.c:1482
 msgid "WEEKENDS"
 msgstr "週末"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / each day on the weekend. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1485 pebble/src/ui/day_picker.c:51
+#: pebble/src/services/alarms/alarm.c:1486 pebble/src/ui/day_picker.c:51
 msgid "Weekends"
 msgstr "週末"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1492
+#: pebble/src/services/alarms/alarm.c:1493
 msgid "ONCE"
 msgstr "一次"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / one time ever. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1496
+#: pebble/src/services/alarms/alarm.c:1497
 msgid "Once"
 msgstr "單次"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1503
+#: pebble/src/services/alarms/alarm.c:1504
 msgid "CUSTOM"
 msgstr "自訂"
 
 #. / A frequency option for alarms, i.e. the alarm would only go off
 #. / on a custom choice of days. Respect capitalization!
-#: pebble/src/services/alarms/alarm.c:1507 pebble/src/ui/day_picker.c:52
+#: pebble/src/services/alarms/alarm.c:1508 pebble/src/ui/day_picker.c:52
 msgid "Custom"
 msgstr "自訂"
 
-#: pebble/src/services/alarms/alarm.c:1524
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Sundays"
 msgstr "每週日"
 
-#: pebble/src/services/alarms/alarm.c:1524
+#: pebble/src/services/alarms/alarm.c:1525
 msgid "Mondays"
 msgstr "每週一"
 
-#: pebble/src/services/alarms/alarm.c:1525
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Tuesdays"
 msgstr "每週二"
 
-#: pebble/src/services/alarms/alarm.c:1525
+#: pebble/src/services/alarms/alarm.c:1526
 msgid "Wednesdays"
 msgstr "每週三"
 
-#: pebble/src/services/alarms/alarm.c:1526
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Thursdays"
 msgstr "每週四"
 
-#: pebble/src/services/alarms/alarm.c:1526
+#: pebble/src/services/alarms/alarm.c:1527
 msgid "Fridays"
 msgstr "每週五"
 
-#: pebble/src/services/alarms/alarm.c:1527
+#: pebble/src/services/alarms/alarm.c:1528
 msgid "Saturdays"
 msgstr "每週六"
 
@@ -3658,205 +3658,205 @@ msgstr "鈴聲"
 msgid "Chime"
 msgstr "鐘聲"
 
-#: pebble/src/services/clock/service.c:595
-#: pebble/src/services/clock/service.c:898
-#: pebble/tests/unit/support/fakes/fake_clock.c:47
+#: pebble/src/services/clock/service.c:667
+#: pebble/src/services/clock/service.c:978
+#: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%R"
 msgstr "%R"
 
-#: pebble/src/services/clock/service.c:595
-#: pebble/tests/unit/support/fakes/fake_clock.c:47
+#: pebble/src/services/clock/service.c:667
+#: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%l:%M"
 msgstr "%l:%M"
 
-#: pebble/src/services/clock/service.c:607
-#: pebble/tests/unit/support/fakes/fake_clock.c:59
+#: pebble/src/services/clock/service.c:679
+#: pebble/tests/unit/support/fakes/fake_clock.c:64
 #, c-format
 msgid "%p"
 msgstr "%p"
 
-#: pebble/src/services/clock/service.c:623
+#: pebble/src/services/clock/service.c:695
 #: pebble/src/services/timeline/timeline_layout.c:439
 msgid "All day"
 msgstr "全天"
 
-#: pebble/src/services/clock/service.c:636
-#: pebble/src/services/clock/service.c:648
-#: pebble/src/services/clock/service.c:1004
+#: pebble/src/services/clock/service.c:708
+#: pebble/src/services/clock/service.c:720
+#: pebble/src/services/clock/service.c:1084
 msgid "Now"
 msgstr "現在"
 
-#: pebble/src/services/clock/service.c:640
+#: pebble/src/services/clock/service.c:712
 msgid " MIN. TO"
 msgstr " 分鐘後"
 
-#: pebble/src/services/clock/service.c:826
-#: pebble/src/services/clock/service.c:908
-#: pebble/src/services/clock/service.c:916
+#: pebble/src/services/clock/service.c:906
+#: pebble/src/services/clock/service.c:988
+#: pebble/src/services/clock/service.c:996
 msgid "Yesterday"
 msgstr "昨天"
 
-#: pebble/src/services/clock/service.c:831
-#: pebble/src/services/clock/service.c:946
-#: pebble/src/services/clock/service.c:954
+#: pebble/src/services/clock/service.c:911
+#: pebble/src/services/clock/service.c:1026
+#: pebble/src/services/clock/service.c:1034
 #, c-format
 msgid "%A"
 msgstr "%A"
 
-#: pebble/src/services/clock/service.c:834
+#: pebble/src/services/clock/service.c:914
 msgid "%B %d"
 msgstr "%B %d"
 
-#: pebble/src/services/clock/service.c:894
+#: pebble/src/services/clock/service.c:974
 msgid "%l:%M %p"
 msgstr "%l:%M %p"
 
-#: pebble/src/services/clock/service.c:906
+#: pebble/src/services/clock/service.c:986
 msgid "Yesterday, %l:%M %p"
 msgstr "昨天 %l:%M %p"
 
-#: pebble/src/services/clock/service.c:914
+#: pebble/src/services/clock/service.c:994
 msgid "Yesterday, %R"
 msgstr "昨天 %R"
 
-#: pebble/src/services/clock/service.c:925
+#: pebble/src/services/clock/service.c:1005
 msgid "%b %e, %l:%M %p"
 msgstr "%b %e, %l:%M %p"
 
-#: pebble/src/services/clock/service.c:933
+#: pebble/src/services/clock/service.c:1013
 msgid "%b %e, %R"
 msgstr "%b %e, %R"
 
-#: pebble/src/services/clock/service.c:944
+#: pebble/src/services/clock/service.c:1024
 msgid "%a, %l:%M %p"
 msgstr "%a, %l:%M %p"
 
-#: pebble/src/services/clock/service.c:952
+#: pebble/src/services/clock/service.c:1032
 msgid "%a, %R"
 msgstr "%a, %R"
 
-#: pebble/src/services/clock/service.c:981
+#: pebble/src/services/clock/service.c:1061
 #, c-format
 msgid "%lu H AGO"
 msgstr "%lu 小時前"
 
-#: pebble/src/services/clock/service.c:983
+#: pebble/src/services/clock/service.c:1063
 msgid "An hour ago"
 msgstr "1 小時前"
 
-#: pebble/src/services/clock/service.c:985
+#: pebble/src/services/clock/service.c:1065
 #, c-format
 msgid "%lu hours ago"
 msgstr "%lu 小時前"
 
-#: pebble/src/services/clock/service.c:995
+#: pebble/src/services/clock/service.c:1075
 #, c-format
 msgid "%lu MIN AGO"
 msgstr "%lu 分前"
 
-#: pebble/src/services/clock/service.c:997
+#: pebble/src/services/clock/service.c:1077
 #, c-format
 msgid "%lu minute ago"
 msgstr "%lu 分鐘前"
 
-#: pebble/src/services/clock/service.c:999
+#: pebble/src/services/clock/service.c:1079
 #, c-format
 msgid "%lu minutes ago"
 msgstr "%lu 分鐘前"
 
-#: pebble/src/services/clock/service.c:1004
+#: pebble/src/services/clock/service.c:1084
 msgid "NOW"
 msgstr "現在"
 
-#: pebble/src/services/clock/service.c:1013
+#: pebble/src/services/clock/service.c:1093
 #, c-format
 msgid "IN %lu MIN"
 msgstr "%lu 分鐘後"
 
-#: pebble/src/services/clock/service.c:1015
+#: pebble/src/services/clock/service.c:1095
 #, c-format
 msgid "In %lu minute"
 msgstr "%lu 分鐘後"
 
-#: pebble/src/services/clock/service.c:1017
+#: pebble/src/services/clock/service.c:1097
 #, c-format
 msgid "In %lu minutes"
 msgstr "%lu 分鐘後"
 
-#: pebble/src/services/clock/service.c:1027
+#: pebble/src/services/clock/service.c:1107
 #, c-format
 msgid "IN %lu H"
 msgstr "%lu 小時後"
 
-#: pebble/src/services/clock/service.c:1029
+#: pebble/src/services/clock/service.c:1109
 #, c-format
 msgid "In %lu hour"
 msgstr "%lu 小時後"
 
-#: pebble/src/services/clock/service.c:1031
+#: pebble/src/services/clock/service.c:1111
 #, c-format
 msgid "In %lu hours"
 msgstr "%lu 小時後"
 
-#: pebble/src/services/clock/service.c:1042
-#: pebble/src/services/clock/service.c:1046
-#: pebble/tests/unit/support/fakes/fake_clock.c:98
+#: pebble/src/services/clock/service.c:1122
+#: pebble/src/services/clock/service.c:1126
+#: pebble/tests/unit/support/fakes/fake_clock.c:103
 #, c-format
 msgid "%m/%d"
 msgstr "%m/%d"
 
-#: pebble/src/services/clock/service.c:1055
+#: pebble/src/services/clock/service.c:1135
 #, c-format
 msgid "%b "
 msgstr "%b "
 
-#: pebble/src/services/clock/service.c:1055
+#: pebble/src/services/clock/service.c:1135
 msgid "%B "
 msgstr "%B "
 
-#: pebble/src/services/clock/service.c:1059
+#: pebble/src/services/clock/service.c:1139
 #, c-format
 msgid "%e"
 msgstr "%e"
 
-#: pebble/src/services/clock/service.c:1110
+#: pebble/src/services/clock/service.c:1190
 msgid "this morning"
 msgstr "今天早上"
 
-#: pebble/src/services/clock/service.c:1111
+#: pebble/src/services/clock/service.c:1191
 msgid "this afternoon"
 msgstr "今天下午"
 
-#: pebble/src/services/clock/service.c:1112
+#: pebble/src/services/clock/service.c:1192
 msgid "this evening"
 msgstr "今天傍晚"
 
-#: pebble/src/services/clock/service.c:1113
+#: pebble/src/services/clock/service.c:1193
 msgid "tonight"
 msgstr "今天晚上"
 
-#: pebble/src/services/clock/service.c:1114
+#: pebble/src/services/clock/service.c:1194
 msgid "tomorrow morning"
 msgstr "明天早上"
 
-#: pebble/src/services/clock/service.c:1115
+#: pebble/src/services/clock/service.c:1195
 msgid "tomorrow afternoon"
 msgstr "明天下午"
 
-#: pebble/src/services/clock/service.c:1116
+#: pebble/src/services/clock/service.c:1196
 msgid "tomorrow evening"
 msgstr "明天傍晚"
 
-#: pebble/src/services/clock/service.c:1117
+#: pebble/src/services/clock/service.c:1197
 msgid "tomorrow night"
 msgstr "明天晚上"
 
-#: pebble/src/services/clock/service.c:1118
-#: pebble/src/services/clock/service.c:1119
+#: pebble/src/services/clock/service.c:1198
+#: pebble/src/services/clock/service.c:1199
 msgid "the day after tomorrow"
 msgstr "後天"
 
-#: pebble/src/services/clock/service.c:1120
+#: pebble/src/services/clock/service.c:1200
 msgid "the foreseeable future"
 msgstr "未來一段時間"
 
@@ -3928,84 +3928,84 @@ msgstr "開始 "
 msgid "Broadcaster"
 msgstr "廣播"
 
-#: pebble/src/services/timeline/timeline.c:700
+#: pebble/src/services/timeline/timeline.c:701
 msgid "Can't connect. Relaunch Pebble Time app on phone."
 msgstr "無法連線。請重啟手機上的 Pebble Time 應用程式"
 
-#: pebble/src/services/timeline/timeline.c:712
+#: pebble/src/services/timeline/timeline.c:713
 msgid "Removed"
 msgstr "已移除"
 
-#: pebble/src/services/timeline/timeline.c:722
-#: pebble/src/services/timeline/timeline.c:741
+#: pebble/src/services/timeline/timeline.c:723
+#: pebble/src/services/timeline/timeline.c:742
 msgid "Dismissed"
 msgstr "已略過"
 
-#: pebble/src/services/timeline/timeline.c:745
+#: pebble/src/services/timeline/timeline.c:746
 msgid "Deleted"
 msgstr "已刪除"
 
-#: pebble/src/services/timeline/timeline.c:772
+#: pebble/src/services/timeline/timeline.c:773
 msgid "Thanks!"
 msgstr "謝啦！"
 
-#: pebble/src/services/timeline/timeline.c:926
+#: pebble/src/services/timeline/timeline.c:927
 msgid "Calendar"
 msgstr "行事曆"
 
-#: pebble/src/services/timeline/timeline.c:934
+#: pebble/src/services/timeline/timeline.c:935
 msgid "Reminders"
 msgstr "提醒"
 
-#: pebble/src/services/timeline/timeline.c:946
+#: pebble/src/services/timeline/timeline.c:947
 msgid "Intercom"
 msgstr "通訊"
 
-#: pebble/src/services/timeline/timeline_actions.c:711
+#: pebble/src/services/timeline/timeline_actions.c:713
 msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
 msgstr "在任一則通知按住選擇鍵兩秒，可快速略過所有通知"
 
-#: pebble/src/services/timeline/timeline_actions.c:799
+#: pebble/src/services/timeline/timeline_actions.c:802
 msgid "Ok"
 msgstr "OK"
 
-#: pebble/src/services/timeline/timeline_actions.c:800
+#: pebble/src/services/timeline/timeline_actions.c:803
 msgid "Yes"
 msgstr "好的"
 
-#: pebble/src/services/timeline/timeline_actions.c:801
+#: pebble/src/services/timeline/timeline_actions.c:804
 msgid "No"
 msgstr "不要"
 
-#: pebble/src/services/timeline/timeline_actions.c:802
+#: pebble/src/services/timeline/timeline_actions.c:805
 msgid "Call me"
 msgstr "打給我"
 
-#: pebble/src/services/timeline/timeline_actions.c:803
+#: pebble/src/services/timeline/timeline_actions.c:806
 msgid "Call you later"
 msgstr "等等打給你"
 
-#: pebble/src/services/timeline/timeline_actions.c:922
+#: pebble/src/services/timeline/timeline_actions.c:925
 msgid "Reply with Voice"
 msgstr "用語音回覆"
 
-#: pebble/src/services/timeline/timeline_actions.c:923
+#: pebble/src/services/timeline/timeline_actions.c:926
 msgid "Voice"
 msgstr "語音"
 
-#: pebble/src/services/timeline/timeline_actions.c:933
+#: pebble/src/services/timeline/timeline_actions.c:936
 msgid "Canned messages"
 msgstr "預設訊息"
 
-#: pebble/src/services/timeline/timeline_actions.c:937
+#: pebble/src/services/timeline/timeline_actions.c:940
 msgid "Emoji"
 msgstr "Emoji"
 
-#: pebble/src/services/timeline/timeline_actions.c:1041
+#: pebble/src/services/timeline/timeline_actions.c:1044
 msgid "In 15 minutes"
 msgstr "15 分鐘後"
 
-#: pebble/src/services/timeline/timeline_actions.c:1045
+#: pebble/src/services/timeline/timeline_actions.c:1048
 msgid "Later today"
 msgstr "今天稍晚"
 
