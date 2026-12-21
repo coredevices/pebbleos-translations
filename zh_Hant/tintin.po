@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-18 05:26+0000\nLast-Translator: Allen Sun <josesun@gmail.com>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-21 10:26+0000\nLast-Translator: Allen Sun <josesun@gmail.com>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -1210,7 +1210,7 @@ msgstr "步行"
 #: pebble/apps/normal/system/workout/utils.c:95
 #: pebble/apps/normal/system/workout/workout.c:278
 msgid "Workout"
-msgstr "鍛練"
+msgstr "運動"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1920
 msgid "Avg Pace"
@@ -2172,7 +2172,7 @@ msgstr ""
 #: pebble/apps/normal/system/health/ui.c:35
 #, c-format
 msgid "TYPICAL %s"
-msgstr "%s 平常值"
+msgstr "週%s 通常值"
 
 #. / Shown when the current temperature is unknown
 #: pebble/apps/normal/system/launcher/default/app_glance_weather.c:117
@@ -3860,7 +3860,7 @@ msgstr "完成"
 
 #: pebble/apps/normal/system/workout/active.c:545
 msgid "END WORKOUT?"
-msgstr "要結束鍛練嗎？"
+msgstr "要結束運動嗎？"
 
 #: pebble/apps/normal/system/workout/active.c:549
 msgid "PAUSED"
@@ -3961,7 +3961,7 @@ msgstr "測量中"
 #: pebble/apps/normal/system/workout/countdown.c:87
 #: pebble/apps/normal/system/workout/summary.c:62
 msgid "WORKOUT"
-msgstr "鍛練"
+msgstr "運動"
 
 #: pebble/apps/normal/system/workout/countdown.c:109
 msgid "GO!"
@@ -3969,24 +3969,22 @@ msgstr "開始！"
 
 #: pebble/apps/normal/system/workout/utils.c:20
 msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
-msgstr "還在流汗嗎？你的鍛練目前仍在進行中，打開鍛練程式可以選擇繼續鍛練"
+msgstr "還在流汗嗎？運動仍在進行中，即將自動結束。開啟運動畫面即可繼續記錄"
 
 #: pebble/apps/normal/system/workout/utils.c:36
 msgid "End Workout"
-msgstr "結束鍛練"
+msgstr "結束運動"
 
 #: pebble/apps/normal/system/workout/utils.c:42
 msgid "Open Workout"
-msgstr "開啟鍛練"
+msgstr "開啟運動"
 
 #. / Workout automatically detected dialog text
 #: pebble/apps/normal/system/workout/utils.c:119
 msgid ""
 "Workout\n"
 "Detected"
-msgstr ""
-"已偵測到\n"
-"鍛練"
+msgstr "已偵測到\n運動"
 
 #. / Walk automatically detected dialog text
 #: pebble/apps/normal/system/workout/utils.c:122
