@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-21 12:26+0000\nLast-Translator: Andy Pan <andy0130tw@yahoo.com.tw>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-21 12:26+0000\nLast-Translator: Allen Sun <josesun@gmail.com>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -996,40 +996,40 @@ msgstr "新的一天，重新出發！你昨晚睡了 %d 小時 %d 分鐘。今�
 #: pebble/apps/common/services/activity/activity_insights.c:1566
 #, c-format
 msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
-msgstr ""
+msgstr "早安！昨晚睡了 %d 小時 %d 分鐘。大多數成年人至少需要 7 小時的睡眠，今晚早點睡，明天精神更好 👊"
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/apps/common/services/activity/activity_insights.c:1574
 #, c-format
 msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
-msgstr ""
+msgstr "快充飽電了！你昨晚睡了 %d 小時 %d 分鐘。今晚再多睡一點，補足睡眠 😴"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1576
 #, c-format
 msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
-msgstr ""
+msgstr "只差一點點！昨晚睡了 %d 小時 %d 分鐘，今晚再多睡一會兒，明天就能恢復最佳狀態 😃"
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/apps/common/services/activity/activity_insights.c:1584
 #, c-format
 msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
-msgstr ""
+msgstr "昨晚睡得真好！你睡了 %d 小時 %d 分鐘，正好補足睡眠，記得繼續保持規律作息"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1586
 #, c-format
 msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
-msgstr ""
+msgstr "嗯……昨晚睡得真久。你睡了 %d 小時 %d 分鐘。多睡一點有助於身體恢復，不過大多數成年人每天睡 7 到 9 小時就夠了"
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
 #: pebble/apps/common/services/activity/activity_insights.c:1594
 #, c-format
 msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
-msgstr ""
+msgstr "哇，昨晚睡得真久！你睡了 %d 小時 %d 分鐘。補補眠很好，但保持固定的睡覺和起床時間，才能讓身體維持最佳狀態"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1596
 #, c-format
 msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
-msgstr ""
+msgstr "昨晚一定睡得很熟吧！你睡了 %d 小時 %d 分鐘，比大多數成年人所需的睡眠時間還長。偶爾補眠沒問題，但還是盡量保持規律作息"
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
 #: pebble/apps/common/services/activity/activity_insights.c:1607
@@ -2126,7 +2126,7 @@ msgstr "今日心跳區間"
 #. / Heading above the time spent in each heart rate zone today
 #: pebble/apps/normal/system/health/hr_detail_card.c:116
 msgid "TIME IN ZONES"
-msgstr ""
+msgstr "心跳各區時間"
 
 #: pebble/apps/normal/system/health/hr_summary_card.c:137
 #: pebble/apps/normal/system/workout/active.c:603
@@ -2140,17 +2140,15 @@ msgstr "於手機應用程式中啟用心跳監測"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:192
 msgid "Awake"
-msgstr ""
+msgstr "清醒"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:193
-#, fuzzy
-#| msgid "Bright"
 msgid "Light"
-msgstr "較亮"
+msgstr "淺眠"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:194
 msgid "Deep"
-msgstr ""
+msgstr "深眠"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:290
 msgid "SLEEP SESSION"
@@ -2279,7 +2277,7 @@ msgstr ""
 
 #: pebble/apps/normal/system/send_text/send_text.c:398
 msgid "Chat"
-msgstr ""
+msgstr "聊天"
 
 #: pebble/apps/normal/system/settings/activity_tracker.c:157
 msgid "No background apps"
@@ -2462,9 +2460,8 @@ msgid "High"
 msgstr "高"
 
 #: pebble/apps/normal/system/settings/display.c:136
-#, fuzzy
 msgid "Blinding"
-msgstr "超亮"
+msgstr "色盲"
 
 #: pebble/apps/normal/system/settings/display.c:167
 msgid "INTENSITY"
@@ -2658,10 +2655,8 @@ msgid "Touch Navigation"
 msgstr "觸控操作"
 
 #: pebble/apps/normal/system/settings/display.c:753
-#, fuzzy
-#| msgid "Sounds & Haptics"
 msgid "Touch Haptics"
-msgstr "音效與震動"
+msgstr "觸控震動"
 
 #: pebble/apps/normal/system/settings/display.c:778
 msgid "Legacy Apps"
@@ -2685,7 +2680,7 @@ msgstr "英里"
 
 #: pebble/apps/normal/system/settings/health.c:31
 msgid "Playful"
-msgstr ""
+msgstr "趣味"
 
 #: pebble/apps/normal/system/settings/health.c:42
 msgid "5 Minutes"
@@ -2720,7 +2715,7 @@ msgstr "已停用"
 #: pebble/apps/normal/system/settings/health.c:106
 #: pebble/apps/normal/system/settings/health.c:191
 msgid "Insights Style"
-msgstr ""
+msgstr "Insights 風格"
 
 #: pebble/apps/normal/system/settings/health.c:129
 #: pebble/apps/normal/system/settings/health.c:197
@@ -2835,11 +2830,11 @@ msgstr "大字粗體"
 
 #: pebble/apps/normal/system/settings/notifications.c:272
 msgid "Bigger & Bolder"
-msgstr ""
+msgstr "更大更粗體"
 
 #: pebble/apps/normal/system/settings/notifications.c:273
 msgid "Huge"
-msgstr ""
+msgstr "超大字"
 
 #. / Status bar title for the Notification Status Bar Style settings screen
 #: pebble/apps/normal/system/settings/notifications.c:295
@@ -3127,11 +3122,11 @@ msgstr "壓縮設定資料庫"
 
 #: pebble/apps/normal/system/settings/system.c:550
 msgid "HRM Test"
-msgstr ""
+msgstr "心跳測試"
 
 #: pebble/apps/normal/system/settings/system.c:553
 msgid "Hands-free Calls"
-msgstr ""
+msgstr "免持通話"
 
 #: pebble/apps/normal/system/settings/system.c:576
 msgid "10 back-button presses"
@@ -3359,11 +3354,11 @@ msgstr "音效與震動"
 
 #: pebble/apps/normal/system/settings/vibe_patterns.c:426
 msgid "Sounds"
-msgstr ""
+msgstr "音效"
 
 #: pebble/apps/normal/system/settings/vibe_patterns.c:428
 msgid "Vibrations"
-msgstr "震動提醒"
+msgstr "震動"
 
 #: pebble/apps/normal/system/timeline/timeline.c:946
 msgid "No events"
@@ -3391,7 +3386,7 @@ msgstr "關掉飛航模式？"
 msgid ""
 "Airplane Mode\n"
 "On"
-msgstr ""
+msgstr "飛航模式\n開啟"
 
 #: pebble/apps/normal/system/toggle/airplane_mode.c:29
 msgid ""
