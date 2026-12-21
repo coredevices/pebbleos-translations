@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-21 12:26+0000\nLast-Translator: Allen Sun <josesun@gmail.com>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-21 15:26+0000\nLast-Translator: Allen Sun <josesun@gmail.com>\nLanguage-Team: Chinese (Traditional Han script) <https://translate.repebble.com/projects/pebbleos/watch/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -3392,7 +3392,7 @@ msgstr "飛航模式\n開啟"
 msgid ""
 "Airplane Mode\n"
 "Off"
-msgstr ""
+msgstr "飛航模式\n關閉"
 
 #. / The Quick Launch action that toggles Airplane Mode.
 #: pebble/apps/normal/system/toggle/airplane_mode.c:55
@@ -3485,34 +3485,34 @@ msgstr "錶面"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:154
 msgid "Sunset at --:--"
-msgstr ""
+msgstr "日落時間: --:--"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:157
 #, c-format
 msgid "Sunset at %s"
-msgstr ""
+msgstr "日落時間: %s"
 
 #. / When the evening golden hour starts, unknown
 #: pebble/apps/normal/system/weather/expanded_view.c:165
 msgid "Golden hour: --:--"
-msgstr ""
+msgstr "黃金時段: --:--"
 
 #. / When the evening golden hour starts ("Golden hour: 5:41 PM")
 #: pebble/apps/normal/system/weather/expanded_view.c:169
 #, c-format
 msgid "Golden hour: %s"
-msgstr ""
+msgstr "黃金時段: %s"
 
 #. / The feels-like temperature when it is unknown
 #: pebble/apps/normal/system/weather/expanded_view.c:186
 msgid "Feels like --"
-msgstr ""
+msgstr "體感溫度: --"
 
 #. / The feels-like temperature, a label of its own: no full stop
 #: pebble/apps/normal/system/weather/expanded_view.c:191
 #, c-format
 msgid "Feels like %d°"
-msgstr ""
+msgstr "體感溫度: %d°"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:219
 msgid "Last updated --:--"
@@ -3527,17 +3527,17 @@ msgstr "上次更新時間 %s"
 #: pebble/apps/normal/system/weather/expanded_view.c:233
 msgctxt "SunsetCard"
 msgid "Sunset"
-msgstr ""
+msgstr "日落"
 
 #. / Label of the time the evening golden hour starts
 #: pebble/apps/normal/system/weather/expanded_view.c:237
 msgid "Golden hour"
-msgstr ""
+msgstr "黃金時段"
 
 #. / "Golden hour" abbreviated, for where the full label does not fit
 #: pebble/apps/normal/system/weather/expanded_view.c:239
 msgid "Golden hr"
-msgstr ""
+msgstr "黃金時段"
 
 #: pebble/apps/normal/system/weather/expanded_view.c:873
 #: pebble/apps/normal/system/weather/globe_view.c:3734
@@ -3600,119 +3600,119 @@ msgstr "無法取得地點資訊。要查看天氣請在 Pebble 手機應用程�
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:434
 msgid "Snow likely."
-msgstr ""
+msgstr "很可能會降雪，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:436
 msgid "Sleet likely."
-msgstr ""
+msgstr "很可能有雨夾雪，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:438
 msgid "Rain likely."
-msgstr ""
+msgstr "很可能會降雨，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:446
 msgid "Chance of snow."
-msgstr ""
+msgstr "有機會降雪，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:448
 msgid "Chance of sleet."
-msgstr ""
+msgstr "有機會有雨夾雪，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:450
 msgid "Chance of rain."
-msgstr ""
+msgstr "有機會降雨，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:493
 msgid "Hail."
-msgstr ""
+msgstr "有冰雹，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:495
 msgid "Chance of storms."
-msgstr ""
+msgstr "有機會有雷雨，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:497
 msgid "Heavy snow."
-msgstr ""
+msgstr "下大雪，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:499
 msgid "Heavy rain."
-msgstr ""
+msgstr "下大雨，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:501
 msgid "Wintry mix."
-msgstr ""
+msgstr "雨雪夾雜，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:503
 msgid "Flood risk."
-msgstr ""
+msgstr "可能會淹水，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:505
 msgid "Strong winds."
-msgstr ""
+msgstr "強風來臨，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:508
 msgid "Below freezing."
-msgstr ""
+msgstr "氣溫低於冰點，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:510
 msgid "Hard frost."
-msgstr ""
+msgstr "嚴重霜凍，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:513
 msgid "Feels freezing."
-msgstr ""
+msgstr "體感寒冷，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:513
 msgid "Feels below freezing."
-msgstr ""
+msgstr "體感低於冰點，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:515
 msgid "Heatwave."
-msgstr ""
+msgstr "熱浪來襲，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:517
 msgid "Very high UV."
-msgstr ""
+msgstr "紫外線超強，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:519
 msgid "High UV."
-msgstr ""
+msgstr "紫外線很強，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:522
 msgid "Poor visibility."
-msgstr ""
+msgstr "能見度很差，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:524
 msgid "High humidity."
-msgstr ""
+msgstr "濕度很高，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:530
 msgid "Windy."
-msgstr ""
+msgstr "風勢較大，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:539
 msgid "Clear skies."
-msgstr ""
+msgstr "晴朗無雲，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:541
 msgid "Light winds."
-msgstr ""
+msgstr "微風徐徐，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:544
 msgid "Calm breeze."
-msgstr ""
+msgstr "平靜微風，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:547
 msgid "Fair conditions."
-msgstr ""
+msgstr "天氣晴朗，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:549
 msgid "Mild conditions."
-msgstr ""
+msgstr "天氣舒適，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:551
 msgid "All clear."
-msgstr ""
+msgstr "萬里無雲，"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:561
 msgid "N"
@@ -3766,42 +3766,42 @@ msgstr "km/h"
 #: pebble/apps/normal/system/weather/weather_app_layout.c:607
 #, c-format
 msgid "%s %d%s."
-msgstr ""
+msgstr "吹%s風，風速 %d%s，"
 
 #. / Wind: direction, speed, unit ("Winds SW 12mph.")
 #: pebble/apps/normal/system/weather/weather_app_layout.c:610
 #, c-format
 msgid "Winds %s %d%s."
-msgstr ""
+msgstr "吹%s風，風速 %d%s，"
 
 #. / Wind after a warning about wind, no direction: speed, unit ("Light winds. 12mph.")
 #: pebble/apps/normal/system/weather/weather_app_layout.c:617
 #, c-format
 msgid "%d%s."
-msgstr ""
+msgstr "風速 %d%s，"
 
 #. / Wind, no direction: speed, unit ("Winds 12mph.")
 #: pebble/apps/normal/system/weather/weather_app_layout.c:620
 #, c-format
 msgid "Winds %d%s."
-msgstr ""
+msgstr "風速 %d%s，"
 
 #. / Chance of precipitation, abbreviated. It ends the description, so no full stop.
 #: pebble/apps/normal/system/weather/weather_app_layout.c:646
 #, c-format
 msgid "Precip. %d%%"
-msgstr ""
+msgstr "降水 %d%%"
 
 #. / Chance of precipitation. It ends the description, so no full stop.
 #: pebble/apps/normal/system/weather/weather_app_layout.c:649
 #, c-format
 msgid "Precipitation %d%%"
-msgstr ""
+msgstr "降水機率 %d%%"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:708
 #, c-format
 msgid "Precipitation %d%%."
-msgstr "降水機率 %d%%."
+msgstr "降水機率 %d%% 。"
 
 #. / The UV index when it is unknown
 #: pebble/apps/normal/system/weather/weather_app_layout.c:730
@@ -4004,19 +4004,19 @@ msgstr ""
 msgid ""
 "Workout\n"
 "Ended"
-msgstr "鍛練已結束"
+msgstr "運動\n已結束"
 
 #: pebble/apps/normal/system/workout/workout.c:195
 msgid "Workout requires the time to be synced. Please connect your phone."
-msgstr "鍛練前需要先同步時間，請連接手機"
+msgstr "運動前需要先同步時間，請連接手機"
 
 #: pebble/apps/normal/system/workout/workout.c:204
 msgid "Enable Pebble Health in the mobile app to track workouts"
-msgstr "於手機應用程式中啟用 Pebble Health 以便監測鍛練過程"
+msgstr "於手機應用程式中啟用 Pebble Health 以便監測運動過程"
 
 #: pebble/apps/normal/system/workout/workout.c:213
 msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
-msgstr ""
+msgstr "連按兩下暫停按鈕即可暫停運動，避免誤觸"
 
 #: pebble/apps/normal/system/workout/workout.c:220
 msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
@@ -4072,11 +4072,11 @@ msgstr "波浪"
 
 #: pebble/tests/unit/services/test_language_pack.c:118
 msgid "abcd abcd abcd abcd"
-msgstr ""
+msgstr "abcd abcd abcd abcd"
 
 #: pebble/tests/unit/services/test_language_pack.c:123
 msgid "abcd abcd abcd abcdX"
-msgstr ""
+msgstr "abcd abcd abcd abcdX"
 
 #: pebble/tests/unit/services/test_language_pack.c:144
 #: pebble/tests/unit/services/test_language_pack.c:147
@@ -4094,23 +4094,19 @@ msgstr "已啟用"
 
 #: pebble/tests/unit/services/test_language_pack.c:161
 #: pebble/tests/unit/services/test_language_pack.c:171
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "badctxt"
 msgid "Disabled"
 msgstr "已停用"
 
 #: pebble/tests/unit/services/test_language_pack.c:162
 #: pebble/tests/unit/services/test_language_pack.c:173
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "Quiet Time"
 msgid "Disabled"
 msgstr "已停用"
 
 #: pebble/tests/unit/services/test_language_pack.c:193
 msgid "abcd"
-msgstr ""
+msgstr "abcd"
 
 #~ msgid ": "
 #~ msgstr ": "
