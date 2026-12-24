@@ -4,18 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: Joshua Jun <jp@repebble.com>\n"
-"Language-Team: Turkish <https://translate.repebble.com/projects/pebbleos/watch/tr/>\n"
-"Language: tr_TR\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-24 18:26+0000\nLast-Translator: Emir SARI <emir_sari@icloud.com>\nLanguage-Team: Turkish <https://translate.repebble.com/projects/pebbleos/watch/tr/>\nLanguage: tr_TR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -643,7 +632,7 @@ msgstr "Arka plan uygulaması olarak %s uygulaması, %s uygulamasının yerine �
 
 #: pebble/apps/common/popups/wakeup_ui.c:52
 msgid "While your Pebble was off wakeup events occurred for:\n"
-msgstr "Pebble’ınız kapalıyken şunlar için uyanma etkinlikleri oluştu:\n"
+msgstr "Pebble’ın kapalıyken şunlar için uyanma etkinlikleri oluştu:\n"
 
 #: pebble/apps/common/process_management/app_manager.c:542
 #, c-format
@@ -672,7 +661,7 @@ msgstr "Muhteşem hissediyorum!"
 
 #: pebble/apps/common/services/activity/activity_insights.c:180
 msgid "About average"
-msgstr ""
+msgstr "Ortalamanın üzeri"
 
 #: pebble/apps/common/services/activity/activity_insights.c:181
 msgid "I'm still tired"
@@ -873,7 +862,7 @@ msgstr "Kapat"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1332
 msgid "Open Pin"
-msgstr ""
+msgstr "PİN’i Aç"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1418
 #, c-format
@@ -1108,83 +1097,83 @@ msgstr "Yeni bir gün başladı! %d saat, %d dakika uyudun. Bu, normal uyku sür
 #: pebble/apps/common/services/activity/activity_insights.c:1655
 #, c-format
 msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
-msgstr ""
+msgstr "Günaydınlar efendim! %d saat %d dakika uyudun. Bu, normal uyku sürenin %%%d altında. İşlerini hallet ve sonra yatağa geri dön. 😉"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1662
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
-msgstr ""
+msgstr "%d saat %d dakika uyudun. Bu, normal uyku sürenin %%%d altında. Beyninin düzgün çalışması için uyku elzemdir. Bu gece biraz daha uyuyalım mı?"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1664
 #, c-format
 msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
-msgstr ""
+msgstr "Yalnızca %d saat %d dakika uyudun. Bu, normal uyku sürenin %%%d altında. Meşgûl olduğunu biliyoruz; ancak lütfen biraz daha uyu. Sana inanıyoruz! 😉"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1666
 #, c-format
 msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
-msgstr ""
+msgstr "%d saat %d dakika uyudun. Bu, normal uyku sürenin %%%d altında. İşin çıkabilir, normaldir; bu gece bir kez daha deneyelim."
 
 #: pebble/apps/common/services/activity/activity_insights.c:1753
 #, c-format
 msgid "%u Steps"
-msgstr ""
+msgstr "%u adım"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1831
 msgid "Didn’t that walk feel good?"
-msgstr ""
+msgstr "Bu yürüyüş iyi geldi, değil mi?"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1832
 msgid "Way to keep it active!"
-msgstr ""
+msgstr "İşte böyle antrenmanlara devam!"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1833
 msgid "You got the moves!"
-msgstr ""
+msgstr "Yapıyorsun bu işi!"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1834
 msgid "Gettin' your step on?"
-msgstr ""
+msgstr "Adımlara başladık mı?"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1844
 msgid "Feelin' hot? Cause you're on 🔥"
-msgstr ""
+msgstr "Motoru açmışsın! 🔥"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1845
 msgid "Hey lightning bolt, way to go!"
-msgstr ""
+msgstr "Yıldırım gibi git gel!"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1846
 msgid "You're a machine!"
-msgstr ""
+msgstr "Robot mübarek!"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1847
 msgid "Hey speedster, we can barely keep up!"
-msgstr ""
+msgstr "Biraz yavaş ol arkadaşım, yetişemiyoruz!"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1848
 msgid "Way to show us what you're made of 👊"
-msgstr ""
+msgstr "Taş gibisin maşallah 👊"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1858
 msgid "Workin' up a sweat?"
-msgstr ""
+msgstr "Terlemeye başladın mı?"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1859
 msgid "Well done 💪"
-msgstr ""
+msgstr "Aferin 💪"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1860
 msgid "Endorphin rush?"
-msgstr ""
+msgstr "Endorfinler bastı mı?"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1861
 msgid "Can't stop, won't stop 👊"
-msgstr ""
+msgstr "Durmak yok yola devam! 👊"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1862
 msgid "Keepin' that heart healthy! ❤"
-msgstr ""
+msgstr "Gönül işi bu! ❤"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1878
 #: pebble/apps/normal/system/health/activity_detail_card.c:48
@@ -1378,15 +1367,15 @@ msgstr "Salıları"
 
 #: pebble/apps/common/services/alarms/alarm.c:1526
 msgid "Wednesdays"
-msgstr ""
+msgstr "Çarşambalar"
 
 #: pebble/apps/common/services/alarms/alarm.c:1527
 msgid "Thursdays"
-msgstr ""
+msgstr "Perşembeler"
 
 #: pebble/apps/common/services/alarms/alarm.c:1527
 msgid "Fridays"
-msgstr ""
+msgstr "Cumalar"
 
 #: pebble/apps/common/services/alarms/alarm.c:1528
 msgid "Saturdays"
@@ -1789,7 +1778,7 @@ msgstr "Başarısız"
 
 #: pebble/apps/common/services/timeline/timeline_actions.c:713
 msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
-msgstr ""
+msgstr "Gelen herhangi bir bildirim sırasında Seç düğmesini 2 saniye basılı tutarak tüm bildirimleri tez kapatın."
 
 #: pebble/apps/common/services/timeline/timeline_actions.c:802
 msgid "Ok"
@@ -2019,11 +2008,11 @@ msgstr "Kapalı"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:169
 msgid "Keep"
-msgstr ""
+msgstr "Tut"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:170
 msgid "Auto-delete"
-msgstr ""
+msgstr "Otomatik Sil"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:217
 msgid "New Smart Alarm"
@@ -2153,17 +2142,15 @@ msgstr "Mobil uygulamada kalp atışı izlemeyi etkinleştir"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:192
 msgid "Awake"
-msgstr ""
+msgstr "Uyanık"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:193
-#, fuzzy
-#| msgid "Bright"
 msgid "Light"
-msgstr "Parlak"
+msgstr "Hafif"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:194
 msgid "Deep"
-msgstr ""
+msgstr "Derin"
 
 #: pebble/apps/normal/system/health/sleep_detail_card.c:290
 msgid "SLEEP SESSION"
@@ -2292,7 +2279,7 @@ msgstr ""
 
 #: pebble/apps/normal/system/send_text/send_text.c:398
 msgid "Chat"
-msgstr ""
+msgstr "Sohbet"
 
 #: pebble/apps/normal/system/settings/activity_tracker.c:157
 msgid "No background apps"
@@ -2476,7 +2463,7 @@ msgstr "Yüksek"
 
 #: pebble/apps/normal/system/settings/display.c:136
 msgid "Blinding"
-msgstr ""
+msgstr "Körleştirme"
 
 #: pebble/apps/normal/system/settings/display.c:167
 msgid "INTENSITY"
@@ -2670,10 +2657,8 @@ msgid "Touch Navigation"
 msgstr "Dokunma ile Dolaşım"
 
 #: pebble/apps/normal/system/settings/display.c:753
-#, fuzzy
-#| msgid "Sounds & Haptics"
 msgid "Touch Haptics"
-msgstr "Sesler ve Tıktıklar"
+msgstr "Dokunma Bildirimleri"
 
 #: pebble/apps/normal/system/settings/display.c:778
 msgid "Legacy Apps"
@@ -2770,7 +2755,7 @@ msgstr "Yalnızca Çağrılara İzin Ver"
 
 #: pebble/apps/normal/system/settings/notifications.c:65
 msgid "Mute All Notifications"
-msgstr ""
+msgstr "Tüm Bildirimler Sessiz"
 
 #. / The option in the Settings app for filtering notifications by type.
 #: pebble/apps/normal/system/settings/notifications.c:96
@@ -2847,11 +2832,11 @@ msgstr "Büyük ve Kalın"
 
 #: pebble/apps/normal/system/settings/notifications.c:272
 msgid "Bigger & Bolder"
-msgstr ""
+msgstr "Daha Büyük ve Kalın"
 
 #: pebble/apps/normal/system/settings/notifications.c:273
 msgid "Huge"
-msgstr ""
+msgstr "Devasa"
 
 #. / Status bar title for the Notification Status Bar Style settings screen
 #: pebble/apps/normal/system/settings/notifications.c:295
@@ -3102,11 +3087,11 @@ msgstr "Hareket Duyarlılığı"
 
 #: pebble/apps/normal/system/settings/system.c:496
 msgid "Kraepelin"
-msgstr ""
+msgstr "Kraepelin Testi"
 
 #: pebble/apps/normal/system/settings/system.c:497
 msgid "van Hees"
-msgstr ""
+msgstr "van Hees Testi"
 
 #: pebble/apps/normal/system/settings/system.c:512
 #: pebble/apps/normal/system/settings/system.c:548
@@ -3139,11 +3124,11 @@ msgstr "Kompakt Ayarlar Veri Tabanları"
 
 #: pebble/apps/normal/system/settings/system.c:551
 msgid "HRM Test"
-msgstr ""
+msgstr "Kalp Monitörü Testi"
 
 #: pebble/apps/normal/system/settings/system.c:554
 msgid "Hands-free Calls"
-msgstr ""
+msgstr "Eller Serbest Aramalar"
 
 #: pebble/apps/normal/system/settings/system.c:577
 msgid "10 back-button presses"
@@ -3189,7 +3174,7 @@ msgstr "DC Giriş"
 
 #: pebble/apps/normal/system/settings/system.c:1099
 msgid "Rated Voltage"
-msgstr ""
+msgstr "Uygun Olan Voltaj"
 
 #: pebble/apps/normal/system/settings/system.c:1106
 msgid "Milliampere-hour"
@@ -3371,7 +3356,7 @@ msgstr "Sesler ve Tıktıklar"
 
 #: pebble/apps/normal/system/settings/vibe_patterns.c:426
 msgid "Sounds"
-msgstr ""
+msgstr "Sesler"
 
 #: pebble/apps/normal/system/settings/vibe_patterns.c:428
 msgid "Vibrations"
@@ -3773,7 +3758,7 @@ msgstr "mi/sa"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:578
 msgid "m/s"
-msgstr ""
+msgstr "m/sn"
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:582
 msgid "kt"
@@ -3938,7 +3923,7 @@ msgstr "KKAL"
 #: pebble/apps/normal/system/workout/active.c:691
 #: pebble/apps/normal/system/workout/active.c:716
 msgid "CADENCE"
-msgstr ""
+msgstr "TUR"
 
 #: pebble/apps/normal/system/workout/active.c:702
 msgid "SPEED MPH"
@@ -3986,7 +3971,7 @@ msgstr "BAŞLA!"
 
 #: pebble/apps/normal/system/workout/utils.c:20
 msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
-msgstr ""
+msgstr "Ter dökmeye devam mı? Antrenmanın etkin ve yakında bitecek. Sürdürmek için antrenman sayfasını aç."
 
 #: pebble/apps/normal/system/workout/utils.c:36
 msgid "End Workout"
@@ -3994,7 +3979,7 @@ msgstr "Antrenmanı Bitir"
 
 #: pebble/apps/normal/system/workout/utils.c:42
 msgid "Open Workout"
-msgstr ""
+msgstr "Açık Antrenman"
 
 #. / Workout automatically detected dialog text
 #: pebble/apps/normal/system/workout/utils.c:119
@@ -4041,7 +4026,7 @@ msgstr "Antrenmanları izlemek için mobil uygulamada Pebble Sağlık’ı etkin
 
 #: pebble/apps/normal/system/workout/workout.c:213
 msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
-msgstr ""
+msgstr "Bir antrenmanı duraklatmak için duraklatma düğmesine iki kez basın. Bu, yanlışlıkla duraklatmaların önüne geçer."
 
 #: pebble/apps/normal/system/workout/workout.c:220
 msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
@@ -4097,17 +4082,15 @@ msgstr "Dalga"
 
 #: pebble/tests/unit/services/test_language_pack.c:118
 msgid "abcd abcd abcd abcd"
-msgstr ""
+msgstr "abcç abcç abcç abcç"
 
 #: pebble/tests/unit/services/test_language_pack.c:123
 msgid "abcd abcd abcd abcdX"
-msgstr ""
+msgstr "abcç abcç abcç abcçX"
 
 #: pebble/tests/unit/services/test_language_pack.c:144
 #: pebble/tests/unit/services/test_language_pack.c:147
 #: pebble/tests/unit/services/test_language_pack.c:183
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Notifications"
 msgid "Enabled"
 msgstr "Etkin"
@@ -4115,31 +4098,25 @@ msgstr "Etkin"
 #: pebble/tests/unit/services/test_language_pack.c:145
 #: pebble/tests/unit/services/test_language_pack.c:149
 #: pebble/tests/unit/services/test_language_pack.c:186
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Quiet Time"
 msgid "Enabled"
 msgstr "Etkin"
 
 #: pebble/tests/unit/services/test_language_pack.c:161
 #: pebble/tests/unit/services/test_language_pack.c:171
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "badctxt"
 msgid "Disabled"
 msgstr "Devre dışı"
 
 #: pebble/tests/unit/services/test_language_pack.c:162
 #: pebble/tests/unit/services/test_language_pack.c:173
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "Quiet Time"
 msgid "Disabled"
 msgstr "Devre dışı"
 
 #: pebble/tests/unit/services/test_language_pack.c:193
 msgid "abcd"
-msgstr ""
+msgstr "abcç"
 
 #~ msgid ": "
 #~ msgstr ": "
