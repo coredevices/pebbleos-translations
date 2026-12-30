@@ -1361,6 +1361,7 @@ msgstr "VLASTNÍ"
 #. / on a custom choice of days. Respect capitalization!
 #: pebble/apps/common/services/alarms/alarm.c:1508
 #: pebble/apps/common/ui/day_picker.c:52
+#: pebble/apps/normal/system/settings/backlight_color.c:50
 msgid "Custom"
 msgstr "Vlastní"
 
@@ -2310,6 +2311,132 @@ msgstr "Žádná"
 msgid "Background App"
 msgstr "Aplikace na pozadí"
 
+#: pebble/apps/normal/system/settings/backlight_color.c:46
+msgid "Warm White"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:46
+msgid "Cool White"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:46
+#: pebble/apps/normal/system/settings/backlight_color.c:61
+#, fuzzy
+#| msgid "Wed"
+msgid "Red"
+msgstr "St"
+
+#: pebble/apps/normal/system/settings/backlight_color.c:47
+msgid "Orange"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:47
+msgid "Yellow"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:47
+msgid "Lime"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:48
+#: pebble/apps/normal/system/settings/backlight_color.c:62
+msgid "Green"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:48
+msgid "Cyan"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:48
+#: pebble/apps/normal/system/settings/backlight_color.c:63
+#, fuzzy
+#| msgid "Bluetooth"
+msgid "Blue"
+msgstr "Bluetooth"
+
+#: pebble/apps/normal/system/settings/backlight_color.c:49
+msgid "Purple"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:49
+msgid "Magenta"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:49
+msgid "Pink"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:236
+#: pebble/apps/normal/system/settings/backlight_color.c:325
+#, fuzzy
+#| msgid "Accent Color"
+msgid "Night Color"
+msgstr "Barva zvýraznění"
+
+#: pebble/apps/normal/system/settings/backlight_color.c:236
+#: pebble/apps/normal/system/settings/backlight_color.c:316
+msgid "Color"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:320
+#, fuzzy
+#| msgid "Change Time"
+msgid "Change at Night"
+msgstr "Změnit čas"
+
+#: pebble/apps/normal/system/settings/backlight_color.c:322
+#: pebble/apps/normal/system/settings/dark_mode_menu.c:18
+#: pebble/apps/normal/system/settings/display.c:482
+#: pebble/apps/normal/system/settings/display.c:748
+#: pebble/apps/normal/system/settings/health.c:177
+#: pebble/apps/normal/system/settings/health.c:205
+#: pebble/apps/normal/system/settings/health.c:211
+#: pebble/apps/normal/system/settings/notifications.c:383
+#: pebble/apps/normal/system/settings/quiet_time.c:531
+#: pebble/apps/normal/system/settings/quiet_time.c:538
+#: pebble/apps/normal/system/settings/quiet_time.c:543
+#: pebble/apps/normal/system/settings/quiet_time.c:611
+#: pebble/apps/normal/system/settings/quiet_time.c:616
+#: pebble/apps/normal/system/settings/quiet_time.c:636
+#: pebble/apps/normal/system/settings/system.c:1383
+#: pebble/apps/normal/system/settings/timeline.c:192
+#: pebble/apps/normal/system/settings/vibe_patterns.c:95
+msgid "On"
+msgstr "Zapnuto"
+
+#. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
+#: pebble/apps/normal/system/settings/backlight_color.c:322
+#: pebble/apps/normal/system/settings/dark_mode_menu.c:17
+#: pebble/apps/normal/system/settings/display.c:482
+#: pebble/apps/normal/system/settings/display.c:748
+#: pebble/apps/normal/system/settings/health.c:177
+#: pebble/apps/normal/system/settings/health.c:206
+#: pebble/apps/normal/system/settings/health.c:211
+#: pebble/apps/normal/system/settings/notifications.c:384
+#: pebble/apps/normal/system/settings/quiet_time.c:493
+#: pebble/apps/normal/system/settings/quiet_time.c:532
+#: pebble/apps/normal/system/settings/quiet_time.c:538
+#: pebble/apps/normal/system/settings/quiet_time.c:544
+#: pebble/apps/normal/system/settings/quiet_time.c:612
+#: pebble/apps/normal/system/settings/quiet_time.c:617
+#: pebble/apps/normal/system/settings/quiet_time.c:637
+#: pebble/apps/normal/system/settings/system.c:1383
+#: pebble/apps/normal/system/settings/timeline.c:195
+#: pebble/apps/normal/system/settings/vibe_patterns.c:95
+msgid "Off"
+msgstr "Vypnuto"
+
+#: pebble/apps/normal/system/settings/backlight_color.c:329
+msgid "Night Hours"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/backlight_color.c:375
+#: pebble/apps/normal/system/settings/display.c:894
+#, fuzzy
+#| msgid "Backlight"
+msgid "Backlight Color"
+msgstr "Podsvícení"
+
 #: pebble/apps/normal/system/settings/bluetooth.c:123
 msgid "<Untitled>"
 msgstr "<Bez názvu>"
@@ -2368,46 +2495,6 @@ msgstr "Bluetooth"
 msgid "Remember to also forget your Pebble's Bluetooth connection from your phone."
 msgstr "Nezapomeňte odebrat připojení Bluetooth k hodinkám Pebble i v telefonu."
 
-#. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
-#: pebble/apps/normal/system/settings/dark_mode_menu.c:17
-#: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:747
-#: pebble/apps/normal/system/settings/health.c:177
-#: pebble/apps/normal/system/settings/health.c:206
-#: pebble/apps/normal/system/settings/health.c:211
-#: pebble/apps/normal/system/settings/notifications.c:384
-#: pebble/apps/normal/system/settings/quiet_time.c:493
-#: pebble/apps/normal/system/settings/quiet_time.c:532
-#: pebble/apps/normal/system/settings/quiet_time.c:538
-#: pebble/apps/normal/system/settings/quiet_time.c:544
-#: pebble/apps/normal/system/settings/quiet_time.c:612
-#: pebble/apps/normal/system/settings/quiet_time.c:617
-#: pebble/apps/normal/system/settings/quiet_time.c:637
-#: pebble/apps/normal/system/settings/system.c:1383
-#: pebble/apps/normal/system/settings/timeline.c:195
-#: pebble/apps/normal/system/settings/vibe_patterns.c:95
-msgid "Off"
-msgstr "Vypnuto"
-
-#: pebble/apps/normal/system/settings/dark_mode_menu.c:18
-#: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:747
-#: pebble/apps/normal/system/settings/health.c:177
-#: pebble/apps/normal/system/settings/health.c:205
-#: pebble/apps/normal/system/settings/health.c:211
-#: pebble/apps/normal/system/settings/notifications.c:383
-#: pebble/apps/normal/system/settings/quiet_time.c:531
-#: pebble/apps/normal/system/settings/quiet_time.c:538
-#: pebble/apps/normal/system/settings/quiet_time.c:543
-#: pebble/apps/normal/system/settings/quiet_time.c:611
-#: pebble/apps/normal/system/settings/quiet_time.c:616
-#: pebble/apps/normal/system/settings/quiet_time.c:636
-#: pebble/apps/normal/system/settings/system.c:1383
-#: pebble/apps/normal/system/settings/timeline.c:192
-#: pebble/apps/normal/system/settings/vibe_patterns.c:95
-msgid "On"
-msgstr "Zapnuto"
-
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:19
 #: pebble/apps/normal/system/settings/quiet_time.c:486
 #: pebble/apps/normal/system/settings/quiet_time.c:620
@@ -2423,24 +2510,24 @@ msgstr "TMAVÝ REŽIM"
 msgid "Dark Mode"
 msgstr "Tmavý režim"
 
-#: pebble/apps/normal/system/settings/display.c:97
-#: pebble/apps/normal/system/settings/display.c:904
+#: pebble/apps/normal/system/settings/display.c:98
+#: pebble/apps/normal/system/settings/display.c:918
 #: pebble/apps/normal/system/settings/system.c:228
 msgid "Language"
 msgstr "Jazyk"
 
-#: pebble/apps/normal/system/settings/display.c:106
+#: pebble/apps/normal/system/settings/display.c:107
 #: pebble/apps/normal/system/settings/notifications.c:110
 msgid "Smaller"
 msgstr "Menší"
 
-#: pebble/apps/normal/system/settings/display.c:107
+#: pebble/apps/normal/system/settings/display.c:108
 #: pebble/apps/normal/system/settings/notifications.c:111
 msgctxt "TextSize"
 msgid "Default"
 msgstr "Výchozí"
 
-#: pebble/apps/normal/system/settings/display.c:108
+#: pebble/apps/normal/system/settings/display.c:109
 #: pebble/apps/normal/system/settings/notifications.c:112
 msgid "Larger"
 msgstr "Větší"
@@ -2449,256 +2536,256 @@ msgstr "Větší"
 #. / String within Settings->Display that describes the text font size
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
-#: pebble/apps/normal/system/settings/display.c:121
-#: pebble/apps/normal/system/settings/display.c:897
+#: pebble/apps/normal/system/settings/display.c:122
+#: pebble/apps/normal/system/settings/display.c:911
 #: pebble/apps/normal/system/settings/notifications.c:136
 #: pebble/apps/normal/system/settings/notifications.c:357
 msgid "Text Size"
 msgstr "Velikost textu"
 
-#: pebble/apps/normal/system/settings/display.c:136
+#: pebble/apps/normal/system/settings/display.c:137
 #: pebble/apps/normal/system/settings/system.c:456
 msgid "Low"
 msgstr "Nízká"
 
-#: pebble/apps/normal/system/settings/display.c:136
+#: pebble/apps/normal/system/settings/display.c:137
 #: pebble/apps/normal/system/settings/system.c:457
 msgid "Medium"
 msgstr "Střední"
 
-#: pebble/apps/normal/system/settings/display.c:136
+#: pebble/apps/normal/system/settings/display.c:137
 #: pebble/apps/normal/system/settings/system.c:457
 msgid "High"
 msgstr "Vysoká"
 
-#: pebble/apps/normal/system/settings/display.c:136
+#: pebble/apps/normal/system/settings/display.c:137
 msgid "Blinding"
 msgstr "Oslnivá"
 
-#: pebble/apps/normal/system/settings/display.c:167
+#: pebble/apps/normal/system/settings/display.c:168
 msgid "INTENSITY"
 msgstr "INTENZITA"
 
-#: pebble/apps/normal/system/settings/display.c:167
-#: pebble/apps/normal/system/settings/display.c:512
-#: pebble/apps/normal/system/settings/display.c:514
+#: pebble/apps/normal/system/settings/display.c:168
+#: pebble/apps/normal/system/settings/display.c:513
+#: pebble/apps/normal/system/settings/display.c:515
 msgid "Intensity"
 msgstr "Intenzita"
 
-#: pebble/apps/normal/system/settings/display.c:178
+#: pebble/apps/normal/system/settings/display.c:179
 msgctxt "Orientation"
 msgid "Default"
 msgstr "Výchozí"
 
-#: pebble/apps/normal/system/settings/display.c:179
+#: pebble/apps/normal/system/settings/display.c:180
 msgid "Left-Handed"
 msgstr "Pro leváky"
 
-#: pebble/apps/normal/system/settings/display.c:204
-#: pebble/apps/normal/system/settings/display.c:891
+#: pebble/apps/normal/system/settings/display.c:205
+#: pebble/apps/normal/system/settings/display.c:905
 msgid "Orientation"
 msgstr "Orientace"
 
-#: pebble/apps/normal/system/settings/display.c:218
+#: pebble/apps/normal/system/settings/display.c:219
 msgid "3 Seconds"
 msgstr "3 sekundy"
 
-#: pebble/apps/normal/system/settings/display.c:218
+#: pebble/apps/normal/system/settings/display.c:219
 msgid "5 Seconds"
 msgstr "5 sekund"
 
-#: pebble/apps/normal/system/settings/display.c:218
+#: pebble/apps/normal/system/settings/display.c:219
 msgid "8 Seconds"
 msgstr "8 sekund"
 
-#: pebble/apps/normal/system/settings/display.c:241
+#: pebble/apps/normal/system/settings/display.c:242
 msgid "TIMEOUT"
 msgstr "ČASOVÝ LIMIT"
 
 #. / Status bar title for the Notification Window Timeout settings screen
 #. / String within Settings->Notifications that describes the window timeout setting
-#: pebble/apps/normal/system/settings/display.c:241
-#: pebble/apps/normal/system/settings/display.c:519
+#: pebble/apps/normal/system/settings/display.c:242
+#: pebble/apps/normal/system/settings/display.c:520
 #: pebble/apps/normal/system/settings/notifications.c:195
 #: pebble/apps/normal/system/settings/notifications.c:362
 msgid "Timeout"
 msgstr "Časový limit"
 
-#: pebble/apps/normal/system/settings/display.c:251
+#: pebble/apps/normal/system/settings/display.c:252
 #: pebble/include/pebble/services/vibes/vibes.def:19
 msgid "Double Tap"
 msgstr "Dvojité klepnutí"
 
-#: pebble/apps/normal/system/settings/display.c:252
+#: pebble/apps/normal/system/settings/display.c:253
 msgid "Tap"
 msgstr "Klepnutí"
 
-#: pebble/apps/normal/system/settings/display.c:253
+#: pebble/apps/normal/system/settings/display.c:254
 msgctxt "TouchWake"
 msgid "Off"
 msgstr "Vypnuto"
 
-#: pebble/apps/normal/system/settings/display.c:267
+#: pebble/apps/normal/system/settings/display.c:268
 msgid "WAKE ON TOUCH"
 msgstr "PROBUZENÍ DOTYKEM"
 
-#: pebble/apps/normal/system/settings/display.c:267
-#: pebble/apps/normal/system/settings/display.c:486
+#: pebble/apps/normal/system/settings/display.c:268
+#: pebble/apps/normal/system/settings/display.c:487
 msgid "Wake on touch"
 msgstr "Probuzení dotykem"
 
-#: pebble/apps/normal/system/settings/display.c:278
+#: pebble/apps/normal/system/settings/display.c:279
 msgctxt "DynBacklight"
 msgid "Off"
 msgstr "Vypnuto"
 
-#: pebble/apps/normal/system/settings/display.c:279
+#: pebble/apps/normal/system/settings/display.c:280
 msgid "Bright"
 msgstr "Jasné"
 
-#: pebble/apps/normal/system/settings/display.c:280
-#: pebble/apps/normal/system/settings/display.c:306
+#: pebble/apps/normal/system/settings/display.c:281
+#: pebble/apps/normal/system/settings/display.c:307
 #: pebble/apps/normal/system/settings/health.c:30
 msgid "Standard"
 msgstr "Standardní"
 
-#: pebble/apps/normal/system/settings/display.c:281
+#: pebble/apps/normal/system/settings/display.c:282
 msgid "Dim"
 msgstr "Tlumené"
 
-#: pebble/apps/normal/system/settings/display.c:295
+#: pebble/apps/normal/system/settings/display.c:296
 msgid "DYNAMIC BACKLIGHT"
 msgstr "DYNAMICKÉ PODSVÍCENÍ"
 
-#: pebble/apps/normal/system/settings/display.c:295
-#: pebble/apps/normal/system/settings/display.c:505
+#: pebble/apps/normal/system/settings/display.c:296
+#: pebble/apps/normal/system/settings/display.c:506
 msgid "Dynamic Backlight"
 msgstr "Dynamické podsvícení"
 
-#: pebble/apps/normal/system/settings/display.c:305
+#: pebble/apps/normal/system/settings/display.c:306
 msgid "Max Brightness"
 msgstr "Max. jas"
 
-#: pebble/apps/normal/system/settings/display.c:307
+#: pebble/apps/normal/system/settings/display.c:308
 msgid "Battery Saver"
 msgstr "Úspora baterie"
 
-#: pebble/apps/normal/system/settings/display.c:308
+#: pebble/apps/normal/system/settings/display.c:309
 msgid "Advanced"
 msgstr "Pokročilé"
 
-#: pebble/apps/normal/system/settings/display.c:328
+#: pebble/apps/normal/system/settings/display.c:329
 msgid "BACKLIGHT"
 msgstr "PODSVÍCENÍ"
 
 #. / String within Settings->Notifications that describes backlight setting
-#: pebble/apps/normal/system/settings/display.c:328
-#: pebble/apps/normal/system/settings/display.c:460
-#: pebble/apps/normal/system/settings/display.c:876
+#: pebble/apps/normal/system/settings/display.c:329
+#: pebble/apps/normal/system/settings/display.c:461
+#: pebble/apps/normal/system/settings/display.c:885
 #: pebble/apps/normal/system/settings/notifications.c:382
 #: pebble/apps/normal/system/settings/quiet_time.c:588
 #: pebble/apps/normal/system/settings/quiet_time.c:631
 msgid "Backlight"
 msgstr "Podsvícení"
 
-#: pebble/apps/normal/system/settings/display.c:339
+#: pebble/apps/normal/system/settings/display.c:340
 msgid "Centered"
 msgstr "Na střed"
 
-#: pebble/apps/normal/system/settings/display.c:339
+#: pebble/apps/normal/system/settings/display.c:340
 msgid "Scaled (Nearest)"
 msgstr "Škálované (nejbližší)"
 
-#: pebble/apps/normal/system/settings/display.c:339
+#: pebble/apps/normal/system/settings/display.c:340
 msgid "Scaled (Bilinear)"
 msgstr "Škálované (bilineární)"
 
-#: pebble/apps/normal/system/settings/display.c:352
+#: pebble/apps/normal/system/settings/display.c:353
 msgid "Legacy App Display"
 msgstr "Zobrazení starých aplikací"
 
-#: pebble/apps/normal/system/settings/display.c:466
+#: pebble/apps/normal/system/settings/display.c:467
 #, c-format
 msgid "On - %d%%"
 msgstr "Zapnuto – %d %%"
 
-#: pebble/apps/normal/system/settings/display.c:469
-#: pebble/apps/normal/system/settings/display.c:472
+#: pebble/apps/normal/system/settings/display.c:470
+#: pebble/apps/normal/system/settings/display.c:473
 msgctxt "DeviceState"
 msgid "On"
 msgstr "Zapnuto"
 
-#: pebble/apps/normal/system/settings/display.c:475
-#: pebble/apps/normal/system/settings/display.c:499
-#: pebble/apps/normal/system/settings/display.c:878
+#: pebble/apps/normal/system/settings/display.c:476
+#: pebble/apps/normal/system/settings/display.c:500
+#: pebble/apps/normal/system/settings/display.c:887
 msgctxt "DeviceState"
 msgid "Off"
 msgstr "Vypnuto"
 
-#: pebble/apps/normal/system/settings/display.c:480
+#: pebble/apps/normal/system/settings/display.c:481
 msgid "Wake on motion"
 msgstr "Probuzení pohybem"
 
-#: pebble/apps/normal/system/settings/display.c:492
+#: pebble/apps/normal/system/settings/display.c:493
 msgid "Ambient Sensor"
 msgstr "Senzor osvětlení"
 
-#: pebble/apps/normal/system/settings/display.c:496
+#: pebble/apps/normal/system/settings/display.c:497
 #, c-format
 msgid "On (%d)"
 msgstr "Zapnuto (%d)"
 
-#: pebble/apps/normal/system/settings/display.c:511
+#: pebble/apps/normal/system/settings/display.c:512
 msgid "Max Intensity"
 msgstr "Max. intenzita"
 
-#: pebble/apps/normal/system/settings/display.c:607
-#: pebble/apps/normal/system/settings/display.c:881
+#: pebble/apps/normal/system/settings/display.c:608
+#: pebble/apps/normal/system/settings/display.c:890
 msgid "Backlight Settings"
 msgstr "Nastavení podsvícení"
 
-#: pebble/apps/normal/system/settings/display.c:648
+#: pebble/apps/normal/system/settings/display.c:649
 msgid "Enable touch navigation to see available options"
 msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:649
+#: pebble/apps/normal/system/settings/display.c:650
 msgid "Enable touchscreen to see available options"
 msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:727
+#: pebble/apps/normal/system/settings/display.c:728
 #, fuzzy
 #| msgid "Touch On"
 msgid "Touchscreen"
 msgstr "Dotyk zapnut"
 
-#: pebble/apps/normal/system/settings/display.c:731
+#: pebble/apps/normal/system/settings/display.c:732
 msgid "Touch Navigation"
 msgstr "Dotyková navigace"
 
-#: pebble/apps/normal/system/settings/display.c:736
+#: pebble/apps/normal/system/settings/display.c:737
 #, fuzzy
 #| msgid "Sounds & Haptics"
 msgid "Touch Haptics"
 msgstr "Zvuky a haptika"
 
-#: pebble/apps/normal/system/settings/display.c:741
+#: pebble/apps/normal/system/settings/display.c:742
 #, fuzzy
 #| msgid "No notifications"
 msgid "Touch on Notifications"
 msgstr "Žádná oznámení"
 
-#: pebble/apps/normal/system/settings/display.c:776
-#: pebble/apps/normal/system/settings/display.c:886
+#: pebble/apps/normal/system/settings/display.c:777
+#: pebble/apps/normal/system/settings/display.c:900
 #, fuzzy
 #| msgid "Settings"
 msgid "Touch Settings"
 msgstr "Nastavení"
 
-#: pebble/apps/normal/system/settings/display.c:909
+#: pebble/apps/normal/system/settings/display.c:923
 msgid "Legacy Apps"
 msgstr "Staré aplikace"
 
-#: pebble/apps/normal/system/settings/display.c:952
+#: pebble/apps/normal/system/settings/display.c:966
 msgid "Display"
 msgstr "Displej"
 
