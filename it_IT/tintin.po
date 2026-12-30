@@ -483,49 +483,49 @@ msgctxt "TmplStringMany"
 msgid " years"
 msgstr " anni"
 
-#: pebble/apps/common/applib/voice/voice_window.c:189
+#: pebble/apps/common/applib/voice/voice_window.c:190
 msgid "Dictation is not available."
 msgstr "Dettatura non disponibile."
 
-#: pebble/apps/common/applib/voice/voice_window.c:208
+#: pebble/apps/common/applib/voice/voice_window.c:209
 msgid "Error occurred. Try again."
 msgstr "Errore! Riprova."
 
-#: pebble/apps/common/applib/voice/voice_window.c:215
+#: pebble/apps/common/applib/voice/voice_window.c:216
 #: pebble/apps/normal/system/app_fetch_ui.c:120
 msgid "No internet connection"
 msgstr "Internet non disponibile"
 
-#: pebble/apps/common/applib/voice/voice_window.c:227
+#: pebble/apps/common/applib/voice/voice_window.c:228
 msgid "Enable voice in the settings page of the Pebble app."
 msgstr "Attiva la voce nelle impostazioni dell’app Pebble."
 
-#: pebble/apps/common/applib/voice/voice_window.c:388
+#: pebble/apps/common/applib/voice/voice_window.c:389
 msgid "Missed that. Try again."
 msgstr "Non rilevato! Riprova."
 
-#: pebble/apps/common/applib/voice/voice_window.c:683
+#: pebble/apps/common/applib/voice/voice_window.c:684
 msgid "Retrying"
 msgstr "Riprovo"
 
-#: pebble/apps/common/applib/voice/voice_window.c:686
+#: pebble/apps/common/applib/voice/voice_window.c:687
 msgid "Retrying offline"
 msgstr "Riprovo offline"
 
-#: pebble/apps/common/applib/voice/voice_window.c:1135
+#: pebble/apps/common/applib/voice/voice_window.c:1136
 msgid "Listening"
 msgstr "In ascolto"
 
-#: pebble/apps/common/apps/core/progress_ui.c:63
+#: pebble/apps/common/apps/core/progress_ui.c:64
 msgid "Update Complete"
 msgstr "Update completato"
 
-#: pebble/apps/common/apps/core/progress_ui.c:63
+#: pebble/apps/common/apps/core/progress_ui.c:64
 msgid "Update Failed"
 msgstr "Update fallito"
 
-#: pebble/apps/common/apps/core/progress_ui.c:175
-#: pebble/apps/normal/system/settings/factory_reset.c:62
+#: pebble/apps/common/apps/core/progress_ui.c:176
+#: pebble/apps/normal/system/settings/factory_reset.c:63
 msgid "Resetting..."
 msgstr "Ripristino..."
 
@@ -543,7 +543,7 @@ msgstr "Sveglia rimossa"
 msgid "Alarm dismissed"
 msgstr "Sveglia ignorata"
 
-#: pebble/apps/common/popups/bluetooth_pairing_ui.c:230
+#: pebble/apps/common/popups/bluetooth_pairing_ui.c:232
 msgid "Pair?"
 msgstr "Associare?"
 
@@ -566,7 +566,7 @@ msgstr "Segnalazione bug acquisita. Completa il caricamento dall’app Pebble."
 msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr "Funzione disponibile con Pebble Health. Attivarlo nell'app mobile."
 
-#: pebble/apps/common/popups/mic_banner.c:120
+#: pebble/apps/common/popups/mic_banner.c:125
 msgid "Listening..."
 msgstr "In ascolto..."
 
@@ -619,19 +619,19 @@ msgstr "Fine silenzioso"
 msgid "Start Quiet Time"
 msgstr "Avvia silenzioso"
 
-#: pebble/apps/common/popups/phone_ui.c:585
+#: pebble/apps/common/popups/phone_ui.c:588
 msgid "Call Accepted"
 msgstr "Accettata"
 
-#: pebble/apps/common/popups/phone_ui.c:588
+#: pebble/apps/common/popups/phone_ui.c:591
 msgid "Disconnected"
 msgstr "Disconnesso"
 
-#: pebble/apps/common/popups/phone_ui.c:591
+#: pebble/apps/common/popups/phone_ui.c:594
 msgid "Call Ended"
 msgstr "Terminata"
 
-#: pebble/apps/common/popups/phone_ui.c:594
+#: pebble/apps/common/popups/phone_ui.c:597
 msgid "Call Declined"
 msgstr "Rifiutata"
 
@@ -1440,7 +1440,7 @@ msgstr "%p"
 
 #: pebble/apps/common/services/clock/service.c:693
 #: pebble/apps/common/services/clock/service.c:904
-#: pebble/apps/normal/system/health/detail_card.c:946
+#: pebble/apps/normal/system/health/detail_card.c:948
 #: pebble/apps/normal/system/weather/weather.c:134
 msgid "Today"
 msgstr "Oggi"
@@ -1467,7 +1467,7 @@ msgid "Yesterday"
 msgstr "Ieri"
 
 #: pebble/apps/common/services/clock/service.c:908
-#: pebble/apps/common/services/timeline/timeline_actions.c:1052
+#: pebble/apps/common/services/timeline/timeline_actions.c:1053
 #: pebble/apps/normal/system/weather/weather.c:136
 msgid "Tomorrow"
 msgstr "Domani"
@@ -1790,47 +1790,47 @@ msgstr "Errore"
 msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
 msgstr "Tieni premuto Seleziona per 2 secondi su una notifica per eliminarle tutte rapidamente."
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:802
+#: pebble/apps/common/services/timeline/timeline_actions.c:803
 msgid "Ok"
 msgstr "Ok"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:803
+#: pebble/apps/common/services/timeline/timeline_actions.c:804
 msgid "Yes"
 msgstr "Sì"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:804
+#: pebble/apps/common/services/timeline/timeline_actions.c:805
 msgid "No"
 msgstr "No"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:805
+#: pebble/apps/common/services/timeline/timeline_actions.c:806
 msgid "Call me"
 msgstr "Chiamami"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:806
+#: pebble/apps/common/services/timeline/timeline_actions.c:807
 msgid "Call you later"
 msgstr "Ti chiamo dopo"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:925
+#: pebble/apps/common/services/timeline/timeline_actions.c:926
 msgid "Reply with Voice"
 msgstr "Rispondi con voce"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:926
+#: pebble/apps/common/services/timeline/timeline_actions.c:927
 msgid "Voice"
 msgstr "Voce"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:936
+#: pebble/apps/common/services/timeline/timeline_actions.c:937
 msgid "Canned messages"
 msgstr "Messaggi rapidi"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:940
+#: pebble/apps/common/services/timeline/timeline_actions.c:941
 msgid "Emoji"
 msgstr "Emoji"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:1044
+#: pebble/apps/common/services/timeline/timeline_actions.c:1045
 msgid "In 15 minutes"
 msgstr "Tra 15 min"
 
-#: pebble/apps/common/services/timeline/timeline_actions.c:1048
+#: pebble/apps/common/services/timeline/timeline_actions.c:1049
 msgid "Later today"
 msgstr "Più tardi"
 
@@ -1924,15 +1924,15 @@ msgstr "Fine"
 msgid "Decline dialog."
 msgstr "Finestra di rifiuto."
 
-#: pebble/apps/normal/shell/normal/battery_ui.c:356
+#: pebble/apps/normal/shell/normal/battery_ui.c:357
 msgid "Fully Charged"
 msgstr "Carica completa"
 
-#: pebble/apps/normal/shell/normal/battery_ui.c:362
+#: pebble/apps/normal/shell/normal/battery_ui.c:363
 msgid "Charging"
 msgstr "In carica..."
 
-#: pebble/apps/normal/shell/normal/battery_ui.c:380
+#: pebble/apps/normal/shell/normal/battery_ui.c:386
 #, c-format
 msgid "Powered 'til %s"
 msgstr "Autonomia fino a %s"
@@ -2140,13 +2140,13 @@ msgstr "Valori di oggi"
 msgid "TIME IN ZONES"
 msgstr "ORA NEI FUSI"
 
-#: pebble/apps/normal/system/health/hr_summary_card.c:137
+#: pebble/apps/normal/system/health/hr_summary_card.c:136
 #: pebble/apps/normal/system/workout/active.c:603
 msgid "BPM"
 msgstr "BPM"
 
 #. / HRM disabled
-#: pebble/apps/normal/system/health/hr_summary_card.c:182
+#: pebble/apps/normal/system/health/hr_summary_card.c:181
 msgid "Enable heart rate monitoring in the mobile app"
 msgstr "Attiva monitoraggio FC nell'app mobile"
 
@@ -2202,7 +2202,7 @@ msgstr "%i° - %s"
 msgid "%i°"
 msgstr "%i°"
 
-#: pebble/apps/normal/system/music.c:949
+#: pebble/apps/normal/system/music.c:952
 msgid ""
 "START PLAYBACK\n"
 "ON YOUR PHONE"
@@ -2210,7 +2210,7 @@ msgstr ""
 "AVVIA RIPRODUZIONE\n"
 "SUL TELEFONO"
 
-#: pebble/apps/normal/system/music.c:1901
+#: pebble/apps/normal/system/music.c:1911
 #: pebble/tests/unit/services/test_language_pack.c:76
 #: pebble/tests/unit/services/test_language_pack.c:78
 #: pebble/tests/unit/services/test_language_pack.c:80
@@ -2288,7 +2288,7 @@ msgstr ""
 "Aggiungi contatti\n"
 "nell’app. mobile"
 
-#: pebble/apps/normal/system/send_text/send_text.c:398
+#: pebble/apps/normal/system/send_text/send_text.c:401
 msgid "Chat"
 msgstr "Chat"
 
@@ -2381,7 +2381,7 @@ msgstr "Ricorda di rimuovere anche l'associazione Bluetooth del Pebble dal telef
 #: pebble/apps/normal/system/settings/quiet_time.c:617
 #: pebble/apps/normal/system/settings/quiet_time.c:637
 #: pebble/apps/normal/system/settings/system.c:1383
-#: pebble/apps/normal/system/settings/timeline.c:194
+#: pebble/apps/normal/system/settings/timeline.c:195
 #: pebble/apps/normal/system/settings/vibe_patterns.c:95
 msgid "Off"
 msgstr "Off"
@@ -2400,7 +2400,7 @@ msgstr "Off"
 #: pebble/apps/normal/system/settings/quiet_time.c:616
 #: pebble/apps/normal/system/settings/quiet_time.c:636
 #: pebble/apps/normal/system/settings/system.c:1383
-#: pebble/apps/normal/system/settings/timeline.c:191
+#: pebble/apps/normal/system/settings/timeline.c:192
 #: pebble/apps/normal/system/settings/vibe_patterns.c:95
 msgid "On"
 msgstr "On"
@@ -2697,7 +2697,7 @@ msgstr "App legacy"
 msgid "Display"
 msgstr "Display"
 
-#: pebble/apps/normal/system/settings/factory_reset.c:108
+#: pebble/apps/normal/system/settings/factory_reset.c:113
 msgid "Perform factory reset?"
 msgstr "Eseguire il ripristino?"
 
@@ -3301,72 +3301,72 @@ msgid "Date & Time"
 msgstr "Data e ora"
 
 #. / Shows up in the Timeline settings as a "Timing" subtitle and submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:72
+#: pebble/apps/normal/system/settings/timeline.c:73
 msgid "Start Time"
 msgstr "Ora inizio"
 
 #. / Shows up in the Timeline settings as a "Timing" subtitle and submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:74
+#: pebble/apps/normal/system/settings/timeline.c:75
 msgid "5 Min Before"
 msgstr "5 minuti prima"
 
 #. / Shows up in the Timeline settings as a "Timing" subtitle and submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:76
+#: pebble/apps/normal/system/settings/timeline.c:77
 msgid "10 Min Before"
 msgstr "10 min. prima"
 
 #. / Shows up in the Timeline settings as a "Timing" subtitle and submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:78
+#: pebble/apps/normal/system/settings/timeline.c:79
 msgid "15 Min Before"
 msgstr "15 min. prima"
 
 #. / Shows up in the Timeline settings as a "Timing" subtitle and submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:80
+#: pebble/apps/normal/system/settings/timeline.c:81
 msgid "30 Min Before"
 msgstr "30 min. prima"
 
 #. / Shows up in the Timeline settings as an "Unsupported Faces" submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:90
+#: pebble/apps/normal/system/settings/timeline.c:91
 msgid "Overlay"
 msgstr "Sovrapponi"
 
 #. / Shows up in the Timeline settings as an "Unsupported Faces" submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:92
+#: pebble/apps/normal/system/settings/timeline.c:93
 msgid "Shift up"
 msgstr "Sposta in alto"
 
 #. / Shows up in the Timeline settings as an "Unsupported Faces" submenu option.
-#: pebble/apps/normal/system/settings/timeline.c:94
+#: pebble/apps/normal/system/settings/timeline.c:95
 msgid "Squish up"
 msgstr "Comprimi in alto"
 
 #. / Shows up in the Timeline settings as the title for the "Timing" submenu window.
 #. / Shows up in the Timeline settings as the title for the menu item that controls the
 #. / timing for when to begin showing the peek for an event.
-#: pebble/apps/normal/system/settings/timeline.c:127
-#: pebble/apps/normal/system/settings/timeline.c:199
+#: pebble/apps/normal/system/settings/timeline.c:128
+#: pebble/apps/normal/system/settings/timeline.c:200
 msgid "Timing"
 msgstr "Tempistica"
 
 #. / Shows up in the Timeline settings as the title for unsupported watchface behavior.
 #. / Shows up in the Timeline settings for watchfaces that do not support Quick View.
-#: pebble/apps/normal/system/settings/timeline.c:156
-#: pebble/apps/normal/system/settings/timeline.c:206
+#: pebble/apps/normal/system/settings/timeline.c:157
+#: pebble/apps/normal/system/settings/timeline.c:207
 msgid "Unsupported Faces"
 msgstr "Watchfaces non supportate"
 
 #. / Shows up in the Timeline settings as a toggle-able "Quick View" item.
 #. / Title for the Timeline Quick View first use dialog.
-#: pebble/apps/normal/system/settings/timeline.c:187
-#: pebble/apps/normal/system/settings/timeline.c:269
+#: pebble/apps/normal/system/settings/timeline.c:188
+#: pebble/apps/normal/system/settings/timeline.c:270
 msgid "Quick View"
 msgstr "Anteprima"
 
-#: pebble/apps/normal/system/settings/timeline.c:272
+#: pebble/apps/normal/system/settings/timeline.c:273
 msgid "Appears on your watchface when an event is about to start."
 msgstr "Mostra sulla watchface prima di un evento."
 
-#: pebble/apps/normal/system/settings/timeline.c:299
+#: pebble/apps/normal/system/settings/timeline.c:301
 #: pebble/apps/normal/system/timeline/timeline.c:1350
 msgid "Timeline"
 msgstr "Cronologia"
