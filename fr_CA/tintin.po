@@ -4,7 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-26 16:26+0000\nLast-Translator: Rhialto <rhialto@gmail.com>\nLanguage-Team: French (Canada) <https://translate.repebble.com/projects/pebbleos/watch/fr_CA/>\nLanguage: fr_CA\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n > 1;\nX-Generator: Weblate 2026.9.1\n"
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-26 16:26+0000\n"
+"Last-Translator: Rhialto <rhialto@gmail.com>\n"
+"Language-Team: French (Canada) <https://translate.repebble.com/projects/pebbleos/watch/fr_CA/>\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -560,52 +571,52 @@ msgstr "Cette fonctionnalité requiert l'activation de Bien-Être. Activer Bien-
 msgid "Listening..."
 msgstr "J'écoute..."
 
-#: pebble/apps/common/popups/notifications/notification_window.c:985
+#: pebble/apps/common/popups/notifications/notification_window.c:986
 msgid "Snoozed"
 msgstr "Reportée"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1018
+#: pebble/apps/common/popups/notifications/notification_window.c:1019
 msgid "Muted"
 msgstr "Désactivée"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1187
+#: pebble/apps/common/popups/notifications/notification_window.c:1188
 msgid "Snooze"
 msgstr "Reporter"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1205
+#: pebble/apps/common/popups/notifications/notification_window.c:1206
 #, c-format
 msgid "Mute %s"
 msgstr "Désactiver %s"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1223
+#: pebble/apps/common/popups/notifications/notification_window.c:1224
 msgid "Mute 1 Hour"
 msgstr "Désactiver 1 heure"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1226
+#: pebble/apps/common/popups/notifications/notification_window.c:1227
 msgid "Mute Today"
 msgstr "Désactiver aujourd'hui"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1229
+#: pebble/apps/common/popups/notifications/notification_window.c:1230
 msgid "Mute Always"
 msgstr "Désactiver pour toujours"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1232
+#: pebble/apps/common/popups/notifications/notification_window.c:1233
 msgid "Mute Weekends"
 msgstr "Désactiver fin de semaine"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1235
+#: pebble/apps/common/popups/notifications/notification_window.c:1236
 msgid "Mute Weekdays"
 msgstr "Désactiver jours de semaine"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1243
+#: pebble/apps/common/popups/notifications/notification_window.c:1244
 msgid "Dismiss All"
 msgstr "Tout ignorer"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1249
+#: pebble/apps/common/popups/notifications/notification_window.c:1250
 msgid "End Quiet Time"
 msgstr "Désactiver Tranquillité"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1250
+#: pebble/apps/common/popups/notifications/notification_window.c:1251
 msgid "Start Quiet Time"
 msgstr "Activer Tranquillité"
 
@@ -2358,9 +2369,7 @@ msgstr "N'oubliez pas d'effacer aussi la connexion Bluetooth de votre Pebble sur
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:17
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:206
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2380,9 +2389,7 @@ msgstr "Désactivé"
 
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:18
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:205
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2415,7 +2422,7 @@ msgid "Dark Mode"
 msgstr "Mode sombre"
 
 #: pebble/apps/normal/system/settings/display.c:97
-#: pebble/apps/normal/system/settings/display.c:773
+#: pebble/apps/normal/system/settings/display.c:904
 #: pebble/apps/normal/system/settings/system.c:228
 msgid "Language"
 msgstr "Langue"
@@ -2441,7 +2448,7 @@ msgstr "Grand"
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
 #: pebble/apps/normal/system/settings/display.c:121
-#: pebble/apps/normal/system/settings/display.c:766
+#: pebble/apps/normal/system/settings/display.c:897
 #: pebble/apps/normal/system/settings/notifications.c:136
 #: pebble/apps/normal/system/settings/notifications.c:357
 msgid "Text Size"
@@ -2486,7 +2493,7 @@ msgid "Left-Handed"
 msgstr "Gaucher"
 
 #: pebble/apps/normal/system/settings/display.c:204
-#: pebble/apps/normal/system/settings/display.c:760
+#: pebble/apps/normal/system/settings/display.c:891
 msgid "Orientation"
 msgstr "Orientation"
 
@@ -2585,7 +2592,7 @@ msgstr "RÉTROÉCLAIRAGE"
 #. / String within Settings->Notifications that describes backlight setting
 #: pebble/apps/normal/system/settings/display.c:328
 #: pebble/apps/normal/system/settings/display.c:460
-#: pebble/apps/normal/system/settings/display.c:734
+#: pebble/apps/normal/system/settings/display.c:876
 #: pebble/apps/normal/system/settings/notifications.c:382
 #: pebble/apps/normal/system/settings/quiet_time.c:588
 #: pebble/apps/normal/system/settings/quiet_time.c:631
@@ -2621,7 +2628,7 @@ msgstr "Oui"
 
 #: pebble/apps/normal/system/settings/display.c:475
 #: pebble/apps/normal/system/settings/display.c:499
-#: pebble/apps/normal/system/settings/display.c:736
+#: pebble/apps/normal/system/settings/display.c:878
 msgctxt "DeviceState"
 msgid "Off"
 msgstr "Non"
@@ -2644,28 +2651,50 @@ msgid "Max Intensity"
 msgstr "Intensité max"
 
 #: pebble/apps/normal/system/settings/display.c:607
-#: pebble/apps/normal/system/settings/display.c:739
+#: pebble/apps/normal/system/settings/display.c:881
 msgid "Backlight Settings"
 msgstr "Réglages du rétroéclairage"
 
-#: pebble/apps/normal/system/settings/display.c:744
-#: pebble/apps/normal/system/settings/quiet_time.c:536
-msgid "Touch"
-msgstr "Écran tactile"
+#: pebble/apps/normal/system/settings/display.c:648
+msgid "Enable touch navigation to see available options"
+msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:748
+#: pebble/apps/normal/system/settings/display.c:649
+msgid "Enable touchscreen to see available options"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/display.c:727
+#, fuzzy
+#| msgid "Touch On"
+msgid "Touchscreen"
+msgstr "Tactile activé"
+
+#: pebble/apps/normal/system/settings/display.c:731
 msgid "Touch Navigation"
 msgstr "Navigation tactile"
 
-#: pebble/apps/normal/system/settings/display.c:753
+#: pebble/apps/normal/system/settings/display.c:736
 msgid "Touch Haptics"
 msgstr "Haptique tactile"
 
-#: pebble/apps/normal/system/settings/display.c:778
+#: pebble/apps/normal/system/settings/display.c:741
+#, fuzzy
+#| msgid "No notifications"
+msgid "Touch on Notifications"
+msgstr "Aucune notification"
+
+#: pebble/apps/normal/system/settings/display.c:776
+#: pebble/apps/normal/system/settings/display.c:886
+#, fuzzy
+#| msgid "Settings"
+msgid "Touch Settings"
+msgstr "Réglages"
+
+#: pebble/apps/normal/system/settings/display.c:909
 msgid "Legacy Apps"
 msgstr "Anciennes applications"
 
-#: pebble/apps/normal/system/settings/display.c:821
+#: pebble/apps/normal/system/settings/display.c:952
 msgid "Display"
 msgstr "Affichage"
 
@@ -2961,6 +2990,10 @@ msgstr "Activé - Persistant"
 #: pebble/apps/normal/system/settings/quiet_time.c:530
 msgid "Motion"
 msgstr "Mouvement"
+
+#: pebble/apps/normal/system/settings/quiet_time.c:536
+msgid "Touch"
+msgstr "Écran tactile"
 
 #: pebble/apps/normal/system/settings/quiet_time.c:610
 #: pebble/apps/normal/system/settings/time.c:362

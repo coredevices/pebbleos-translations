@@ -4,7 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-24 18:26+0000\nLast-Translator: Emir SARI <emir_sari@icloud.com>\nLanguage-Team: Turkish <https://translate.repebble.com/projects/pebbleos/watch/tr/>\nLanguage: tr_TR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.9.1\n"
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-24 18:26+0000\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"Language-Team: Turkish <https://translate.repebble.com/projects/pebbleos/watch/tr/>\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -560,52 +571,52 @@ msgstr "Bu özellik, Pebble Sağlık’ın çalışmasını gerektirir. Sürdür
 msgid "Listening..."
 msgstr "Dinleniyor…"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:985
+#: pebble/apps/common/popups/notifications/notification_window.c:986
 msgid "Snoozed"
 msgstr "Ertelendi"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1018
+#: pebble/apps/common/popups/notifications/notification_window.c:1019
 msgid "Muted"
 msgstr "Sessize Alındı"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1187
+#: pebble/apps/common/popups/notifications/notification_window.c:1188
 msgid "Snooze"
 msgstr "Ertele"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1205
+#: pebble/apps/common/popups/notifications/notification_window.c:1206
 #, c-format
 msgid "Mute %s"
 msgstr "Sessize Al: %s"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1223
+#: pebble/apps/common/popups/notifications/notification_window.c:1224
 msgid "Mute 1 Hour"
 msgstr "1 Saatliğine Sessize Al"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1226
+#: pebble/apps/common/popups/notifications/notification_window.c:1227
 msgid "Mute Today"
 msgstr "Bugün için Sessize Al"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1229
+#: pebble/apps/common/popups/notifications/notification_window.c:1230
 msgid "Mute Always"
 msgstr "Her Zaman Sessize Al"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1232
+#: pebble/apps/common/popups/notifications/notification_window.c:1233
 msgid "Mute Weekends"
 msgstr "Hafta Sonları Sessize Al"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1235
+#: pebble/apps/common/popups/notifications/notification_window.c:1236
 msgid "Mute Weekdays"
 msgstr "Hafta İçi Sessize Al"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1243
+#: pebble/apps/common/popups/notifications/notification_window.c:1244
 msgid "Dismiss All"
 msgstr "Tümünü Kapat"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1249
+#: pebble/apps/common/popups/notifications/notification_window.c:1250
 msgid "End Quiet Time"
 msgstr "Sessiz Zamanı Bitir"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1250
+#: pebble/apps/common/popups/notifications/notification_window.c:1251
 msgid "Start Quiet Time"
 msgstr "Sessiz Zamanı Başlat"
 
@@ -2357,9 +2368,7 @@ msgstr "Ayrıca telefonundan Pebble’ın Bluetooth bağlantısını unutmayı d
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:17
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:206
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2379,9 +2388,7 @@ msgstr "Kapalı"
 
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:18
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:205
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2414,7 +2421,7 @@ msgid "Dark Mode"
 msgstr "Koyu Mod"
 
 #: pebble/apps/normal/system/settings/display.c:97
-#: pebble/apps/normal/system/settings/display.c:773
+#: pebble/apps/normal/system/settings/display.c:904
 #: pebble/apps/normal/system/settings/system.c:228
 msgid "Language"
 msgstr "Dil"
@@ -2440,7 +2447,7 @@ msgstr "Daha büyük"
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
 #: pebble/apps/normal/system/settings/display.c:121
-#: pebble/apps/normal/system/settings/display.c:766
+#: pebble/apps/normal/system/settings/display.c:897
 #: pebble/apps/normal/system/settings/notifications.c:136
 #: pebble/apps/normal/system/settings/notifications.c:357
 msgid "Text Size"
@@ -2485,7 +2492,7 @@ msgid "Left-Handed"
 msgstr "Sol el"
 
 #: pebble/apps/normal/system/settings/display.c:204
-#: pebble/apps/normal/system/settings/display.c:760
+#: pebble/apps/normal/system/settings/display.c:891
 msgid "Orientation"
 msgstr "Yönelim"
 
@@ -2584,7 +2591,7 @@ msgstr "ARKA IŞIK"
 #. / String within Settings->Notifications that describes backlight setting
 #: pebble/apps/normal/system/settings/display.c:328
 #: pebble/apps/normal/system/settings/display.c:460
-#: pebble/apps/normal/system/settings/display.c:734
+#: pebble/apps/normal/system/settings/display.c:876
 #: pebble/apps/normal/system/settings/notifications.c:382
 #: pebble/apps/normal/system/settings/quiet_time.c:588
 #: pebble/apps/normal/system/settings/quiet_time.c:631
@@ -2620,7 +2627,7 @@ msgstr "Açık"
 
 #: pebble/apps/normal/system/settings/display.c:475
 #: pebble/apps/normal/system/settings/display.c:499
-#: pebble/apps/normal/system/settings/display.c:736
+#: pebble/apps/normal/system/settings/display.c:878
 msgctxt "DeviceState"
 msgid "Off"
 msgstr "Kapalı"
@@ -2643,28 +2650,50 @@ msgid "Max Intensity"
 msgstr "En Çok Yoğunluk"
 
 #: pebble/apps/normal/system/settings/display.c:607
-#: pebble/apps/normal/system/settings/display.c:739
+#: pebble/apps/normal/system/settings/display.c:881
 msgid "Backlight Settings"
 msgstr "Arka Işık Ayarları"
 
-#: pebble/apps/normal/system/settings/display.c:744
-#: pebble/apps/normal/system/settings/quiet_time.c:536
-msgid "Touch"
-msgstr "Dokunma"
+#: pebble/apps/normal/system/settings/display.c:648
+msgid "Enable touch navigation to see available options"
+msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:748
+#: pebble/apps/normal/system/settings/display.c:649
+msgid "Enable touchscreen to see available options"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/display.c:727
+#, fuzzy
+#| msgid "Touch On"
+msgid "Touchscreen"
+msgstr "Dokunma Açık"
+
+#: pebble/apps/normal/system/settings/display.c:731
 msgid "Touch Navigation"
 msgstr "Dokunma ile Dolaşım"
 
-#: pebble/apps/normal/system/settings/display.c:753
+#: pebble/apps/normal/system/settings/display.c:736
 msgid "Touch Haptics"
 msgstr "Dokunma Bildirimleri"
 
-#: pebble/apps/normal/system/settings/display.c:778
+#: pebble/apps/normal/system/settings/display.c:741
+#, fuzzy
+#| msgid "No notifications"
+msgid "Touch on Notifications"
+msgstr "Bildirim yok"
+
+#: pebble/apps/normal/system/settings/display.c:776
+#: pebble/apps/normal/system/settings/display.c:886
+#, fuzzy
+#| msgid "Settings"
+msgid "Touch Settings"
+msgstr "Ayarlar"
+
+#: pebble/apps/normal/system/settings/display.c:909
 msgid "Legacy Apps"
 msgstr "Eski Uygulamalar"
 
-#: pebble/apps/normal/system/settings/display.c:821
+#: pebble/apps/normal/system/settings/display.c:952
 msgid "Display"
 msgstr "Görüntü"
 
@@ -2960,6 +2989,10 @@ msgstr "Açık — Kalıcı"
 #: pebble/apps/normal/system/settings/quiet_time.c:530
 msgid "Motion"
 msgstr "Hareket"
+
+#: pebble/apps/normal/system/settings/quiet_time.c:536
+msgid "Touch"
+msgstr "Dokunma"
 
 #: pebble/apps/normal/system/settings/quiet_time.c:610
 #: pebble/apps/normal/system/settings/time.c:362

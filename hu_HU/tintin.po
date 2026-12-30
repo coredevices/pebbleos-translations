@@ -4,7 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\nLast-Translator: Automatically generated\nLanguage-Team: none\nLanguage: hu\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\n"
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -546,67 +556,63 @@ msgid ""
 msgstr ""
 
 #: pebble/apps/common/popups/crashed_ui.c:144
-msgid ""
-"A bug report has been captured. Please finish uploading the bug report using "
-"the Pebble phone app."
+msgid "A bug report has been captured. Please finish uploading the bug report using the Pebble phone app."
 msgstr ""
 
 #: pebble/apps/common/popups/health_tracking_ui.c:68
-msgid ""
-"This feature requires Pebble Health to work. Enable Health in the Pebble "
-"mobile app to continue."
+msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
 msgstr ""
 
 #: pebble/apps/common/popups/mic_banner.c:120
 msgid "Listening..."
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:985
+#: pebble/apps/common/popups/notifications/notification_window.c:986
 msgid "Snoozed"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1018
+#: pebble/apps/common/popups/notifications/notification_window.c:1019
 msgid "Muted"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1187
+#: pebble/apps/common/popups/notifications/notification_window.c:1188
 msgid "Snooze"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1205
+#: pebble/apps/common/popups/notifications/notification_window.c:1206
 #, c-format
 msgid "Mute %s"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1223
+#: pebble/apps/common/popups/notifications/notification_window.c:1224
 msgid "Mute 1 Hour"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1226
+#: pebble/apps/common/popups/notifications/notification_window.c:1227
 msgid "Mute Today"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1229
+#: pebble/apps/common/popups/notifications/notification_window.c:1230
 msgid "Mute Always"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1232
+#: pebble/apps/common/popups/notifications/notification_window.c:1233
 msgid "Mute Weekends"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1235
+#: pebble/apps/common/popups/notifications/notification_window.c:1236
 msgid "Mute Weekdays"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1243
+#: pebble/apps/common/popups/notifications/notification_window.c:1244
 msgid "Dismiss All"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1249
+#: pebble/apps/common/popups/notifications/notification_window.c:1250
 msgid "End Quiet Time"
 msgstr ""
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1250
+#: pebble/apps/common/popups/notifications/notification_window.c:1251
 msgid "Start Quiet Time"
 msgstr ""
 
@@ -653,9 +659,7 @@ msgid "This app uses RockyJS which is no longer supported."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:177
-msgid ""
-"How are you feeling? Have you noticed extra focus, better mood or extra "
-"energy? You have been sleeping great this week! Keep it up!"
+msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:179
@@ -686,9 +690,7 @@ msgid "We'll get there!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:195
-msgid ""
-"Congratulations - you're having a super active day! Activity makes you more "
-"focused and creative. How do you feel?"
+msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:197
@@ -871,44 +873,32 @@ msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1418
 #, c-format
-msgid ""
-"Killer job! You've walked %d steps today which is %d%% above your typical. "
-"Do it again tomorrow and you'll be on top of the world!"
+msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1421
 #, c-format
-msgid ""
-"Nice moves! You've walked %d steps today which is %d%% above your typical. "
-"Crush it again tomorrow 😀"
+msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1423
 #, c-format
-msgid ""
-"Hey rockstar 🎤 You've walked %d steps today which is %d%% above your "
-"typical. Nothing can stop you!"
+msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1425
 #, c-format
-msgid ""
-"We can barely keep up! You walked %d steps today which is %d%% above your "
-"typical. You're on 🔥"
+msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1428
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% above your typical. You just "
-"outstepped YOURSELF. Mic drop."
+msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1437
 #, c-format
-msgid ""
-"You walked %d steps today; keep it up! Being active is the key to feeling "
-"like a million bucks. Try to beat your typical tomorrow."
+msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1440
@@ -918,51 +908,37 @@ msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1441
 #, c-format
-msgid ""
-"Someone's on the move 👊 You walked %d steps today; keep doing what you're "
-"doing!"
+msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1444
 #, c-format
-msgid ""
-"You keep moving, we'll keep counting! You've clocked in %d steps today. Keep "
-"it rolling, hot stuff."
+msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1453
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Try to be more "
-"active tomorrow–you can do it!"
+msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1456
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical. Being active makes you "
-"feel amaaaazing–try to get back on track tomorrow."
+msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1458
 #, c-format
-msgid ""
-"You walked %d steps today which is %d%% below your typical. Don't worry, "
-"tomorrow is just around the corner 😀"
+msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1460
 #, c-format
-msgid ""
-"You walked %d steps which is %d%% below your typical, but don't stress. "
-"You'll crush it tomorrow 😉"
+msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1467
 #, c-format
-msgid ""
-"You walked %d steps today. Don't fret, you can get back on track in no time "
-"😉"
+msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1469
@@ -972,185 +948,136 @@ msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1470
 #, c-format
-msgid ""
-"You walked %d steps today. Try to take even more steps tomorrow–show us what "
-"you're made of!"
+msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
 msgstr ""
 
 #. / Sleep notification on wake up, slept under 6 hours
 #: pebble/apps/common/services/activity/activity_insights.c:1521
 #, c-format
-msgid ""
-"Short night? You slept for %dH %dM. Most adults need at least 7 hours, so "
-"try heading to bed earlier tonight."
+msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1523
 #, c-format
-msgid ""
-"You slept for %dH %dM. Sleep fuels everything you do; let's aim for more "
-"tonight 😉"
+msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
 msgstr ""
 
 #. / Sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/apps/common/services/activity/activity_insights.c:1531
 #, c-format
-msgid ""
-"You slept for %dH %dM. You're close! A little extra tonight goes a long way."
+msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1533
 #, c-format
-msgid ""
-"Good morning! You slept for %dH %dM. Just a bit more sleep would help you "
-"feel your best."
+msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
 msgstr ""
 
 #. / Sleep notification on wake up, slept 9 to 10 hours
 #: pebble/apps/common/services/activity/activity_insights.c:1541
 #, c-format
-msgid ""
-"You slept for %dH %dM. A long night can help you catch up after short ones; "
-"a steady routine is what counts."
+msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1543
 #, c-format
-msgid ""
-"Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most "
-"adults do best with 7 to 9 hours."
+msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1552
 #, c-format
-msgid ""
-"You slept for %dH %dM. That's a long night! Great for recovering, but a "
-"regular bedtime and wake time will help you feel your best."
+msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1555
 #, c-format
-msgid ""
-"You slept for %dH %dM, more than most adults need. Catching up now and then "
-"is fine; try to keep a steady routine."
+msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept under 6 hours
 #: pebble/apps/common/services/activity/activity_insights.c:1564
 #, c-format
-msgid ""
-"New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; "
-"go get 'em 💪"
+msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1566
 #, c-format
-msgid ""
-"Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an "
-"early night tonight and you'll be unstoppable 👊"
+msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 6 to 7 hours, not below their typical
 #: pebble/apps/common/services/activity/activity_insights.c:1574
 #, c-format
-msgid ""
-"Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye "
-"tonight 😴"
+msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1576
 #, c-format
-msgid ""
-"So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and "
-"you'll be golden 😃"
+msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 9 to 10 hours
 #: pebble/apps/common/services/activity/activity_insights.c:1584
 #, c-format
-msgid ""
-"You caught some serious zzz's! You slept for %dH %dM. Great for catching up; "
-"keep that routine steady."
+msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1586
 #, c-format
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, "
-"but most adults do best with 7 to 9 hours."
+msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
 msgstr ""
 
 #. / Playful sleep notification on wake up, slept 10 hours or more
 #: pebble/apps/common/services/activity/activity_insights.c:1594
 #, c-format
-msgid ""
-"Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular "
-"bedtime and wake time keep you at your best."
+msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1596
 #, c-format
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM, more than "
-"most adults need. Catching up is fine; try to keep a steady routine."
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
 msgstr ""
 
 #. / Sleep notification on wake up, slept above their typical sleep duration
 #: pebble/apps/common/services/activity/activity_insights.c:1607
 #, c-format
-msgid ""
-"Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle "
-"your day 😃."
+msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1610
 #, c-format
-msgid ""
-"You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your "
-"typical. Keep it up."
+msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1613
 #, c-format
-msgid ""
-"Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do "
-"it again tonight, sleep master."
+msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1616
 #, c-format
-msgid ""
-"Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. "
-"That's gotta feel good!"
+msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1619
 #, c-format
-msgid ""
-"That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% "
-"above your typical. Boom shakalaka."
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
 msgstr ""
 
 #. / Sleep notification on wake up, slept similar to their typical sleep duration
 #: pebble/apps/common/services/activity/activity_insights.c:1629
 #, c-format
-msgid ""
-"Good mornin’. You slept for %dH %dM. Every good day begins with a solid "
-"night’s sleep...kinda like that one 😉 Keep it up!"
+msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1632
 #, c-format
-msgid ""
-"Good morning! You slept for %dH %dM. Consistency is key; keep doing what "
-"you're doing 😃."
+msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1635
 #, c-format
-msgid ""
-"You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly "
-"ritual. You deserve it."
+msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1637
@@ -1161,51 +1088,37 @@ msgstr ""
 #. / Sleep notification on wake up, slept below their typical sleep duration
 #: pebble/apps/common/services/activity/activity_insights.c:1646
 #, c-format
-msgid ""
-"Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try "
-"to get more tonight!"
+msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1649
 #, c-format
-msgid ""
-"Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is "
-"important for everything you do-try getting more shut eye tonight!"
+msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1652
 #, c-format
-msgid ""
-"It's a new day! You slept for %dH %dM which is %d%% below your typical. It's "
-"not your best, but there's always tonight."
+msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1655
 #, c-format
-msgid ""
-"Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go "
-"crush your day and then get back in bed 😉"
+msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1662
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. Sleep is vital for "
-"all your great ideas–how 'bout getting more tonight?"
+msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1664
 #, c-format
-msgid ""
-"You only slept for %dH %dM which is %d%% below your typical. We know you're "
-"busy, but try getting more tonight. We believe in you 😉"
+msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1666
 #, c-format
-msgid ""
-"You slept for %dH %dM which is %d%% below your typical. We know stuff "
-"happens; take another crack at it tonight."
+msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
 msgstr ""
 
 #: pebble/apps/common/services/activity/activity_insights.c:1753
@@ -1739,10 +1652,7 @@ msgid "iPhone Notifications Blocked"
 msgstr ""
 
 #: pebble/apps/common/services/notifications/ancs/ancs_notifications.c:439
-msgid ""
-"Your iPhone is not sharing notifications with this watch. On your iPhone, "
-"open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share "
-"System Notifications."
+msgid "Your iPhone is not sharing notifications with this watch. On your iPhone, open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share System Notifications."
 msgstr ""
 
 #: pebble/apps/common/services/notifications/do_not_disturb.c:103
@@ -1750,9 +1660,7 @@ msgid "Calendar Aware enables Quiet Time automatically during calendar events."
 msgstr ""
 
 #: pebble/apps/common/services/notifications/do_not_disturb.c:111
-msgid ""
-"Press and hold the Back button from a notification to turn Quiet Time on or "
-"off."
+msgid "Press and hold the Back button from a notification to turn Quiet Time on or off."
 msgstr ""
 
 #: pebble/apps/common/services/notifications/do_not_disturb_toggle.c:29
@@ -1872,9 +1780,7 @@ msgid "Failed"
 msgstr ""
 
 #: pebble/apps/common/services/timeline/timeline_actions.c:713
-msgid ""
-"Quickly dismiss all notifications by holding the Select button for 2 seconds "
-"from any incoming notification."
+msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
 msgstr ""
 
 #: pebble/apps/common/services/timeline/timeline_actions.c:802
@@ -2148,9 +2054,7 @@ msgid "OFF"
 msgstr ""
 
 #: pebble/apps/normal/system/alarms/alarms.c:372
-msgid ""
-"Let us wake you in your lightest sleep so you're fully refreshed! Smart "
-"Alarm wakes you up to 30min before your alarm."
+msgid "Let us wake you in your lightest sleep so you're fully refreshed! Smart Alarm wakes you up to 30min before your alarm."
 msgstr ""
 
 #: pebble/apps/normal/system/app_fetch_ui.c:105
@@ -2188,14 +2092,11 @@ msgid "TOTAL"
 msgstr ""
 
 #: pebble/apps/normal/system/health/health.c:78
-msgid ""
-"Psst! Want smart tips about your activity and sleep? You can enable Insights "
-"in the mobile app."
+msgid "Psst! Want smart tips about your activity and sleep? You can enable Insights in the mobile app."
 msgstr ""
 
 #: pebble/apps/normal/system/health/health.c:110
-msgid ""
-"Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
+msgid "Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
 msgstr ""
 
 #: pebble/apps/normal/system/health/health.c:119
@@ -2445,16 +2346,13 @@ msgid "Bluetooth"
 msgstr ""
 
 #: pebble/apps/normal/system/settings/bluetooth.h:30
-msgid ""
-"Remember to also forget your Pebble's Bluetooth connection from your phone."
+msgid "Remember to also forget your Pebble's Bluetooth connection from your phone."
 msgstr ""
 
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:17
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:206
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2474,9 +2372,7 @@ msgstr ""
 
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:18
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:205
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2509,7 +2405,7 @@ msgid "Dark Mode"
 msgstr ""
 
 #: pebble/apps/normal/system/settings/display.c:97
-#: pebble/apps/normal/system/settings/display.c:773
+#: pebble/apps/normal/system/settings/display.c:904
 #: pebble/apps/normal/system/settings/system.c:228
 msgid "Language"
 msgstr ""
@@ -2535,7 +2431,7 @@ msgstr ""
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
 #: pebble/apps/normal/system/settings/display.c:121
-#: pebble/apps/normal/system/settings/display.c:766
+#: pebble/apps/normal/system/settings/display.c:897
 #: pebble/apps/normal/system/settings/notifications.c:136
 #: pebble/apps/normal/system/settings/notifications.c:357
 msgid "Text Size"
@@ -2580,7 +2476,7 @@ msgid "Left-Handed"
 msgstr ""
 
 #: pebble/apps/normal/system/settings/display.c:204
-#: pebble/apps/normal/system/settings/display.c:760
+#: pebble/apps/normal/system/settings/display.c:891
 msgid "Orientation"
 msgstr ""
 
@@ -2679,7 +2575,7 @@ msgstr ""
 #. / String within Settings->Notifications that describes backlight setting
 #: pebble/apps/normal/system/settings/display.c:328
 #: pebble/apps/normal/system/settings/display.c:460
-#: pebble/apps/normal/system/settings/display.c:734
+#: pebble/apps/normal/system/settings/display.c:876
 #: pebble/apps/normal/system/settings/notifications.c:382
 #: pebble/apps/normal/system/settings/quiet_time.c:588
 #: pebble/apps/normal/system/settings/quiet_time.c:631
@@ -2715,7 +2611,7 @@ msgstr ""
 
 #: pebble/apps/normal/system/settings/display.c:475
 #: pebble/apps/normal/system/settings/display.c:499
-#: pebble/apps/normal/system/settings/display.c:736
+#: pebble/apps/normal/system/settings/display.c:878
 msgctxt "DeviceState"
 msgid "Off"
 msgstr ""
@@ -2738,28 +2634,44 @@ msgid "Max Intensity"
 msgstr ""
 
 #: pebble/apps/normal/system/settings/display.c:607
-#: pebble/apps/normal/system/settings/display.c:739
+#: pebble/apps/normal/system/settings/display.c:881
 msgid "Backlight Settings"
 msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:744
-#: pebble/apps/normal/system/settings/quiet_time.c:536
-msgid "Touch"
+#: pebble/apps/normal/system/settings/display.c:648
+msgid "Enable touch navigation to see available options"
 msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:748
+#: pebble/apps/normal/system/settings/display.c:649
+msgid "Enable touchscreen to see available options"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/display.c:727
+msgid "Touchscreen"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/display.c:731
 msgid "Touch Navigation"
 msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:753
+#: pebble/apps/normal/system/settings/display.c:736
 msgid "Touch Haptics"
 msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:778
+#: pebble/apps/normal/system/settings/display.c:741
+msgid "Touch on Notifications"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/display.c:776
+#: pebble/apps/normal/system/settings/display.c:886
+msgid "Touch Settings"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/display.c:909
 msgid "Legacy Apps"
 msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:821
+#: pebble/apps/normal/system/settings/display.c:952
 msgid "Display"
 msgstr ""
 
@@ -3029,8 +2941,7 @@ msgid "Quick Launch"
 msgstr ""
 
 #: pebble/apps/normal/system/settings/quick_launch_setup_menu.c:49
-msgid ""
-"Open favorite apps quickly with a long button press from your watchface."
+msgid "Open favorite apps quickly with a long button press from your watchface."
 msgstr ""
 
 #: pebble/apps/normal/system/settings/quiet_time.c:107
@@ -3055,6 +2966,10 @@ msgstr ""
 
 #: pebble/apps/normal/system/settings/quiet_time.c:530
 msgid "Motion"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/quiet_time.c:536
+msgid "Touch"
 msgstr ""
 
 #: pebble/apps/normal/system/settings/quiet_time.c:610
@@ -3689,9 +3604,7 @@ msgid "Clear"
 msgstr ""
 
 #: pebble/apps/normal/system/weather/weather.c:385
-msgid ""
-"No location information available. To see weather, add locations in your "
-"Pebble mobile app."
+msgid "No location information available. To see weather, add locations in your Pebble mobile app."
 msgstr ""
 
 #: pebble/apps/normal/system/weather/weather_app_layout.c:434
@@ -4060,9 +3973,7 @@ msgid "GO!"
 msgstr ""
 
 #: pebble/apps/normal/system/workout/utils.c:20
-msgid ""
-"Still sweating? Your workout is active and will be ended soon. Open the "
-"workout to keep it going."
+msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
 msgstr ""
 
 #: pebble/apps/normal/system/workout/utils.c:36
@@ -4109,15 +4020,11 @@ msgid "Enable Pebble Health in the mobile app to track workouts"
 msgstr ""
 
 #: pebble/apps/normal/system/workout/workout.c:213
-msgid ""
-"To pause a workout, double-press the pause button. This stops accidental "
-"pauses."
+msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
 msgstr ""
 
 #: pebble/apps/normal/system/workout/workout.c:220
-msgid ""
-"Wear your watch snug and 2 fingers' width above your wrist bone for best "
-"results."
+msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
 msgstr ""
 
 #: pebble/apps/normal/watch/kickstart/kickstart.c:369

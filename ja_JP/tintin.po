@@ -571,52 +571,52 @@ msgstr "この機能にはPebble ヘルスが必要です。続けるにはス�
 msgid "Listening..."
 msgstr "聞き取り中…"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:985
+#: pebble/apps/common/popups/notifications/notification_window.c:986
 msgid "Snoozed"
 msgstr "再通知を設定しました"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1018
+#: pebble/apps/common/popups/notifications/notification_window.c:1019
 msgid "Muted"
 msgstr "ミュートしました"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1187
+#: pebble/apps/common/popups/notifications/notification_window.c:1188
 msgid "Snooze"
 msgstr "後で通知"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1205
+#: pebble/apps/common/popups/notifications/notification_window.c:1206
 #, c-format
 msgid "Mute %s"
 msgstr "%sをミュート"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1223
+#: pebble/apps/common/popups/notifications/notification_window.c:1224
 msgid "Mute 1 Hour"
 msgstr "1時間ミュート"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1226
+#: pebble/apps/common/popups/notifications/notification_window.c:1227
 msgid "Mute Today"
 msgstr "今日だけミュート"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1229
+#: pebble/apps/common/popups/notifications/notification_window.c:1230
 msgid "Mute Always"
 msgstr "常にミュート"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1232
+#: pebble/apps/common/popups/notifications/notification_window.c:1233
 msgid "Mute Weekends"
 msgstr "週末はミュート"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1235
+#: pebble/apps/common/popups/notifications/notification_window.c:1236
 msgid "Mute Weekdays"
 msgstr "平日はミュート"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1243
+#: pebble/apps/common/popups/notifications/notification_window.c:1244
 msgid "Dismiss All"
 msgstr "すべて閉じる"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1249
+#: pebble/apps/common/popups/notifications/notification_window.c:1250
 msgid "End Quiet Time"
 msgstr "集中モードを終了"
 
-#: pebble/apps/common/popups/notifications/notification_window.c:1250
+#: pebble/apps/common/popups/notifications/notification_window.c:1251
 msgid "Start Quiet Time"
 msgstr "集中モードを開始"
 
@@ -2378,9 +2378,7 @@ msgstr "スマホのBluetooth設定でもPebbleの登録を解除してくださ
 #. / Shows up in the Timeline settings as the status under the "Quick View" toggle.
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:17
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:206
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2400,9 +2398,7 @@ msgstr "オフ"
 
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:18
 #: pebble/apps/normal/system/settings/display.c:481
-#: pebble/apps/normal/system/settings/display.c:745
-#: pebble/apps/normal/system/settings/display.c:749
-#: pebble/apps/normal/system/settings/display.c:754
+#: pebble/apps/normal/system/settings/display.c:747
 #: pebble/apps/normal/system/settings/health.c:177
 #: pebble/apps/normal/system/settings/health.c:205
 #: pebble/apps/normal/system/settings/health.c:211
@@ -2435,7 +2431,7 @@ msgid "Dark Mode"
 msgstr "ダークモード"
 
 #: pebble/apps/normal/system/settings/display.c:97
-#: pebble/apps/normal/system/settings/display.c:773
+#: pebble/apps/normal/system/settings/display.c:904
 #: pebble/apps/normal/system/settings/system.c:228
 msgid "Language"
 msgstr "言語"
@@ -2461,7 +2457,7 @@ msgstr "大きめ"
 #. / The option in the Settings app for choosing the text size of notifications.
 #. / String within Settings->Notifications that describes the text font size
 #: pebble/apps/normal/system/settings/display.c:121
-#: pebble/apps/normal/system/settings/display.c:766
+#: pebble/apps/normal/system/settings/display.c:897
 #: pebble/apps/normal/system/settings/notifications.c:136
 #: pebble/apps/normal/system/settings/notifications.c:357
 msgid "Text Size"
@@ -2506,7 +2502,7 @@ msgid "Left-Handed"
 msgstr "左利き用"
 
 #: pebble/apps/normal/system/settings/display.c:204
-#: pebble/apps/normal/system/settings/display.c:760
+#: pebble/apps/normal/system/settings/display.c:891
 msgid "Orientation"
 msgstr "画面の向き"
 
@@ -2605,7 +2601,7 @@ msgstr "バックライト"
 #. / String within Settings->Notifications that describes backlight setting
 #: pebble/apps/normal/system/settings/display.c:328
 #: pebble/apps/normal/system/settings/display.c:460
-#: pebble/apps/normal/system/settings/display.c:734
+#: pebble/apps/normal/system/settings/display.c:876
 #: pebble/apps/normal/system/settings/notifications.c:382
 #: pebble/apps/normal/system/settings/quiet_time.c:588
 #: pebble/apps/normal/system/settings/quiet_time.c:631
@@ -2641,7 +2637,7 @@ msgstr "オン"
 
 #: pebble/apps/normal/system/settings/display.c:475
 #: pebble/apps/normal/system/settings/display.c:499
-#: pebble/apps/normal/system/settings/display.c:736
+#: pebble/apps/normal/system/settings/display.c:878
 msgctxt "DeviceState"
 msgid "Off"
 msgstr "オフ"
@@ -2664,30 +2660,52 @@ msgid "Max Intensity"
 msgstr "明るさ上限"
 
 #: pebble/apps/normal/system/settings/display.c:607
-#: pebble/apps/normal/system/settings/display.c:739
+#: pebble/apps/normal/system/settings/display.c:881
 msgid "Backlight Settings"
 msgstr "バックライト設定"
 
-#: pebble/apps/normal/system/settings/display.c:744
-#: pebble/apps/normal/system/settings/quiet_time.c:536
-msgid "Touch"
-msgstr "タッチ"
+#: pebble/apps/normal/system/settings/display.c:648
+msgid "Enable touch navigation to see available options"
+msgstr ""
 
-#: pebble/apps/normal/system/settings/display.c:748
+#: pebble/apps/normal/system/settings/display.c:649
+msgid "Enable touchscreen to see available options"
+msgstr ""
+
+#: pebble/apps/normal/system/settings/display.c:727
+#, fuzzy
+#| msgid "Touch On"
+msgid "Touchscreen"
+msgstr "タッチ オン"
+
+#: pebble/apps/normal/system/settings/display.c:731
 msgid "Touch Navigation"
 msgstr "タッチ操作"
 
-#: pebble/apps/normal/system/settings/display.c:753
+#: pebble/apps/normal/system/settings/display.c:736
 #, fuzzy
 #| msgid "Sounds & Haptics"
 msgid "Touch Haptics"
 msgstr "音と振動"
 
-#: pebble/apps/normal/system/settings/display.c:778
+#: pebble/apps/normal/system/settings/display.c:741
+#, fuzzy
+#| msgid "No notifications"
+msgid "Touch on Notifications"
+msgstr "通知はありません"
+
+#: pebble/apps/normal/system/settings/display.c:776
+#: pebble/apps/normal/system/settings/display.c:886
+#, fuzzy
+#| msgid "Settings"
+msgid "Touch Settings"
+msgstr "設定"
+
+#: pebble/apps/normal/system/settings/display.c:909
 msgid "Legacy Apps"
 msgstr "旧アプリ"
 
-#: pebble/apps/normal/system/settings/display.c:821
+#: pebble/apps/normal/system/settings/display.c:952
 msgid "Display"
 msgstr "表示"
 
@@ -2985,6 +3003,10 @@ msgstr "オン・表示維持"
 #: pebble/apps/normal/system/settings/quiet_time.c:530
 msgid "Motion"
 msgstr "動きで点灯"
+
+#: pebble/apps/normal/system/settings/quiet_time.c:536
+msgid "Touch"
+msgstr "タッチ"
 
 #: pebble/apps/normal/system/settings/quiet_time.c:610
 #: pebble/apps/normal/system/settings/time.c:362
