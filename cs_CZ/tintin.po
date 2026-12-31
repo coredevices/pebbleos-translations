@@ -1187,12 +1187,12 @@ msgid "Keepin' that heart healthy! ❤"
 msgstr "Srdíčko plesá! ❤"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1878
-#: pebble/apps/normal/system/health/activity_detail_card.c:48
+#: pebble/apps/normal/system/health/activity_detail_card.c:74
 msgid "mi"
 msgstr "mi"
 
 #: pebble/apps/common/services/activity/activity_insights.c:1879
-#: pebble/apps/normal/system/health/activity_detail_card.c:48
+#: pebble/apps/normal/system/health/activity_detail_card.c:74
 msgid "km"
 msgstr "km"
 
@@ -1442,7 +1442,7 @@ msgstr "%p"
 
 #: pebble/apps/common/services/clock/service.c:702
 #: pebble/apps/common/services/clock/service.c:913
-#: pebble/apps/normal/system/health/detail_card.c:948
+#: pebble/apps/normal/system/health/detail_card.c:962
 #: pebble/apps/normal/system/weather/weather.c:134
 msgid "Today"
 msgstr "Dnes"
@@ -2082,19 +2082,26 @@ msgstr ""
 msgid "Incompatible JS"
 msgstr "Nekompatibilní JS"
 
-#: pebble/apps/normal/system/health/activity_detail_card.c:37
+#: pebble/apps/normal/system/health/activity_detail_card.c:63
+#: pebble/apps/normal/system/health/activity_detail_card.c:171
 msgid "kcal"
 msgstr "kcal"
 
-#: pebble/apps/normal/system/health/activity_detail_card.c:60
+#: pebble/apps/normal/system/health/activity_detail_card.c:86
 msgid "30 DAY AVG"
 msgstr "PRŮMĚR 30 DNÍ"
 
-#: pebble/apps/normal/system/health/activity_detail_card.c:87
+#: pebble/apps/normal/system/health/activity_detail_card.c:137
+#, fuzzy
+#| msgid "END WORKOUT?"
+msgid "TODAY'S WORKOUTS"
+msgstr "UKONČIT TRÉNINK?"
+
+#: pebble/apps/normal/system/health/activity_detail_card.c:196
 msgid "CALORIES"
 msgstr "KALORIE"
 
-#: pebble/apps/normal/system/health/activity_detail_card.c:89
+#: pebble/apps/normal/system/health/activity_detail_card.c:198
 msgid "DISTANCE"
 msgstr "VZDÁLENOST"
 
