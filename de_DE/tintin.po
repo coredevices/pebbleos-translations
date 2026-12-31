@@ -1274,7 +1274,7 @@ msgstr "%d:%d"
 #. / Step count less than 1000
 #: pebble/apps/common/services/activity/health_util.c:93
 #: pebble/apps/common/services/activity/health_util.c:110
-#: pebble/apps/common/services/clock/service.c:1130
+#: pebble/apps/common/services/clock/service.c:1139
 #: pebble/apps/normal/watch/kickstart/kickstart.c:483
 #: pebble/tests/unit/support/fakes/fake_clock.c:107
 #, c-format
@@ -1421,224 +1421,224 @@ msgstr "Glocke"
 msgid "Chime"
 msgstr "Glockenspiel"
 
-#: pebble/apps/common/services/clock/service.c:667
-#: pebble/apps/common/services/clock/service.c:978
+#: pebble/apps/common/services/clock/service.c:676
+#: pebble/apps/common/services/clock/service.c:987
 #: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%R"
 msgstr "%R"
 
-#: pebble/apps/common/services/clock/service.c:667
+#: pebble/apps/common/services/clock/service.c:676
 #: pebble/tests/unit/support/fakes/fake_clock.c:52
 msgid "%l:%M"
 msgstr "%I:%M"
 
-#: pebble/apps/common/services/clock/service.c:679
+#: pebble/apps/common/services/clock/service.c:688
 #: pebble/tests/unit/support/fakes/fake_clock.c:64
 #, c-format
 msgid "%p"
 msgstr "%p"
 
-#: pebble/apps/common/services/clock/service.c:693
-#: pebble/apps/common/services/clock/service.c:904
+#: pebble/apps/common/services/clock/service.c:702
+#: pebble/apps/common/services/clock/service.c:913
 #: pebble/apps/normal/system/health/detail_card.c:948
 #: pebble/apps/normal/system/weather/weather.c:134
 msgid "Today"
 msgstr "Heute"
 
-#: pebble/apps/common/services/clock/service.c:695
+#: pebble/apps/common/services/clock/service.c:704
 #: pebble/apps/common/services/timeline/timeline_layout.c:439
 msgid "All day"
 msgstr "Ganztags"
 
-#: pebble/apps/common/services/clock/service.c:708
-#: pebble/apps/common/services/clock/service.c:720
-#: pebble/apps/common/services/clock/service.c:1084
+#: pebble/apps/common/services/clock/service.c:717
+#: pebble/apps/common/services/clock/service.c:729
+#: pebble/apps/common/services/clock/service.c:1093
 msgid "Now"
 msgstr "Jetzt"
 
-#: pebble/apps/common/services/clock/service.c:712
+#: pebble/apps/common/services/clock/service.c:721
 msgid " MIN. TO"
 msgstr " MIN. BIS"
 
-#: pebble/apps/common/services/clock/service.c:906
-#: pebble/apps/common/services/clock/service.c:988
-#: pebble/apps/common/services/clock/service.c:996
+#: pebble/apps/common/services/clock/service.c:915
+#: pebble/apps/common/services/clock/service.c:997
+#: pebble/apps/common/services/clock/service.c:1005
 msgid "Yesterday"
 msgstr "Gestern"
 
-#: pebble/apps/common/services/clock/service.c:908
+#: pebble/apps/common/services/clock/service.c:917
 #: pebble/apps/common/services/timeline/timeline_actions.c:1053
 #: pebble/apps/normal/system/weather/weather.c:136
 msgid "Tomorrow"
 msgstr "Morgen"
 
-#: pebble/apps/common/services/clock/service.c:911
-#: pebble/apps/common/services/clock/service.c:1026
-#: pebble/apps/common/services/clock/service.c:1034
+#: pebble/apps/common/services/clock/service.c:920
+#: pebble/apps/common/services/clock/service.c:1035
+#: pebble/apps/common/services/clock/service.c:1043
 #, c-format
 msgid "%A"
 msgstr "%A"
 
-#: pebble/apps/common/services/clock/service.c:914
+#: pebble/apps/common/services/clock/service.c:923
 msgid "%B %d"
 msgstr "%d. %B"
 
-#: pebble/apps/common/services/clock/service.c:974
+#: pebble/apps/common/services/clock/service.c:983
 msgid "%l:%M %p"
 msgstr "%I:%M %p"
 
-#: pebble/apps/common/services/clock/service.c:986
+#: pebble/apps/common/services/clock/service.c:995
 msgid "Yesterday, %l:%M %p"
 msgstr "Gestern, %I:%M %p"
 
-#: pebble/apps/common/services/clock/service.c:994
+#: pebble/apps/common/services/clock/service.c:1003
 msgid "Yesterday, %R"
 msgstr "Gestern, %R"
 
-#: pebble/apps/common/services/clock/service.c:1005
+#: pebble/apps/common/services/clock/service.c:1014
 msgid "%b %e, %l:%M %p"
 msgstr "%b %e, %I:%M %p"
 
-#: pebble/apps/common/services/clock/service.c:1007
-#: pebble/apps/common/services/clock/service.c:1015
+#: pebble/apps/common/services/clock/service.c:1016
+#: pebble/apps/common/services/clock/service.c:1024
 #: pebble/apps/normal/watch/tictoc/bw/tictoc_bw.c:79
 msgid "%B %e"
 msgstr "%e. %B"
 
-#: pebble/apps/common/services/clock/service.c:1013
+#: pebble/apps/common/services/clock/service.c:1022
 msgid "%b %e, %R"
 msgstr "%b %e, %R"
 
-#: pebble/apps/common/services/clock/service.c:1024
+#: pebble/apps/common/services/clock/service.c:1033
 msgid "%a, %l:%M %p"
 msgstr "%a, %I:%M %p"
 
-#: pebble/apps/common/services/clock/service.c:1032
+#: pebble/apps/common/services/clock/service.c:1041
 msgid "%a, %R"
 msgstr "%a, %R"
 
-#: pebble/apps/common/services/clock/service.c:1061
+#: pebble/apps/common/services/clock/service.c:1070
 #, c-format
 msgid "%lu H AGO"
 msgstr "VOR %lu H"
 
-#: pebble/apps/common/services/clock/service.c:1063
+#: pebble/apps/common/services/clock/service.c:1072
 msgid "An hour ago"
 msgstr "Vor einer Stunde"
 
-#: pebble/apps/common/services/clock/service.c:1065
+#: pebble/apps/common/services/clock/service.c:1074
 #, c-format
 msgid "%lu hours ago"
 msgstr "Vor %lu Stunden"
 
-#: pebble/apps/common/services/clock/service.c:1075
+#: pebble/apps/common/services/clock/service.c:1084
 #, c-format
 msgid "%lu MIN AGO"
 msgstr "VOR %lu MIN"
 
-#: pebble/apps/common/services/clock/service.c:1077
+#: pebble/apps/common/services/clock/service.c:1086
 #, c-format
 msgid "%lu minute ago"
 msgstr "Vor %lu Minute"
 
-#: pebble/apps/common/services/clock/service.c:1079
+#: pebble/apps/common/services/clock/service.c:1088
 #, c-format
 msgid "%lu minutes ago"
 msgstr "Vor %lu Minuten"
 
-#: pebble/apps/common/services/clock/service.c:1084
+#: pebble/apps/common/services/clock/service.c:1093
 msgid "NOW"
 msgstr "JETZT"
 
-#: pebble/apps/common/services/clock/service.c:1093
+#: pebble/apps/common/services/clock/service.c:1102
 #, c-format
 msgid "IN %lu MIN"
 msgstr "IN %lu MIN"
 
-#: pebble/apps/common/services/clock/service.c:1095
+#: pebble/apps/common/services/clock/service.c:1104
 #, c-format
 msgid "In %lu minute"
 msgstr "In %lu Minute"
 
-#: pebble/apps/common/services/clock/service.c:1097
+#: pebble/apps/common/services/clock/service.c:1106
 #, c-format
 msgid "In %lu minutes"
 msgstr "In %lu Minuten"
 
-#: pebble/apps/common/services/clock/service.c:1107
+#: pebble/apps/common/services/clock/service.c:1116
 #, c-format
 msgid "IN %lu H"
 msgstr "IN %lu H"
 
-#: pebble/apps/common/services/clock/service.c:1109
+#: pebble/apps/common/services/clock/service.c:1118
 #, c-format
 msgid "In %lu hour"
 msgstr "In %lu Stunde"
 
-#: pebble/apps/common/services/clock/service.c:1111
+#: pebble/apps/common/services/clock/service.c:1120
 #, c-format
 msgid "In %lu hours"
 msgstr "In %lu Stunden"
 
-#: pebble/apps/common/services/clock/service.c:1122
-#: pebble/apps/common/services/clock/service.c:1126
+#: pebble/apps/common/services/clock/service.c:1131
+#: pebble/apps/common/services/clock/service.c:1135
 #: pebble/tests/unit/support/fakes/fake_clock.c:103
 #, c-format
 msgid "%m/%d"
 msgstr "%d.%m."
 
-#: pebble/apps/common/services/clock/service.c:1135
+#: pebble/apps/common/services/clock/service.c:1144
 #, c-format
 msgid "%b "
 msgstr "%b "
 
-#: pebble/apps/common/services/clock/service.c:1135
+#: pebble/apps/common/services/clock/service.c:1144
 msgid "%B "
 msgstr "%B "
 
-#: pebble/apps/common/services/clock/service.c:1139
+#: pebble/apps/common/services/clock/service.c:1148
 #, c-format
 msgid "%e"
 msgstr "%e"
 
-#: pebble/apps/common/services/clock/service.c:1190
+#: pebble/apps/common/services/clock/service.c:1199
 msgid "this morning"
 msgstr "heute Morgen"
 
-#: pebble/apps/common/services/clock/service.c:1191
+#: pebble/apps/common/services/clock/service.c:1200
 msgid "this afternoon"
 msgstr "heute Nachmittag"
 
-#: pebble/apps/common/services/clock/service.c:1192
+#: pebble/apps/common/services/clock/service.c:1201
 msgid "this evening"
 msgstr "heute Abend"
 
-#: pebble/apps/common/services/clock/service.c:1193
+#: pebble/apps/common/services/clock/service.c:1202
 msgid "tonight"
 msgstr "heute Nacht"
 
-#: pebble/apps/common/services/clock/service.c:1194
+#: pebble/apps/common/services/clock/service.c:1203
 msgid "tomorrow morning"
 msgstr "morgen früh"
 
-#: pebble/apps/common/services/clock/service.c:1195
+#: pebble/apps/common/services/clock/service.c:1204
 msgid "tomorrow afternoon"
 msgstr "morgen Nachmittag"
 
-#: pebble/apps/common/services/clock/service.c:1196
+#: pebble/apps/common/services/clock/service.c:1205
 msgid "tomorrow evening"
 msgstr "morgen Abend"
 
-#: pebble/apps/common/services/clock/service.c:1197
+#: pebble/apps/common/services/clock/service.c:1206
 msgid "tomorrow night"
 msgstr "morgen Nacht"
 
-#: pebble/apps/common/services/clock/service.c:1198
-#: pebble/apps/common/services/clock/service.c:1199
+#: pebble/apps/common/services/clock/service.c:1207
+#: pebble/apps/common/services/clock/service.c:1208
 msgid "the day after tomorrow"
 msgstr "übermorgen"
 
-#: pebble/apps/common/services/clock/service.c:1200
+#: pebble/apps/common/services/clock/service.c:1209
 msgid "the foreseeable future"
 msgstr "einige Tage"
 
