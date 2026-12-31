@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 msgid ""
-msgstr "Project-Id-Version: 38.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-09-07 18:50+0200\nPO-Revision-Date: 2027-01-02 10:26+0000\nLast-Translator: Cezar Pokorski <cezar@pokor.ski>\nLanguage-Team: Polish <https://translate.repebble.com/projects/pebbleos/watch/pl/>\nLanguage: pl_PL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\nName: Polski\nX-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: 38.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-09-07 18:50+0200\nPO-Revision-Date: 2027-01-02 12:26+0000\nLast-Translator: \"dominik.oslizlo\" <dominik.oslizlo@gmail.com>\nLanguage-Team: Polish <https://translate.repebble.com/projects/pebbleos/watch/pl/>\nLanguage: pl_PL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\nName: Polski\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -498,7 +498,7 @@ msgstr "Ponawianie"
 
 #: pebble/apps/common/applib/voice/voice_window.c:687
 msgid "Retrying offline"
-msgstr ""
+msgstr "Próbuję ponownie offline"
 
 #: pebble/apps/common/applib/voice/voice_window.c:1136
 msgid "Listening"
@@ -643,7 +643,7 @@ msgstr "Ta aplikacja wymaga nowszej wersji oprogramowania Pebble."
 
 #: pebble/apps/common/process_management/process_manager.c:384
 msgid "This app needs hardware this watch does not have."
-msgstr ""
+msgstr "Ta aplikacja wymaga podzespołu, którego ten zegarek nie posiada."
 
 #: pebble/apps/common/process_management/process_manager.c:430
 msgid "This app uses RockyJS which is no longer supported."
