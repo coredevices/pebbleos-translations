@@ -4,18 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-15 01:26+0000\n"
-"Last-Translator: Denys Vasylenko <dinja.ostrovskiy@gmail.com>\n"
-"Language-Team: Ukrainian <https://translate.repebble.com/projects/pebbleos/watch/uk/>\n"
-"Language: uk_UA\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-31 01:22+0000\nLast-Translator: Denys Vasylenko <dinja.ostrovskiy@gmail.com>\nLanguage-Team: Ukrainian <https://translate.repebble.com/projects/pebbleos/watch/uk/>\nLanguage: uk_UA\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -2311,76 +2300,68 @@ msgstr "Фонові застосунки"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 msgid "Warm White"
-msgstr ""
+msgstr "Теплий білий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 msgid "Cool White"
-msgstr ""
+msgstr "Холодний білий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 #: pebble/apps/normal/system/settings/backlight_color.c:61
-#, fuzzy
-#| msgid "Wed"
 msgid "Red"
-msgstr "Ср"
+msgstr "Червоний"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Orange"
-msgstr ""
+msgstr "Помаранчевий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Yellow"
-msgstr ""
+msgstr "Жовтий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Lime"
-msgstr ""
+msgstr "Лаймовий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 #: pebble/apps/normal/system/settings/backlight_color.c:62
 msgid "Green"
-msgstr ""
+msgstr "Зелений"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 msgid "Cyan"
-msgstr ""
+msgstr "Бірюзовий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 #: pebble/apps/normal/system/settings/backlight_color.c:63
-#, fuzzy
-#| msgid "Bluetooth"
 msgid "Blue"
-msgstr "Bluetooth"
+msgstr "Синій"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Purple"
-msgstr ""
+msgstr "Фіолетовий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Magenta"
-msgstr ""
+msgstr "Малиновий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Pink"
-msgstr ""
+msgstr "Рожевий"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:236
 #: pebble/apps/normal/system/settings/backlight_color.c:325
-#, fuzzy
-#| msgid "Accent Color"
 msgid "Night Color"
-msgstr "Основний колір"
+msgstr "Нічний колір"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:236
 #: pebble/apps/normal/system/settings/backlight_color.c:316
 msgid "Color"
-msgstr ""
+msgstr "Колір"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:320
-#, fuzzy
-#| msgid "Change Time"
 msgid "Change at Night"
-msgstr "Змінити час"
+msgstr "Змінювати вноч"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:322
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:18
@@ -2426,14 +2407,12 @@ msgstr "Вимкнено"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:329
 msgid "Night Hours"
-msgstr ""
+msgstr "Нічний час"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:375
 #: pebble/apps/normal/system/settings/display.c:894
-#, fuzzy
-#| msgid "Backlight"
 msgid "Backlight Color"
-msgstr "Підсвічення"
+msgstr "Колір підсвічення"
 
 #: pebble/apps/normal/system/settings/bluetooth.c:123
 msgid "<Untitled>"
@@ -2744,17 +2723,15 @@ msgstr "Параметри Підсвічення"
 
 #: pebble/apps/normal/system/settings/display.c:649
 msgid "Enable touch navigation to see available options"
-msgstr ""
+msgstr "Увімкніть сенсорну навігацію, щоб переглянути доступні параметри"
 
 #: pebble/apps/normal/system/settings/display.c:650
 msgid "Enable touchscreen to see available options"
-msgstr ""
+msgstr "Увімкніть сенсорний екран, щоб переглянути доступні параметри"
 
 #: pebble/apps/normal/system/settings/display.c:728
-#, fuzzy
-#| msgid "Touch On"
 msgid "Touchscreen"
-msgstr "Дотики ввім."
+msgstr "Сенсорний екран"
 
 #: pebble/apps/normal/system/settings/display.c:732
 msgid "Touch Navigation"
@@ -2772,10 +2749,8 @@ msgstr "Сповіщення відсутні"
 
 #: pebble/apps/normal/system/settings/display.c:777
 #: pebble/apps/normal/system/settings/display.c:900
-#, fuzzy
-#| msgid "Settings"
 msgid "Touch Settings"
-msgstr "Параметри"
+msgstr "Параметри сенсорного керування"
 
 #: pebble/apps/normal/system/settings/display.c:923
 msgid "Legacy Apps"
