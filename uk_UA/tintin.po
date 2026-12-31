@@ -4,7 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-31 01:22+0000\nLast-Translator: Denys Vasylenko <dinja.ostrovskiy@gmail.com>\nLanguage-Team: Ukrainian <https://translate.repebble.com/projects/pebbleos/watch/uk/>\nLanguage: uk_UA\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\nX-Generator: Weblate 2026.9.1\n"
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-31 01:22+0000\n"
+"Last-Translator: Denys Vasylenko <dinja.ostrovskiy@gmail.com>\n"
+"Language-Team: Ukrainian <https://translate.repebble.com/projects/pebbleos/watch/uk/>\n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -751,7 +762,7 @@ msgid "Open App"
 msgstr "Відкрити застосунок"
 
 #: pebble/apps/common/services/activity/activity_insights.c:515
-#: pebble/apps/common/services/timeline/timeline.c:660
+#: pebble/apps/common/services/timeline/timeline.c:673
 #: pebble/apps/normal/system/reminders/reminder.c:68
 msgid "Remove"
 msgstr "Прибрати"
@@ -1713,28 +1724,28 @@ msgstr "ПОЧАТОК "
 msgid "Broadcaster"
 msgstr "Передавач"
 
-#: pebble/apps/common/services/timeline/timeline.c:701
+#: pebble/apps/common/services/timeline/timeline.c:714
 msgid "Can't connect. Relaunch Pebble Time app on phone."
 msgstr "Немає зв’язку. Перезапустіть застосунок Pebble на телефоні."
 
-#: pebble/apps/common/services/timeline/timeline.c:713
+#: pebble/apps/common/services/timeline/timeline.c:726
 msgid "Removed"
 msgstr "Прибрано"
 
-#: pebble/apps/common/services/timeline/timeline.c:723
-#: pebble/apps/common/services/timeline/timeline.c:742
+#: pebble/apps/common/services/timeline/timeline.c:736
+#: pebble/apps/common/services/timeline/timeline.c:755
 msgid "Dismissed"
 msgstr "Відхилено"
 
-#: pebble/apps/common/services/timeline/timeline.c:746
+#: pebble/apps/common/services/timeline/timeline.c:759
 msgid "Deleted"
 msgstr "Видалено"
 
-#: pebble/apps/common/services/timeline/timeline.c:773
+#: pebble/apps/common/services/timeline/timeline.c:786
 msgid "Thanks!"
 msgstr "Дякую!"
 
-#: pebble/apps/common/services/timeline/timeline.c:923
+#: pebble/apps/common/services/timeline/timeline.c:936
 #: pebble/apps/normal/system/notifications.c:1139
 #: pebble/apps/normal/system/settings/notifications.c:491
 #: pebble/apps/normal/system/settings/quiet_time.c:542
@@ -1743,32 +1754,32 @@ msgstr "Дякую!"
 msgid "Notifications"
 msgstr "Сповіщення"
 
-#: pebble/apps/common/services/timeline/timeline.c:927
+#: pebble/apps/common/services/timeline/timeline.c:940
 msgid "Calendar"
 msgstr "Календар"
 
-#: pebble/apps/common/services/timeline/timeline.c:931
+#: pebble/apps/common/services/timeline/timeline.c:944
 #: pebble/apps/normal/system/weather/weather.c:832
 msgid "Weather"
 msgstr "Погода"
 
-#: pebble/apps/common/services/timeline/timeline.c:935
+#: pebble/apps/common/services/timeline/timeline.c:948
 msgid "Reminders"
 msgstr "Нагадування"
 
-#: pebble/apps/common/services/timeline/timeline.c:939
+#: pebble/apps/common/services/timeline/timeline.c:952
 #: pebble/apps/normal/system/alarms/alarms.c:512
 #: pebble/apps/normal/system/settings/vibe_patterns.c:66
 msgid "Alarms"
 msgstr "Будильники"
 
-#: pebble/apps/common/services/timeline/timeline.c:943
+#: pebble/apps/common/services/timeline/timeline.c:956
 #: pebble/apps/normal/system/health/health.c:186
 #: pebble/apps/normal/system/settings/health.c:303
 msgid "Health"
 msgstr "Здоров'я"
 
-#: pebble/apps/common/services/timeline/timeline.c:947
+#: pebble/apps/common/services/timeline/timeline.c:960
 msgid "Intercom"
 msgstr "Інтерком"
 

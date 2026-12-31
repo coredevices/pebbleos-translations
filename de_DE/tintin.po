@@ -760,7 +760,7 @@ msgid "Open App"
 msgstr "App öffnen"
 
 #: pebble/apps/common/services/activity/activity_insights.c:515
-#: pebble/apps/common/services/timeline/timeline.c:660
+#: pebble/apps/common/services/timeline/timeline.c:673
 #: pebble/apps/normal/system/reminders/reminder.c:68
 msgid "Remove"
 msgstr "Entfernen"
@@ -1720,28 +1720,28 @@ msgstr "STARTET "
 msgid "Broadcaster"
 msgstr "Sender"
 
-#: pebble/apps/common/services/timeline/timeline.c:701
+#: pebble/apps/common/services/timeline/timeline.c:714
 msgid "Can't connect. Relaunch Pebble Time app on phone."
 msgstr "Verbindung nicht möglich. Starte die Pebble-Time-App auf deinem Handy neu."
 
-#: pebble/apps/common/services/timeline/timeline.c:713
+#: pebble/apps/common/services/timeline/timeline.c:726
 msgid "Removed"
 msgstr "Entfernt"
 
-#: pebble/apps/common/services/timeline/timeline.c:723
-#: pebble/apps/common/services/timeline/timeline.c:742
+#: pebble/apps/common/services/timeline/timeline.c:736
+#: pebble/apps/common/services/timeline/timeline.c:755
 msgid "Dismissed"
 msgstr "Verworfen"
 
-#: pebble/apps/common/services/timeline/timeline.c:746
+#: pebble/apps/common/services/timeline/timeline.c:759
 msgid "Deleted"
 msgstr "Gelöscht"
 
-#: pebble/apps/common/services/timeline/timeline.c:773
+#: pebble/apps/common/services/timeline/timeline.c:786
 msgid "Thanks!"
 msgstr "Danke!"
 
-#: pebble/apps/common/services/timeline/timeline.c:923
+#: pebble/apps/common/services/timeline/timeline.c:936
 #: pebble/apps/normal/system/notifications.c:1139
 #: pebble/apps/normal/system/settings/notifications.c:491
 #: pebble/apps/normal/system/settings/quiet_time.c:542
@@ -1750,32 +1750,32 @@ msgstr "Danke!"
 msgid "Notifications"
 msgstr "Mitteilungen"
 
-#: pebble/apps/common/services/timeline/timeline.c:927
+#: pebble/apps/common/services/timeline/timeline.c:940
 msgid "Calendar"
 msgstr "Kalender"
 
-#: pebble/apps/common/services/timeline/timeline.c:931
+#: pebble/apps/common/services/timeline/timeline.c:944
 #: pebble/apps/normal/system/weather/weather.c:832
 msgid "Weather"
 msgstr "Wetter"
 
-#: pebble/apps/common/services/timeline/timeline.c:935
+#: pebble/apps/common/services/timeline/timeline.c:948
 msgid "Reminders"
 msgstr "Erinnerungen"
 
-#: pebble/apps/common/services/timeline/timeline.c:939
+#: pebble/apps/common/services/timeline/timeline.c:952
 #: pebble/apps/normal/system/alarms/alarms.c:512
 #: pebble/apps/normal/system/settings/vibe_patterns.c:66
 msgid "Alarms"
 msgstr "Wecker"
 
-#: pebble/apps/common/services/timeline/timeline.c:943
+#: pebble/apps/common/services/timeline/timeline.c:956
 #: pebble/apps/normal/system/health/health.c:186
 #: pebble/apps/normal/system/settings/health.c:303
 msgid "Health"
 msgstr "Health"
 
-#: pebble/apps/common/services/timeline/timeline.c:947
+#: pebble/apps/common/services/timeline/timeline.c:960
 msgid "Intercom"
 msgstr "Sprechfunk"
 

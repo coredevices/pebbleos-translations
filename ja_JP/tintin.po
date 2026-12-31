@@ -762,7 +762,7 @@ msgid "Open App"
 msgstr "アプリを開く"
 
 #: pebble/apps/common/services/activity/activity_insights.c:515
-#: pebble/apps/common/services/timeline/timeline.c:660
+#: pebble/apps/common/services/timeline/timeline.c:673
 #: pebble/apps/normal/system/reminders/reminder.c:68
 msgid "Remove"
 msgstr "削除"
@@ -1731,28 +1731,28 @@ msgstr "開始 "
 msgid "Broadcaster"
 msgstr "放送・配信"
 
-#: pebble/apps/common/services/timeline/timeline.c:701
+#: pebble/apps/common/services/timeline/timeline.c:714
 msgid "Can't connect. Relaunch Pebble Time app on phone."
 msgstr "接続できません。スマートフォンのPebble Timeアプリを再起動してください。"
 
-#: pebble/apps/common/services/timeline/timeline.c:713
+#: pebble/apps/common/services/timeline/timeline.c:726
 msgid "Removed"
 msgstr "削除しました"
 
-#: pebble/apps/common/services/timeline/timeline.c:723
-#: pebble/apps/common/services/timeline/timeline.c:742
+#: pebble/apps/common/services/timeline/timeline.c:736
+#: pebble/apps/common/services/timeline/timeline.c:755
 msgid "Dismissed"
 msgstr "閉じました"
 
-#: pebble/apps/common/services/timeline/timeline.c:746
+#: pebble/apps/common/services/timeline/timeline.c:759
 msgid "Deleted"
 msgstr "削除しました"
 
-#: pebble/apps/common/services/timeline/timeline.c:773
+#: pebble/apps/common/services/timeline/timeline.c:786
 msgid "Thanks!"
 msgstr "ありがとう！"
 
-#: pebble/apps/common/services/timeline/timeline.c:923
+#: pebble/apps/common/services/timeline/timeline.c:936
 #: pebble/apps/normal/system/notifications.c:1139
 #: pebble/apps/normal/system/settings/notifications.c:491
 #: pebble/apps/normal/system/settings/quiet_time.c:542
@@ -1761,32 +1761,32 @@ msgstr "ありがとう！"
 msgid "Notifications"
 msgstr "通知"
 
-#: pebble/apps/common/services/timeline/timeline.c:927
+#: pebble/apps/common/services/timeline/timeline.c:940
 msgid "Calendar"
 msgstr "カレンダー"
 
-#: pebble/apps/common/services/timeline/timeline.c:931
+#: pebble/apps/common/services/timeline/timeline.c:944
 #: pebble/apps/normal/system/weather/weather.c:832
 msgid "Weather"
 msgstr "天気"
 
-#: pebble/apps/common/services/timeline/timeline.c:935
+#: pebble/apps/common/services/timeline/timeline.c:948
 msgid "Reminders"
 msgstr "リマインダー"
 
-#: pebble/apps/common/services/timeline/timeline.c:939
+#: pebble/apps/common/services/timeline/timeline.c:952
 #: pebble/apps/normal/system/alarms/alarms.c:512
 #: pebble/apps/normal/system/settings/vibe_patterns.c:66
 msgid "Alarms"
 msgstr "アラーム"
 
-#: pebble/apps/common/services/timeline/timeline.c:943
+#: pebble/apps/common/services/timeline/timeline.c:956
 #: pebble/apps/normal/system/health/health.c:186
 #: pebble/apps/normal/system/settings/health.c:303
 msgid "Health"
 msgstr "ヘルス"
 
-#: pebble/apps/common/services/timeline/timeline.c:947
+#: pebble/apps/common/services/timeline/timeline.c:960
 msgid "Intercom"
 msgstr "インターコム"
 
