@@ -4,18 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-15 18:26+0000\n"
-"Last-Translator: Dominik Kozmáli <dominik.kozmali@gmail.com>\n"
-"Language-Team: Slovak <https://translate.repebble.com/projects/pebbleos/watch/sk/>\n"
-"Language: sk_SK\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2026-12-31 03:26+0000\nLast-Translator: Dominik Kozmáli <dominik.kozmali@gmail.com>\nLanguage-Team: Slovak <https://translate.repebble.com/projects/pebbleos/watch/sk/>\nLanguage: sk_SK\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -2311,76 +2300,68 @@ msgstr "Apka na pozadí"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 msgid "Warm White"
-msgstr ""
+msgstr "Teplá Biela"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 msgid "Cool White"
-msgstr ""
+msgstr "Studená Biela"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 #: pebble/apps/normal/system/settings/backlight_color.c:61
-#, fuzzy
-#| msgid "Wed"
 msgid "Red"
-msgstr "Str"
+msgstr "Červená"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Orange"
-msgstr ""
+msgstr "Oranžová"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Yellow"
-msgstr ""
+msgstr "Žltá"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Lime"
-msgstr ""
+msgstr "Limetková"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 #: pebble/apps/normal/system/settings/backlight_color.c:62
 msgid "Green"
-msgstr ""
+msgstr "Zelená"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 msgid "Cyan"
-msgstr ""
+msgstr "Azúrová"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 #: pebble/apps/normal/system/settings/backlight_color.c:63
-#, fuzzy
-#| msgid "Bluetooth"
 msgid "Blue"
-msgstr "Bluetooth"
+msgstr "Modrá"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Purple"
-msgstr ""
+msgstr "Fialová"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Magenta"
-msgstr ""
+msgstr "Madžentová"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Pink"
-msgstr ""
+msgstr "Ružová"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:236
 #: pebble/apps/normal/system/settings/backlight_color.c:325
-#, fuzzy
-#| msgid "Accent Color"
 msgid "Night Color"
-msgstr "Farba zvýraznenia"
+msgstr "Nočné farby"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:236
 #: pebble/apps/normal/system/settings/backlight_color.c:316
 msgid "Color"
-msgstr ""
+msgstr "Farba"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:320
-#, fuzzy
-#| msgid "Change Time"
 msgid "Change at Night"
-msgstr "Zmeniť čas"
+msgstr "Zmeniť v noci"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:322
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:18
@@ -2426,14 +2407,12 @@ msgstr "Vypnuté"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:329
 msgid "Night Hours"
-msgstr ""
+msgstr "Nočné hodiny"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:375
 #: pebble/apps/normal/system/settings/display.c:894
-#, fuzzy
-#| msgid "Backlight"
 msgid "Backlight Color"
-msgstr "Podsvietenie"
+msgstr "Farba podsvietenia"
 
 #: pebble/apps/normal/system/settings/bluetooth.c:123
 msgid "<Untitled>"
@@ -2744,17 +2723,15 @@ msgstr "Nastavenia podsvietenia"
 
 #: pebble/apps/normal/system/settings/display.c:649
 msgid "Enable touch navigation to see available options"
-msgstr ""
+msgstr "Aktivujte dotykovú navigáciu, aby ste videli dostupné možnosti"
 
 #: pebble/apps/normal/system/settings/display.c:650
 msgid "Enable touchscreen to see available options"
-msgstr ""
+msgstr "Aktivujte dotykovú obrazovku, aby ste videli dostupné možnosti"
 
 #: pebble/apps/normal/system/settings/display.c:728
-#, fuzzy
-#| msgid "Touch On"
 msgid "Touchscreen"
-msgstr "Dotykové ovládanie zapnuté"
+msgstr "Dotyková obrazovka"
 
 #: pebble/apps/normal/system/settings/display.c:732
 msgid "Touch Navigation"
@@ -2765,17 +2742,13 @@ msgid "Touch Haptics"
 msgstr "Dotyk a haptika"
 
 #: pebble/apps/normal/system/settings/display.c:742
-#, fuzzy
-#| msgid "No notifications"
 msgid "Touch on Notifications"
-msgstr "Žiadne upozornenia"
+msgstr "Ťuknite na upozornenia"
 
 #: pebble/apps/normal/system/settings/display.c:777
 #: pebble/apps/normal/system/settings/display.c:900
-#, fuzzy
-#| msgid "Settings"
 msgid "Touch Settings"
-msgstr "Nastavenia"
+msgstr "Nastavenia dotyku"
 
 #: pebble/apps/normal/system/settings/display.c:923
 msgid "Legacy Apps"
