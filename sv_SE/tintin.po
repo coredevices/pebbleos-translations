@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2027-01-01 15:26+0000\nLast-Translator: fulaapan <fulaapan@pm.me>\nLanguage-Team: Swedish <https://translate.repebble.com/projects/pebbleos/watch/sv/>\nLanguage: sv_SE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPO-Revision-Date: 2027-01-01 15:26+0000\nLast-Translator: Martin <martin@norlin.at>\nLanguage-Team: Swedish <https://translate.repebble.com/projects/pebbleos/watch/sv/>\nLanguage: sv_SE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -817,7 +817,7 @@ msgstr "En ordentligt natts sömn! Perfekt för återhämtning."
 
 #: pebble/apps/common/services/activity/activity_insights.c:970
 msgid "A long night! Great for catching up; a steady routine helps most."
-msgstr "En ordentlig natts sömn! Perfekt för att återhämta."
+msgstr "En ordentlig natts sömn! Perfekt för återhämtning."
 
 #: pebble/apps/common/services/activity/activity_insights.c:1003
 msgid "Nap Time"
@@ -2009,11 +2009,11 @@ msgstr "Av"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:169
 msgid "Keep"
-msgstr ""
+msgstr "Behåll"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:170
 msgid "Auto-delete"
-msgstr ""
+msgstr "Radera automatiskt"
 
 #: pebble/apps/normal/system/alarms/alarm_editor.c:217
 msgid "New Smart Alarm"
@@ -2081,10 +2081,8 @@ msgid "30 DAY AVG"
 msgstr "30 DAGARS SNITT"
 
 #: pebble/apps/normal/system/health/activity_detail_card.c:137
-#, fuzzy
-#| msgid "END WORKOUT?"
 msgid "TODAY'S WORKOUTS"
-msgstr "AVSLUTA TRÄNINGSPASS?"
+msgstr "DAGENS TRÄNINGSPASS"
 
 #: pebble/apps/normal/system/health/activity_detail_card.c:196
 msgid "CALORIES"
@@ -2307,76 +2305,68 @@ msgstr "Bakgrundsapp"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 msgid "Warm White"
-msgstr ""
+msgstr "Varmvit"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 msgid "Cool White"
-msgstr ""
+msgstr "Kallt vitt"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:46
 #: pebble/apps/normal/system/settings/backlight_color.c:61
-#, fuzzy
-#| msgid "Wed"
 msgid "Red"
-msgstr "Ons"
+msgstr "Röd"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Orange"
-msgstr ""
+msgstr "Orange"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Yellow"
-msgstr ""
+msgstr "Gul"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:47
 msgid "Lime"
-msgstr ""
+msgstr "Lime"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 #: pebble/apps/normal/system/settings/backlight_color.c:62
 msgid "Green"
-msgstr ""
+msgstr "Grön"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 msgid "Cyan"
-msgstr ""
+msgstr "Cyan"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:48
 #: pebble/apps/normal/system/settings/backlight_color.c:63
-#, fuzzy
-#| msgid "Bluetooth"
 msgid "Blue"
-msgstr "Bluetooth"
+msgstr "Blå"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Purple"
-msgstr ""
+msgstr "Lila"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Magenta"
-msgstr ""
+msgstr "Magenta"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:49
 msgid "Pink"
-msgstr ""
+msgstr "Rosa"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:236
 #: pebble/apps/normal/system/settings/backlight_color.c:325
-#, fuzzy
-#| msgid "Accent Color"
 msgid "Night Color"
-msgstr "Accentfärg"
+msgstr "Nattfärg"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:236
 #: pebble/apps/normal/system/settings/backlight_color.c:316
 msgid "Color"
-msgstr ""
+msgstr "Färg"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:320
-#, fuzzy
-#| msgid "Change Time"
 msgid "Change at Night"
-msgstr "Ändra tid"
+msgstr "Byt på natten"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:322
 #: pebble/apps/normal/system/settings/dark_mode_menu.c:18
@@ -2422,14 +2412,12 @@ msgstr "Av"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:329
 msgid "Night Hours"
-msgstr ""
+msgstr "Nattimmar"
 
 #: pebble/apps/normal/system/settings/backlight_color.c:375
 #: pebble/apps/normal/system/settings/display.c:894
-#, fuzzy
-#| msgid "Backlight"
 msgid "Backlight Color"
-msgstr "Belysning"
+msgstr "Belysningsfärg"
 
 #: pebble/apps/normal/system/settings/bluetooth.c:123
 msgid "<Untitled>"
@@ -2740,40 +2728,32 @@ msgstr "Belysningsinställningar"
 
 #: pebble/apps/normal/system/settings/display.c:649
 msgid "Enable touch navigation to see available options"
-msgstr ""
+msgstr "Aktivera trycknavigation för att se alla alternativ"
 
 #: pebble/apps/normal/system/settings/display.c:650
 msgid "Enable touchscreen to see available options"
-msgstr ""
+msgstr "Aktivera tryckskärm för att se alla alternativ"
 
 #: pebble/apps/normal/system/settings/display.c:728
-#, fuzzy
-#| msgid "Touch On"
 msgid "Touchscreen"
-msgstr "Pekskärm på"
+msgstr "Tryckskärm"
 
 #: pebble/apps/normal/system/settings/display.c:732
 msgid "Touch Navigation"
 msgstr "Pekskärmsnavigering"
 
 #: pebble/apps/normal/system/settings/display.c:737
-#, fuzzy
-#| msgid "Sounds & Haptics"
 msgid "Touch Haptics"
-msgstr "Ljud & haptik"
+msgstr "Tryckhaptik"
 
 #: pebble/apps/normal/system/settings/display.c:742
-#, fuzzy
-#| msgid "No notifications"
 msgid "Touch on Notifications"
-msgstr "Inga aviseringar"
+msgstr "Tryck vid aviseringar"
 
 #: pebble/apps/normal/system/settings/display.c:777
 #: pebble/apps/normal/system/settings/display.c:900
-#, fuzzy
-#| msgid "Settings"
 msgid "Touch Settings"
-msgstr "Inställningar"
+msgstr "Tryckinställningar"
 
 #: pebble/apps/normal/system/settings/display.c:923
 msgid "Legacy Apps"
@@ -4201,17 +4181,15 @@ msgstr "Våg"
 
 #: pebble/tests/unit/services/test_language_pack.c:118
 msgid "abcd abcd abcd abcd"
-msgstr ""
+msgstr "abcd abcd abcd abcd"
 
 #: pebble/tests/unit/services/test_language_pack.c:123
 msgid "abcd abcd abcd abcdX"
-msgstr ""
+msgstr "abcd abcd abcd abcdX"
 
 #: pebble/tests/unit/services/test_language_pack.c:144
 #: pebble/tests/unit/services/test_language_pack.c:147
 #: pebble/tests/unit/services/test_language_pack.c:183
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Notifications"
 msgid "Enabled"
 msgstr "Aktiverad"
@@ -4219,31 +4197,25 @@ msgstr "Aktiverad"
 #: pebble/tests/unit/services/test_language_pack.c:145
 #: pebble/tests/unit/services/test_language_pack.c:149
 #: pebble/tests/unit/services/test_language_pack.c:186
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Quiet Time"
 msgid "Enabled"
 msgstr "Aktiverad"
 
 #: pebble/tests/unit/services/test_language_pack.c:161
 #: pebble/tests/unit/services/test_language_pack.c:171
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "badctxt"
 msgid "Disabled"
 msgstr "Inaktiverad"
 
 #: pebble/tests/unit/services/test_language_pack.c:162
 #: pebble/tests/unit/services/test_language_pack.c:173
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "Quiet Time"
 msgid "Disabled"
 msgstr "Inaktiverad"
 
 #: pebble/tests/unit/services/test_language_pack.c:193
 msgid "abcd"
-msgstr ""
+msgstr "abcd"
 
 #~ msgid ": "
 #~ msgstr ": "
