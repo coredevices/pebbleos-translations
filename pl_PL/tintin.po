@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 msgid ""
-msgstr "Project-Id-Version: 38.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-09-07 18:50+0200\nPO-Revision-Date: 2027-01-02 12:26+0000\nLast-Translator: \"dominik.oslizlo\" <dominik.oslizlo@gmail.com>\nLanguage-Team: Polish <https://translate.repebble.com/projects/pebbleos/watch/pl/>\nLanguage: pl_PL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\nName: Polski\nX-Generator: Weblate 2026.9.1\n"
+msgstr "Project-Id-Version: 38.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-09-07 18:50+0200\nPO-Revision-Date: 2027-01-02 12:26+0000\nLast-Translator: Cezar Pokorski <cezar@pokor.ski>\nLanguage-Team: Polish <https://translate.repebble.com/projects/pebbleos/watch/pl/>\nLanguage: pl_PL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\nName: Polski\nX-Generator: Weblate 2026.9.1\n"
 
 #: pebble/apps/common/applib/pbl_std/timelocal.c:36
 msgctxt "MonthAbbr"
@@ -498,7 +498,7 @@ msgstr "Ponawianie"
 
 #: pebble/apps/common/applib/voice/voice_window.c:687
 msgid "Retrying offline"
-msgstr "Próbuję ponownie offline"
+msgstr "Ponawiam offline"
 
 #: pebble/apps/common/applib/voice/voice_window.c:1136
 msgid "Listening"
@@ -643,7 +643,7 @@ msgstr "Ta aplikacja wymaga nowszej wersji oprogramowania Pebble."
 
 #: pebble/apps/common/process_management/process_manager.c:384
 msgid "This app needs hardware this watch does not have."
-msgstr "Ta aplikacja wymaga podzespołu, którego ten zegarek nie posiada."
+msgstr "Ta aplikacja wymaga podzespołu, którego ten zegarek nie ma."
 
 #: pebble/apps/common/process_management/process_manager.c:430
 msgid "This app uses RockyJS which is no longer supported."
@@ -803,7 +803,7 @@ msgstr "Krótkie spanko! Może dziś uda się położyć trochę wcześniej."
 
 #: pebble/apps/common/services/activity/activity_insights.c:961
 msgid "So close! A few more zzz's tonight and you're golden 😃"
-msgstr ""
+msgstr "Już prawie! Jeden sen więcej i będzie bosko 😃"
 
 #: pebble/apps/common/services/activity/activity_insights.c:962
 msgid "Almost there! A little more sleep tonight would help."
@@ -3975,10 +3975,8 @@ msgstr "%d"
 #: pebble/apps/normal/system/workout/active.c:662
 #: pebble/apps/normal/system/workout/active.c:708
 #: pebble/apps/normal/system/workout/active.c:953
-#, fuzzy
-#| msgid "TOTAL"
 msgid "TOTAL TIME"
-msgstr "RAZEM"
+msgstr "CZAS CAŁKOWITY"
 
 #: pebble/apps/normal/system/workout/active.c:662
 #: pebble/apps/normal/system/workout/active.c:708
@@ -3988,10 +3986,8 @@ msgid "TIMER"
 msgstr "LIMIT CZASU"
 
 #: pebble/apps/normal/system/workout/active.c:669
-#, fuzzy
-#| msgid "DISTANCE (MI)"
 msgid "DIST MI"
-msgstr "DYSTANS (MILE)"
+msgstr "DYST. (MILE)"
 
 #: pebble/apps/normal/system/workout/active.c:670
 #, fuzzy
@@ -4001,17 +3997,13 @@ msgstr "DYSTANS (KM)"
 
 #: pebble/apps/normal/system/workout/active.c:671
 #: pebble/apps/normal/system/workout/active.c:704
-#, fuzzy
-#| msgid "PACE (/MI)"
 msgid "PACE /MI"
-msgstr "TEMPO (/MILĘ)"
+msgstr "TEMPO/MILĘ"
 
 #: pebble/apps/normal/system/workout/active.c:672
 #: pebble/apps/normal/system/workout/active.c:705
-#, fuzzy
-#| msgid "PACE (/KM)"
 msgid "PACE /KM"
-msgstr "TEMPO (/KM)"
+msgstr "TEMPO/KM"
 
 #: pebble/apps/normal/system/workout/active.c:674
 #: pebble/apps/normal/system/workout/active.c:692
@@ -4024,7 +4016,7 @@ msgstr "KROKI"
 #: pebble/apps/normal/system/workout/active.c:718
 #: pebble/apps/normal/system/workout/active.c:955
 msgid "KCAL"
-msgstr ""
+msgstr "KCAL"
 
 #: pebble/apps/normal/system/workout/active.c:691
 #: pebble/apps/normal/system/workout/active.c:716
@@ -4132,7 +4124,7 @@ msgstr "Włącz Pebble Health w aplikacji mobilnej, aby śledzić treningi"
 
 #: pebble/apps/normal/system/workout/workout.c:213
 msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
-msgstr ""
+msgstr "By zrobić przerwę, naciśnij pauzę dwa razy. To zapobiega pauzowaniu niechcący."
 
 #: pebble/apps/normal/system/workout/workout.c:220
 msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
@@ -4172,33 +4164,31 @@ msgstr "Delikatny"
 
 #: pebble/include/pebble/services/vibes/vibes.def:16
 msgid "Double Pulse Medium"
-msgstr ""
+msgstr "Średni podwójny puls"
 
 #: pebble/include/pebble/services/vibes/vibes.def:17
 msgid "Pebble Morse"
-msgstr ""
+msgstr "Pebble alf. Morse'a"
 
 #: pebble/include/pebble/services/vibes/vibes.def:18
 msgid "Heartbeat"
-msgstr ""
+msgstr "Bicie serca"
 
 #: pebble/include/pebble/services/vibes/vibes.def:20
 msgid "Wave"
-msgstr ""
+msgstr "Fala"
 
 #: pebble/tests/unit/services/test_language_pack.c:118
 msgid "abcd abcd abcd abcd"
-msgstr ""
+msgstr "abcd abcd abcd abcd"
 
 #: pebble/tests/unit/services/test_language_pack.c:123
 msgid "abcd abcd abcd abcdX"
-msgstr ""
+msgstr "abcd abcd abcd abcdX"
 
 #: pebble/tests/unit/services/test_language_pack.c:144
 #: pebble/tests/unit/services/test_language_pack.c:147
 #: pebble/tests/unit/services/test_language_pack.c:183
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Notifications"
 msgid "Enabled"
 msgstr "Włączone"
@@ -4206,31 +4196,25 @@ msgstr "Włączone"
 #: pebble/tests/unit/services/test_language_pack.c:145
 #: pebble/tests/unit/services/test_language_pack.c:149
 #: pebble/tests/unit/services/test_language_pack.c:186
-#, fuzzy
-#| msgid "Enabled"
 msgctxt "Quiet Time"
 msgid "Enabled"
 msgstr "Włączone"
 
 #: pebble/tests/unit/services/test_language_pack.c:161
 #: pebble/tests/unit/services/test_language_pack.c:171
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "badctxt"
 msgid "Disabled"
 msgstr "Wyłączone"
 
 #: pebble/tests/unit/services/test_language_pack.c:162
 #: pebble/tests/unit/services/test_language_pack.c:173
-#, fuzzy
-#| msgid "Disabled"
 msgctxt "Quiet Time"
 msgid "Disabled"
 msgstr "Wyłączone"
 
 #: pebble/tests/unit/services/test_language_pack.c:193
 msgid "abcd"
-msgstr ""
+msgstr "abcd"
 
 #~ msgid ": "
 #~ msgstr ": "
